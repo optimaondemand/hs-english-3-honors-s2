@@ -1,0 +1,3156 @@
+{
+ "module": "Jane Eyre",
+ "note": "English 3, Module 3 Jane Eyre, Weeks 1-9. Signs (the places, columns and walk stops an activity sorts into), numbered moments (the lines, words and walk-stop passages students place, sort or judge) and the F. H. Townsend 1897 plates the reader shows. Header art, the teacher's portrait, the Bronte portrait and the Page Press are left out.",
+ "look": {
+  "accent": "#8E2433",
+  "paper": "#FBFAF7",
+  "ink": "#2A2230",
+  "muted": "#5A5560"
+ },
+ "lessons": [
+  {
+   "page": "w1-lesson1-the-window-seat.html",
+   "week": 1,
+   "lesson": 1,
+   "title": "The Window-Seat",
+   "activities": [
+    {
+     "name": "Who Speaks Where",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The red-room"
+      },
+      {
+       "type": "sign",
+       "label": "The drawing-room"
+      },
+      {
+       "type": "sign",
+       "label": "The breakfast-room"
+      },
+      {
+       "type": "sign",
+       "label": "The stairs"
+      },
+      {
+       "type": "moment",
+       "text": "“you are a dependent, mama says; you have no money”",
+       "short": "you are a"
+      },
+      {
+       "type": "moment",
+       "text": "“if she were to turn you off, you would have to go to the poorhouse.”",
+       "short": "if she were"
+      },
+      {
+       "type": "moment",
+       "text": "“Be seated somewhere; and until you can speak pleasantly, remain silent.”",
+       "short": "Be seated somewhere"
+      },
+      {
+       "type": "moment",
+       "text": "“Hold her arms, Miss Abbot: she’s like a mad cat.”",
+       "short": "Hold her arms"
+      },
+      {
+       "type": "moment",
+       "text": "“it is your place to be humble, and to try to make yourself agreeable to them.”",
+       "short": "it is your"
+      },
+      {
+       "type": "moment",
+       "text": "“Take her away to the red-room, and lock her in there.”",
+       "short": "Take her away"
+      },
+      {
+       "type": "moment",
+       "text": "“she really must exclude me from privileges intended only for contented, happy, little children.”",
+       "short": "she really must"
+      },
+      {
+       "type": "moment",
+       "text": "“No; you are less than a servant, for you do nothing for your keep.”",
+       "short": "No you are"
+      }
+     ]
+    },
+    {
+     "name": "Obey or Push Back",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Jane obeys"
+      },
+      {
+       "type": "sign",
+       "label": "Jane pushes back"
+      },
+      {
+       "type": "moment",
+       "text": "“Wicked and cruel boy!”",
+       "short": "Wicked and cruel"
+      },
+      {
+       "type": "moment",
+       "text": "“I returned to the window and fetched it thence.”",
+       "short": "I returned to"
+      },
+      {
+       "type": "moment",
+       "text": "“I resisted all the way”",
+       "short": "I resisted all"
+      },
+      {
+       "type": "moment",
+       "text": "“I never had an idea of replying to it”",
+       "short": "I never had"
+      },
+      {
+       "type": "moment",
+       "text": "“I received him in frantic sort.”",
+       "short": "I received him"
+      },
+      {
+       "type": "moment",
+       "text": "“I came out immediately”",
+       "short": "I came out"
+      },
+      {
+       "type": "moment",
+       "text": "“Master! How is he my master? Am I a servant?”",
+       "short": "Master How is"
+      },
+      {
+       "type": "moment",
+       "text": "“I will not stir.”",
+       "short": "I will not"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w1-lesson2-i-am-not-deceitful.html",
+   "week": 1,
+   "lesson": 2,
+   "title": "I Am Not Deceitful",
+   "activities": [
+    {
+     "name": "Who Wants What",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Mrs. Reed"
+      },
+      {
+       "type": "sign",
+       "label": "Mr. Brocklehurst"
+      },
+      {
+       "type": "sign",
+       "label": "Jane"
+      },
+      {
+       "type": "moment",
+       "text": "“Do you know where the wicked go after death?”",
+       "short": "Do you know"
+      },
+      {
+       "type": "moment",
+       "text": "“I mention this in your hearing, Jane, that you may not attempt to impose on Mr. Brocklehurst.”",
+       "short": "I mention this"
+      },
+      {
+       "type": "moment",
+       "text": "“I must keep in good health, and not die.”",
+       "short": "I must keep"
+      },
+      {
+       "type": "moment",
+       "text": "“That proves you have a wicked heart; and you must pray to God to change it”",
+       "short": "That proves you"
+      },
+      {
+       "type": "moment",
+       "text": "“Consistency, my dear Mr. Brocklehurst; I advocate consistency in all things.”",
+       "short": "Consistency my dear"
+      },
+      {
+       "type": "moment",
+       "text": "“Deceit is not my fault!”",
+       "short": "Deceit is not"
+      },
+      {
+       "type": "moment",
+       "text": "“Humility is a Christian grace, and one peculiarly appropriate to the pupils of Lowood”",
+       "short": "Humility is a"
+      },
+      {
+       "type": "moment",
+       "text": "“I will send her, then, as soon as possible, Mr. Brocklehurst”",
+       "short": "I will send"
+      },
+      {
+       "type": "moment",
+       "text": "“Psalms are not interesting”",
+       "short": "Psalms are not"
+      },
+      {
+       "type": "moment",
+       "text": "“Consistency, madam, is the first of Christian duties”",
+       "short": "Consistency madam is"
+      }
+     ]
+    },
+    {
+     "name": "After the Answer",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "What it won her"
+      },
+      {
+       "type": "sign",
+       "label": "What it cost her"
+      },
+      {
+       "type": "moment",
+       "text": "“the strangest sense of freedom, of triumph, I ever felt”",
+       "short": "the strangest sense"
+      },
+      {
+       "type": "moment",
+       "text": "“the pang of remorse and the chill of reaction”",
+       "short": "the pang of"
+      },
+      {
+       "type": "moment",
+       "text": "“an invisible bond had burst”",
+       "short": "an invisible bond"
+      },
+      {
+       "type": "moment",
+       "text": "“as if I had been poisoned”",
+       "short": "as if I"
+      },
+      {
+       "type": "moment",
+       "text": "“winner of the field”",
+       "short": "winner of the"
+      },
+      {
+       "type": "moment",
+       "text": "“the dreariness of my hated and hating position”",
+       "short": "the dreariness of"
+      },
+      {
+       "type": "moment",
+       "text": "“Mrs. Reed looked frightened”",
+       "short": "Mrs Reed looked"
+      },
+      {
+       "type": "moment",
+       "text": "“a wretched child enough”",
+       "short": "a wretched child"
+      }
+     ]
+    },
+    {
+     "name": "Read",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "townsend_p30",
+       "artist": "F. H. Townsend",
+       "label": "“How dare I, Mrs. Reed? How dare I? Because it is the truth.”",
+       "alt": "Pen drawing: a woman in a cap sits in a high-backed armchair beside a fireplace with one hand raised, while a girl stands before her",
+       "caption": "illustration for Jane Eyre (1897)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w1-lesson3-writers-desk.html",
+   "week": 1,
+   "lesson": 3,
+   "title": "The Writer's Desk",
+   "activities": [
+    {
+     "name": "Match",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Scornful reproach, shame heaped on someone by others"
+      },
+      {
+       "type": "sign",
+       "label": "A woman who gives aid, especially financial aid"
+      },
+      {
+       "type": "sign",
+       "label": "One that intrudes; a meddler"
+      },
+      {
+       "type": "sign",
+       "label": "Advanced for one’s age"
+      },
+      {
+       "type": "sign",
+       "label": "A sermon on a practical topic; a tedious moralizing lecture"
+      },
+      {
+       "type": "moment",
+       "text": "interloper",
+       "short": "interloper"
+      },
+      {
+       "type": "moment",
+       "text": "homily",
+       "short": "homily"
+      },
+      {
+       "type": "moment",
+       "text": "opprobrium",
+       "short": "opprobrium"
+      },
+      {
+       "type": "moment",
+       "text": "precocious",
+       "short": "precocious"
+      },
+      {
+       "type": "moment",
+       "text": "benefactress",
+       "short": "benefactress"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w1-lesson4-gateshead-hall.html",
+   "week": 1,
+   "lesson": 4,
+   "title": "Gateshead Hall",
+   "activities": [
+    {
+     "name": "Gateshead Hall",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The breakfast-room window-seat"
+      },
+      {
+       "type": "sign",
+       "label": "The red-room"
+      },
+      {
+       "type": "sign",
+       "label": "The hearth-rug"
+      },
+      {
+       "type": "sign",
+       "label": "The nursery"
+      },
+      {
+       "type": "moment",
+       "text": "having drawn the red moreen curtain nearly close, I was shrined in double retirement.",
+       "short": "having drawn the"
+      },
+      {
+       "type": "moment",
+       "text": "A bed supported on massive pillars of mahogany, hung with curtains of deep red damask, stood out like a tabernacle in the centre",
+       "short": "A bed supported"
+      },
+      {
+       "type": "moment",
+       "text": "The handle turned, the door unclosed, and passing through and curtseying low, I looked up at—a black pillar!—such, at least, appeared to me, at first sight",
+       "short": "The handle turned"
+      },
+      {
+       "type": "moment",
+       "text": "Next day, by noon, I was up and dressed, and sat wrapped in a shawl by the nursery hearth.",
+       "short": "Next day by"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w2-lesson1-lowood-and-brocklehurst.html",
+   "week": 2,
+   "lesson": 1,
+   "title": "Lowood and Brocklehurst",
+   "activities": [
+    {
+     "name": "Said and Shown",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "“not to accustom them to habits of luxury and indulgence”"
+      },
+      {
+       "type": "sign",
+       "label": "“I desire the hair to be arranged closely, modestly, plainly”"
+      },
+      {
+       "type": "sign",
+       "label": "“not with braided hair and costly apparel”"
+      },
+      {
+       "type": "moment",
+       "text": "from under the brim of this graceful head-dress fell a profusion of light tresses, elaborately curled",
+       "short": "from under the"
+      },
+      {
+       "type": "moment",
+       "text": "they were splendidly attired in velvet, silk, and furs",
+       "short": "they were splendidly"
+      },
+      {
+       "type": "moment",
+       "text": "the elder lady was enveloped in a costly velvet shawl, trimmed with ermine",
+       "short": "the elder lady"
+      }
+     ]
+    },
+    {
+     "name": "Lowood",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The schoolroom"
+      },
+      {
+       "type": "sign",
+       "label": "The refectory"
+      },
+      {
+       "type": "sign",
+       "label": "The garden"
+      },
+      {
+       "type": "sign",
+       "label": "Mr. Brocklehurst’s stool"
+      },
+      {
+       "type": "moment",
+       "text": "Discipline prevailed: in five minutes the confused throng was resolved into order, and comparative silence quelled the Babel clamour of tongues.",
+       "short": "Discipline prevailed"
+      },
+      {
+       "type": "moment",
+       "text": "The refectory was a great, low-ceiled, gloomy room; on two long tables smoked basins of something hot, which, however, to my dismay",
+       "short": "The refectory was"
+      },
+      {
+       "type": "moment",
+       "text": "The garden was a wide inclosure, surrounded with walls so high as to exclude every glimpse of prospect",
+       "short": "The garden was"
+      },
+      {
+       "type": "moment",
+       "text": "“Fetch that stool,” said Mr. Brocklehurst, pointing to a very high one from which a monitor had just risen: it was brought.",
+       "short": "Fetch that stool"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w2-lesson2-helen-burns-and-resurgam.html",
+   "week": 2,
+   "lesson": 2,
+   "title": "Helen Burns and Resurgam",
+   "activities": [
+    {
+     "name": "Creed and Deed",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Jane: answers back"
+      },
+      {
+       "type": "sign",
+       "label": "Helen: endures and forgives"
+      },
+      {
+       "type": "moment",
+       "text": "I ran to Helen, tore it off, and thrust it into the fire",
+       "short": "I ran to"
+      },
+      {
+       "type": "moment",
+       "text": "It is not violence that best overcomes hate",
+       "short": "It is not"
+      },
+      {
+       "type": "moment",
+       "text": "Life appears to me too short to be spent in nursing animosity or registering wrongs",
+       "short": "Life appears to"
+      },
+      {
+       "type": "moment",
+       "text": "I must resist those who punish me unjustly",
+       "short": "I must resist"
+      },
+      {
+       "type": "moment",
+       "text": "When we are struck at without a reason, we should strike back again very hard",
+       "short": "When we are"
+      },
+      {
+       "type": "moment",
+       "text": "Love your enemies; bless them that curse you",
+       "short": "Love your enemies"
+      },
+      {
+       "type": "moment",
+       "text": "She wore it till evening, patient, unresentful",
+       "short": "She wore it"
+      }
+     ]
+    },
+    {
+     "name": "Story Time and Page Time",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Told slowly, moment by moment"
+      },
+      {
+       "type": "sign",
+       "label": "Told quickly, in a sentence"
+      },
+      {
+       "type": "moment",
+       "text": "therefore I now pass a space of eight years almost in silence",
+       "short": "therefore I now"
+      },
+      {
+       "type": "moment",
+       "text": "Jane, your little feet are bare; lie down and cover yourself with my quilt.",
+       "short": "Jane your little"
+      },
+      {
+       "type": "moment",
+       "text": "forty-five out of the eighty girls lay ill at one time",
+       "short": "forty-five out of"
+      },
+      {
+       "type": "moment",
+       "text": "During these eight years my life was uniform",
+       "short": "During these eight"
+      },
+      {
+       "type": "moment",
+       "text": "Are there any letters for J.E.?",
+       "short": "Are there any"
+      },
+      {
+       "type": "moment",
+       "text": "A new servitude! There is something in that",
+       "short": "A new servitude"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w2-lesson3-writers-desk.html",
+   "week": 2,
+   "lesson": 3,
+   "title": "The Writer's Desk",
+   "activities": [
+    {
+     "name": "Match",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Stormy; showing no clemency"
+      },
+      {
+       "type": "sign",
+       "label": "Sullenly melancholy; gloomy"
+      },
+      {
+       "type": "sign",
+       "label": "Scanty or meager"
+      },
+      {
+       "type": "sign",
+       "label": "To reason or plead in protest; present an objection"
+      },
+      {
+       "type": "sign",
+       "label": "A state of subjection to a master; lack of personal freedom"
+      },
+      {
+       "type": "moment",
+       "text": "morose",
+       "short": "morose"
+      },
+      {
+       "type": "moment",
+       "text": "servitude",
+       "short": "servitude"
+      },
+      {
+       "type": "moment",
+       "text": "penurious",
+       "short": "penurious"
+      },
+      {
+       "type": "moment",
+       "text": "remonstrate",
+       "short": "remonstrate"
+      },
+      {
+       "type": "moment",
+       "text": "inclement",
+       "short": "inclement"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w2-lesson4-helen-and-jane.html",
+   "week": 2,
+   "lesson": 4,
+   "title": "Helen and Jane",
+   "activities": [
+    {
+     "name": "Cost and Gain",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Jane’s creed: what it costs her"
+      },
+      {
+       "type": "sign",
+       "label": "Jane’s creed: what it gives her"
+      },
+      {
+       "type": "sign",
+       "label": "Helen’s creed: what it costs her"
+      },
+      {
+       "type": "sign",
+       "label": "Helen’s creed: what it gives her"
+      },
+      {
+       "type": "moment",
+       "text": "I am very happy, Jane; and when you hear that I am dead, you must be sure and not grieve",
+       "short": "I am very"
+      },
+      {
+       "type": "moment",
+       "text": "I mastered the rising hysteria, lifted up my head, and took a firm stand on the stool",
+       "short": "I mastered the"
+      },
+      {
+       "type": "moment",
+       "text": "Burns made no answer: I wondered at her silence.",
+       "short": "Burns made no"
+      },
+      {
+       "type": "moment",
+       "text": "tears, hot and large, had continually been scalding my cheek",
+       "short": "tears hot and"
+      },
+      {
+       "type": "moment",
+       "text": "the fury of which she was incapable had been burning in my soul all day",
+       "short": "the fury of"
+      },
+      {
+       "type": "moment",
+       "text": "I ran to Helen, tore it off, and thrust it into the fire",
+       "short": "I ran to"
+      },
+      {
+       "type": "moment",
+       "text": "She wore it till evening, patient, unresentful, regarding it as a deserved punishment.",
+       "short": "She wore it"
+      },
+      {
+       "type": "moment",
+       "text": "I live in calm, looking to the end.",
+       "short": "I live in"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "studio1-pick-your-film.html",
+   "week": 2,
+   "lesson": 5,
+   "title": "Pick Your Film",
+   "activities": [
+    {
+     "name": "Ways to Make It",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Real people acting a scene"
+      },
+      {
+       "type": "sign",
+       "label": "A world you build by hand"
+      },
+      {
+       "type": "sign",
+       "label": "A documentary of a real time and place"
+      },
+      {
+       "type": "moment",
+       "text": "Live action with a phone",
+       "short": "Live action with a"
+      },
+      {
+       "type": "moment",
+       "text": "Claymation or stop-motion",
+       "short": "Claymation or stop motion"
+      },
+      {
+       "type": "moment",
+       "text": "Archive pictures with voice-over",
+       "short": "Archive pictures with voice"
+      },
+      {
+       "type": "moment",
+       "text": "Paper cut-outs or drawn animation",
+       "short": "Paper cut outs or"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w3-lesson1-arrival-at-thornfield.html",
+   "week": 3,
+   "lesson": 1,
+   "title": "Arrival at Thornfield",
+   "activities": [
+    {
+     "name": "The Sidebar",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Main text"
+      },
+      {
+       "type": "sign",
+       "label": "Sidebar"
+      },
+      {
+       "type": "moment",
+       "text": "In 1851 the census counted 25,000 women who earned their living teaching and caring for other women’s children.",
+       "short": "In the census"
+      },
+      {
+       "type": "moment",
+       "text": "A governess was rarely invited to sit down to dinner with her employers, even when they were kind.",
+       "short": "A governess was"
+      },
+      {
+       "type": "moment",
+       "text": "In 1841 the Governesses’ Benevolent Institution was set up to help some governesses with pensions.",
+       "short": "In the Governesses’"
+      },
+      {
+       "type": "moment",
+       "text": "Most governesses lived with their employers and were paid a small salary on top of their board and lodging.",
+       "short": "Most governesses"
+      },
+      {
+       "type": "moment",
+       "text": "Charlotte Brontë’s own letters about her first post as a governess, in 1839, are printed in Gaskell’s biography.",
+       "short": "Charlotte Bront s"
+      },
+      {
+       "type": "moment",
+       "text": "“a private governess has no existence, is not considered as a living rational being”",
+       "short": "a private governess"
+      }
+     ]
+    },
+    {
+     "name": "Where Is Jane?",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The leads"
+      },
+      {
+       "type": "sign",
+       "label": "Third storey"
+      },
+      {
+       "type": "sign",
+       "label": "Bedrooms and gallery"
+      },
+      {
+       "type": "sign",
+       "label": "Ground floor"
+      },
+      {
+       "type": "moment",
+       "text": "“gay blue chintz window curtains”",
+       "short": "gay blue chintz"
+      },
+      {
+       "type": "moment",
+       "text": "“Leaning over the battlements and looking far down”",
+       "short": "Leaning over the"
+      },
+      {
+       "type": "moment",
+       "text": "“narrow, low, and dim, with only one little window at the far end”",
+       "short": "narrow low and"
+      },
+      {
+       "type": "moment",
+       "text": "“a bronze lamp pendent from the ceiling”",
+       "short": "a bronze lamp"
+      },
+      {
+       "type": "moment",
+       "text": "“A very chill and vault-like air pervaded the stairs and gallery”",
+       "short": "A very chill"
+      },
+      {
+       "type": "moment",
+       "text": "“bedsteads of a hundred years old”",
+       "short": "bedsteads of a"
+      },
+      {
+       "type": "moment",
+       "text": "“A snug small room; a round table by a cheerful fire”",
+       "short": "A snug small"
+      },
+      {
+       "type": "moment",
+       "text": "“a Turkey carpet, walnut-panelled walls, one vast window rich in stained glass”",
+       "short": "a Turkey carpet"
+      }
+     ]
+    },
+    {
+     "name": "The Third Storey",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Shut in"
+      },
+      {
+       "type": "sign",
+       "label": "Light and dark"
+      },
+      {
+       "type": "sign",
+       "label": "The past"
+      },
+      {
+       "type": "sign",
+       "label": "Something strange"
+      },
+      {
+       "type": "moment",
+       "text": "“its two rows of small black doors all shut”",
+       "short": "its two rows"
+      },
+      {
+       "type": "moment",
+       "text": "“the attic seemed black as a vault”",
+       "short": "the attic seemed"
+      },
+      {
+       "type": "moment",
+       "text": "“wrought by fingers that for two generations had been coffin-dust”",
+       "short": "wrought by fingers"
+      },
+      {
+       "type": "moment",
+       "text": "“It was a curious laugh; distinct, formal, mirthless.”",
+       "short": "It was a"
+      },
+      {
+       "type": "moment",
+       "text": "“shut in, some of them, with doors of oak”",
+       "short": "shut in some"
+      },
+      {
+       "type": "moment",
+       "text": "“the pallid gleam of moonlight”",
+       "short": "the pallid gleam"
+      },
+      {
+       "type": "moment",
+       "text": "“the aspect of a home of the past: a shrine of memory”",
+       "short": "the aspect of"
+      },
+      {
+       "type": "moment",
+       "text": "“the laugh was as tragic, as preternatural a laugh as any I ever heard”",
+       "short": "the laugh was"
+      }
+     ]
+    },
+    {
+     "name": "Read",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "p107",
+       "artist": "F. H. Townsend",
+       "label": "“I was mortally afraid of its trampling fore-feet.”",
+       "alt": "Pen-and-ink plate: on a frozen lane Jane holds out a hand toward a rearing horse while its rider struggles behind it",
+       "caption": "illustration for Jane Eyre (1897)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w3-lesson2-fireside-and-fire.html",
+   "week": 3,
+   "lesson": 2,
+   "title": "Fireside and Fire",
+   "activities": [
+    {
+     "name": "Set Up and Delivered",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "What it sets up"
+      },
+      {
+       "type": "sign",
+       "label": "What it delivers"
+      },
+      {
+       "type": "moment",
+       "text": "“a lion-like creature with long hair and a huge head”",
+       "short": "a lion-like creature"
+      },
+      {
+       "type": "moment",
+       "text": "“only a traveller taking the short cut to Millcote”",
+       "short": "only a traveller"
+      },
+      {
+       "type": "moment",
+       "text": "“Nothing ever rode the Gytrash: it was always alone”",
+       "short": "Nothing ever rode"
+      },
+      {
+       "type": "moment",
+       "text": "“I cannot think of leaving you, sir, at so late an hour”",
+       "short": "I cannot think"
+      },
+      {
+       "type": "moment",
+       "text": "“Madam, I should like some tea”",
+       "short": "Madam I should"
+      },
+      {
+       "type": "moment",
+       "text": "“He went on as a statue would, that is, he neither spoke nor moved.”",
+       "short": "He went on"
+      },
+      {
+       "type": "moment",
+       "text": "“Mr. Rochester would be glad if you and your pupil would take tea with him”",
+       "short": "Mr Rochester would"
+      },
+      {
+       "type": "moment",
+       "text": "“I always dress for the evening when Mr. Rochester is here.”",
+       "short": "I always dress"
+      }
+     ]
+    },
+    {
+     "name": "Adding Up",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Chapter XI"
+      },
+      {
+       "type": "sign",
+       "label": "Chapter XII"
+      },
+      {
+       "type": "sign",
+       "label": "Chapter XIII"
+      },
+      {
+       "type": "sign",
+       "label": "Chapter XIV"
+      },
+      {
+       "type": "sign",
+       "label": "Chapter XV"
+      },
+      {
+       "type": "moment",
+       "text": "“I have a past existence, a series of deeds, a colour of life to contemplate within my own breast”",
+       "short": "I have a"
+      },
+      {
+       "type": "moment",
+       "text": "“Dread remorse when you are tempted to err”",
+       "short": "Dread remorse when"
+      },
+      {
+       "type": "moment",
+       "text": "“Tongues of flame darted round the bed”",
+       "short": "Tongues of flame"
+      },
+      {
+       "type": "moment",
+       "text": "“I not unfrequently heard Grace Poole’s laugh”",
+       "short": "I not unfrequently"
+      },
+      {
+       "type": "moment",
+       "text": "“uttered, as it seemed, at the very keyhole of my chamber door”",
+       "short": "uttered as it"
+      },
+      {
+       "type": "moment",
+       "text": "“I thought no more of Grace Poole, or the laugh”",
+       "short": "I thought no"
+      },
+      {
+       "type": "moment",
+       "text": "“It was a curious laugh; distinct, formal, mirthless.”",
+       "short": "It was a"
+      },
+      {
+       "type": "moment",
+       "text": "“he has painful thoughts, no doubt, to harass him”",
+       "short": "he has painful"
+      }
+     ]
+    },
+    {
+     "name": "Read",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "p140",
+       "artist": "F. H. Townsend",
+       "label": "“What is it? and who did it?” he asked.",
+       "alt": "Pen-and-ink plate: in a smoky bedchamber a man holds a candle toward the burning bed-curtains while a young woman stands beside him",
+       "caption": "illustration for Jane Eyre (1897)"
+      }
+     ]
+    },
+    {
+     "name": "Thornfield by Night",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The gallery"
+      },
+      {
+       "type": "sign",
+       "label": "The third-storey corridor"
+      },
+      {
+       "type": "sign",
+       "label": "Mr. Rochester’s door"
+      },
+      {
+       "type": "sign",
+       "label": "The stair"
+      },
+      {
+       "type": "moment",
+       "text": "The steps and banisters were of oak; the staircase window was high and latticed",
+       "short": "The steps and"
+      },
+      {
+       "type": "moment",
+       "text": "I lingered in the long passage to which this led, separating the front and back rooms of the third storey",
+       "short": "I lingered in"
+      },
+      {
+       "type": "moment",
+       "text": "There was a candle burning just outside, and on the matting in the gallery.",
+       "short": "There was a"
+      },
+      {
+       "type": "moment",
+       "text": "Something gurgled and moaned.",
+       "short": "Something gurgled"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w3-lesson3-writers-desk.html",
+   "week": 3,
+   "lesson": 3,
+   "title": "The Writer's Desk",
+   "activities": [
+    {
+     "name": "Participial and Absolute Phrases",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Describes one noun"
+      },
+      {
+       "type": "sign",
+       "label": "Adds to the whole scene"
+      },
+      {
+       "type": "moment",
+       "text": "“Leaning over the battlements”",
+       "short": "Leaning over the"
+      },
+      {
+       "type": "moment",
+       "text": "“his foot supported by the cushion”",
+       "short": "his foot supported"
+      },
+      {
+       "type": "moment",
+       "text": "“This achieved”",
+       "short": "This achieved"
+      },
+      {
+       "type": "moment",
+       "text": "“basking in the light and heat of a superb fire”",
+       "short": "basking in the"
+      },
+      {
+       "type": "moment",
+       "text": "“Having once caught the bridle”",
+       "short": "Having once caught"
+      },
+      {
+       "type": "moment",
+       "text": "“her orb seeming to look up as she left the hill-tops”",
+       "short": "her orb seeming"
+      }
+     ]
+    },
+    {
+     "name": "Match",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "To make an offense seem less serious"
+      },
+      {
+       "type": "sign",
+       "label": "The state of being quiet, still, or inactive"
+      },
+      {
+       "type": "sign",
+       "label": "An impulsive change of mind"
+      },
+      {
+       "type": "sign",
+       "label": "Seeking and enjoying the company of others"
+      },
+      {
+       "type": "sign",
+       "label": "Ready and willing to be taught"
+      },
+      {
+       "type": "moment",
+       "text": "caprice",
+       "short": "caprice"
+      },
+      {
+       "type": "moment",
+       "text": "docile",
+       "short": "docile"
+      },
+      {
+       "type": "moment",
+       "text": "gregarious",
+       "short": "gregarious"
+      },
+      {
+       "type": "moment",
+       "text": "palliate",
+       "short": "palliate"
+      },
+      {
+       "type": "moment",
+       "text": "quiescence",
+       "short": "quiescence"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w3-lesson4-what-the-house-withholds.html",
+   "week": 3,
+   "lesson": 4,
+   "title": "What the House Withholds",
+   "activities": [
+    {
+     "name": "The Case File",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "What it withholds"
+      },
+      {
+       "type": "sign",
+       "label": "What it repeats"
+      },
+      {
+       "type": "sign",
+       "label": "Where it is placed"
+      },
+      {
+       "type": "moment",
+       "text": "“its two rows of small black doors all shut”",
+       "short": "its two rows"
+      },
+      {
+       "type": "moment",
+       "text": "“steps retreated up the gallery towards the third-storey staircase”",
+       "short": "steps retreated up"
+      },
+      {
+       "type": "moment",
+       "text": "“the unnatural sound was reiterated”",
+       "short": "the unnatural sound"
+      },
+      {
+       "type": "moment",
+       "text": "“perhaps Grace Poole”",
+       "short": "perhaps Grace Poole"
+      },
+      {
+       "type": "moment",
+       "text": "“it is as I thought”",
+       "short": "it is as"
+      },
+      {
+       "type": "moment",
+       "text": "“at the very keyhole of my chamber door”",
+       "short": "at the very"
+      },
+      {
+       "type": "moment",
+       "text": "“I not unfrequently heard Grace Poole’s laugh”",
+       "short": "I not unfrequently"
+      },
+      {
+       "type": "moment",
+       "text": "“the same peal, the same low, slow ha! ha!”",
+       "short": "the same peal"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w4-lesson1-the-house-party.html",
+   "week": 4,
+   "lesson": 1,
+   "title": "The House Party",
+   "activities": [
+    {
+     "name": "The Three Charades",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "First rising"
+      },
+      {
+       "type": "sign",
+       "label": "Second rising"
+      },
+      {
+       "type": "sign",
+       "label": "Third rising"
+      },
+      {
+       "type": "moment",
+       "text": "A woman lifts a pitcher at a marble basin, and a man beside her shows her bracelets",
+       "short": "A woman lifts"
+      },
+      {
+       "type": "moment",
+       "text": "A man in chains sits at a plain table by a dim lantern",
+       "short": "A man in"
+      },
+      {
+       "type": "moment",
+       "text": "A woman in a veil and wreath kneels beside Mr. Rochester while a man in a sheet holds a book",
+       "short": "A woman in"
+      }
+     ]
+    },
+    {
+     "name": "Read",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "plate184",
+       "artist": "F. H. Townsend",
+       "label": "Miss Ingram with her book, and Jane at the window.",
+       "alt": "Pen-and-ink plate: Miss Ingram seated with a book on her lap, a piano at her side, and Jane half hidden behind a curtain",
+       "caption": "illustration for Jane Eyre (1897)"
+      }
+     ]
+    },
+    {
+     "name": "The Drawing-Room",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The window-seat"
+      },
+      {
+       "type": "sign",
+       "label": "The piano"
+      },
+      {
+       "type": "sign",
+       "label": "The charade’s stage"
+      },
+      {
+       "type": "sign",
+       "label": "The fire"
+      },
+      {
+       "type": "moment",
+       "text": "I retired to a window-seat, and taking a book from a table near, endeavoured to read.",
+       "short": "I retired to"
+      },
+      {
+       "type": "moment",
+       "text": "Miss Ingram, who had now seated herself with proud grace at the piano, spreading out her snowy robes in queenly amplitude, commenced a brilliant prelude",
+       "short": "Miss Ingram who"
+      },
+      {
+       "type": "moment",
+       "text": "Then appeared the magnificent figure of Miss Ingram, clad in white, a long veil on her head, and a wreath of roses round her brow",
+       "short": "Then appeared the"
+      },
+      {
+       "type": "moment",
+       "text": "Mr. Rochester, having quitted the Eshtons, stands on the hearth as solitary as she stands by the table",
+       "short": "Mr Rochester having"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w4-lesson2-the-fortune-teller.html",
+   "week": 4,
+   "lesson": 2,
+   "title": "The Fortune-Teller",
+   "activities": [
+    {
+     "name": "Probe or Parry",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Probe"
+      },
+      {
+       "type": "sign",
+       "label": "Parry"
+      },
+      {
+       "type": "moment",
+       "text": "“Why don’t you consult my art?”",
+       "short": "Why don’t you"
+      },
+      {
+       "type": "moment",
+       "text": "“I’m not silly.”",
+       "short": "I’m not silly"
+      },
+      {
+       "type": "moment",
+       "text": "“I don’t care about it, mother; you may please yourself: but I ought to warn you, I have no faith.”",
+       "short": "I don’t care"
+      },
+      {
+       "type": "moment",
+       "text": "“I came here to inquire, not to confess.”",
+       "short": "I came here"
+      },
+      {
+       "type": "moment",
+       "text": "“Is it known that Mr. Rochester is to be married?”",
+       "short": "Is it known"
+      },
+      {
+       "type": "moment",
+       "text": "“Well, Jane, do you know me?”",
+       "short": "Well Jane do"
+      },
+      {
+       "type": "moment",
+       "text": "“I cannot tell till I have thought it all over.”",
+       "short": "I cannot tell"
+      },
+      {
+       "type": "moment",
+       "text": "“Do you forgive me, Jane?”",
+       "short": "Do you forgive"
+      }
+     ]
+    },
+    {
+     "name": "The Night of the Wound",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "First"
+      },
+      {
+       "type": "sign",
+       "label": "Second"
+      },
+      {
+       "type": "sign",
+       "label": "Third"
+      },
+      {
+       "type": "sign",
+       "label": "Fourth"
+      },
+      {
+       "type": "sign",
+       "label": "Fifth"
+      },
+      {
+       "type": "moment",
+       "text": "Jane sponges the wounded man as the night drags on",
+       "short": "Jane sponges the"
+      },
+      {
+       "type": "moment",
+       "text": "The surgeon arrives at dawn and the man is driven away",
+       "short": "The surgeon arrives"
+      },
+      {
+       "type": "moment",
+       "text": "A cry tears through the night from above Jane’s room",
+       "short": "A cry tears"
+      },
+      {
+       "type": "moment",
+       "text": "Mr. Rochester asks Jane, in a low voice, whether she is up and dressed",
+       "short": "Mr Rochester asks"
+      },
+      {
+       "type": "moment",
+       "text": "Mr. Rochester tells the frightened guests it was only a nightmare",
+       "short": "Mr Rochester tells"
+      }
+     ]
+    },
+    {
+     "name": "Read",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "plate190",
+       "artist": "F. H. Townsend",
+       "label": "Jane before the fire, and the old woman in the chair.",
+       "alt": "Pen-and-ink plate: a young woman stands before a great fireplace while an old woman in a bonnet sits in an armchair at the hearth",
+       "caption": "illustration for Jane Eyre (1897)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w4-lesson3-writers-desk.html",
+   "week": 4,
+   "lesson": 3,
+   "title": "The Writer's Desk",
+   "activities": [
+    {
+     "name": "Match",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "A member of the lower classes"
+      },
+      {
+       "type": "sign",
+       "label": "Close observation of a person, especially one under suspicion"
+      },
+      {
+       "type": "sign",
+       "label": "Scornfully or cynically mocking"
+      },
+      {
+       "type": "sign",
+       "label": "Habitually untalkative"
+      },
+      {
+       "type": "sign",
+       "label": "Bitter, sharp animosity in speech or behavior"
+      },
+      {
+       "type": "moment",
+       "text": "sardonic",
+       "short": "sardonic"
+      },
+      {
+       "type": "moment",
+       "text": "acrimony",
+       "short": "acrimony"
+      },
+      {
+       "type": "moment",
+       "text": "taciturn",
+       "short": "taciturn"
+      },
+      {
+       "type": "moment",
+       "text": "plebeian",
+       "short": "plebeian"
+      },
+      {
+       "type": "moment",
+       "text": "surveillance",
+       "short": "surveillance"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w4-lesson4-a-meeting-of-equals.html",
+   "week": 4,
+   "lesson": 4,
+   "title": "A Meeting of Equals?",
+   "activities": [
+    {
+     "name": "The Evidence",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Jane holds her ground"
+      },
+      {
+       "type": "sign",
+       "label": "Rank gives the order"
+      },
+      {
+       "type": "moment",
+       "text": "“I want you,” he said: “come this way: take your time, and make no noise.”",
+       "short": "I want you"
+      },
+      {
+       "type": "moment",
+       "text": "“I think I shall not: I have never been tried yet.”",
+       "short": "I think I"
+      },
+      {
+       "type": "moment",
+       "text": "“I expect you to appear in the drawing-room every evening; it is my wish; don’t neglect it.”",
+       "short": "I expect you"
+      },
+      {
+       "type": "moment",
+       "text": "“It is scarcely fair, sir.”",
+       "short": "It is scarcely"
+      },
+      {
+       "type": "moment",
+       "text": "“Hold the candle,” said Mr. Rochester, and I took it.",
+       "short": "Hold the candle"
+      },
+      {
+       "type": "moment",
+       "text": "“But, mother, I did not come to hear Mr. Rochester’s fortune: I came to hear my own”",
+       "short": "But mother I"
+      },
+      {
+       "type": "moment",
+       "text": "“Now, Jane, trip on before us away to the backstairs”",
+       "short": "Now Jane trip"
+      },
+      {
+       "type": "moment",
+       "text": "“Wonder and self-congratulation, sir.”",
+       "short": "Wonder and"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "studio2-script-and-storyboard.html",
+   "week": 4,
+   "lesson": 5,
+   "title": "Script and Storyboard",
+   "activities": [
+    {
+     "name": "Two Kinds of Script",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Scene heading"
+      },
+      {
+       "type": "sign",
+       "label": "Action"
+      },
+      {
+       "type": "sign",
+       "label": "Spoken: dialogue or voice-over"
+      },
+      {
+       "type": "moment",
+       "text": "INT. RED-ROOM, GATESHEAD. NIGHT.",
+       "short": "INT RED ROOM GATESHEAD"
+      },
+      {
+       "type": "moment",
+       "text": "Jane presses her back to the locked door. The mirror shows a small pale stranger.",
+       "short": "Jane presses her back"
+      },
+      {
+       "type": "moment",
+       "text": "JANE (V.O.): Unjust!—unjust!",
+       "short": "JANE V O Unjust"
+      },
+      {
+       "type": "moment",
+       "text": "NARRATOR (V.O.): In 1847, a girl locked in a room was not news. Brontë made it news.",
+       "short": "NARRATOR V O In"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w5-lesson1-the-orchard.html",
+   "week": 5,
+   "lesson": 1,
+   "title": "The Orchard",
+   "activities": [
+    {
+     "name": "Which Signal?",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Reciprocal address"
+      },
+      {
+       "type": "sign",
+       "label": "A refusal that holds"
+      },
+      {
+       "type": "sign",
+       "label": "Plain speech"
+      },
+      {
+       "type": "sign",
+       "label": "Self-naming"
+      },
+      {
+       "type": "moment",
+       "text": "Rochester: “Jane, will you marry me?”",
+       "short": "Rochester Jane will"
+      },
+      {
+       "type": "moment",
+       "text": "Jane: “Till I can’t help it.”",
+       "short": "Jane Till I"
+      },
+      {
+       "type": "moment",
+       "text": "Jane: “Don’t flatter me.”",
+       "short": "Jane Don’t flatter"
+      },
+      {
+       "type": "moment",
+       "text": "Jane: “I am no bird; and no net ensnares me”",
+       "short": "Jane I am"
+      },
+      {
+       "type": "moment",
+       "text": "Jane: “Dear Edward!”",
+       "short": "Jane Dear Edward"
+      },
+      {
+       "type": "moment",
+       "text": "Jane: “Indeed, begging your pardon, sir, I shall not.”",
+       "short": "Jane Indeed begging"
+      },
+      {
+       "type": "moment",
+       "text": "Jane: “I only want an easy mind, sir; not crushed by crowded obligations.”",
+       "short": "Jane I only"
+      },
+      {
+       "type": "moment",
+       "text": "Jane: “I am your plain, Quakerish governess.”",
+       "short": "Jane I am"
+      }
+     ]
+    },
+    {
+     "name": "The Orchard at Dusk",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The laurel walk"
+      },
+      {
+       "type": "sign",
+       "label": "The wicket gate"
+      },
+      {
+       "type": "sign",
+       "label": "The horse-chestnut"
+      },
+      {
+       "type": "sign",
+       "label": "The house"
+      },
+      {
+       "type": "moment",
+       "text": "“Pity!”",
+       "short": "Pity"
+      },
+      {
+       "type": "moment",
+       "text": "The moth roamed away.",
+       "short": "The moth roamed"
+      },
+      {
+       "type": "moment",
+       "text": "“I tell you I must go!”",
+       "short": "I tell you"
+      },
+      {
+       "type": "moment",
+       "text": "The rain rushed down.",
+       "short": "The rain rushed"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w5-lesson2-the-veil-and-the-vow.html",
+   "week": 5,
+   "lesson": 2,
+   "title": "The Veil and the Vow",
+   "activities": [
+    {
+     "name": "Dream, Waking, or Explained?",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "A dream image"
+      },
+      {
+       "type": "sign",
+       "label": "A waking fact"
+      },
+      {
+       "type": "sign",
+       "label": "Rochester’s explanation"
+      },
+      {
+       "type": "moment",
+       "text": "“a form emerged from the closet; it took the light, held it aloft”",
+       "short": "a form emerged"
+      },
+      {
+       "type": "moment",
+       "text": "“the veil, torn from top to bottom in two halves”",
+       "short": "the veil torn"
+      },
+      {
+       "type": "moment",
+       "text": "“I was burdened with the charge of a little child”",
+       "short": "I was burdened"
+      },
+      {
+       "type": "moment",
+       "text": "Rochester: “It was half dream, half reality.”",
+       "short": "Rochester It was"
+      },
+      {
+       "type": "moment",
+       "text": "Rochester: “The creature of an over-stimulated brain; that is certain.”",
+       "short": "Rochester The"
+      },
+      {
+       "type": "moment",
+       "text": "“I saw you like a speck on a white track, lessening every moment”",
+       "short": "I saw you"
+      },
+      {
+       "type": "moment",
+       "text": "“Thornfield Hall was a dreary ruin, the retreat of bats and owls”",
+       "short": "Thornfield Hall was"
+      }
+     ]
+    },
+    {
+     "name": "Who Is Speaking?",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Feeling"
+      },
+      {
+       "type": "sign",
+       "label": "The voice that holds"
+      },
+      {
+       "type": "moment",
+       "text": "“Think of his misery; think of his danger”",
+       "short": "Think of his"
+      },
+      {
+       "type": "moment",
+       "text": "“I care for myself.”",
+       "short": "I care for"
+      },
+      {
+       "type": "moment",
+       "text": "“Who in the world cares for you?”",
+       "short": "Who in the"
+      },
+      {
+       "type": "moment",
+       "text": "“Laws and principles are not for the times when there is no temptation”",
+       "short": "Laws and principles"
+      },
+      {
+       "type": "moment",
+       "text": "“soothe him; save him; love him”",
+       "short": "soothe him save"
+      },
+      {
+       "type": "moment",
+       "text": "“I will keep the law given by God; sanctioned by man.”",
+       "short": "I will keep"
+      }
+     ]
+    },
+    {
+     "name": "Read",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "p272",
+       "artist": "F. H. Townsend",
+       "label": "illustration for Jane Eyre (1897)",
+       "alt": "Pen-and-ink plate: a tall figure with long dark hair holds a torn veil above her head in a candlelit bedchamber, while a woman watches from the bed"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w5-lesson3-writers-desk.html",
+   "week": 5,
+   "lesson": 3,
+   "title": "The Writer's Desk",
+   "activities": [
+    {
+     "name": "Match",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Exhaustion from lack of food or strength"
+      },
+      {
+       "type": "sign",
+       "label": "A focal point of attention and admiration"
+      },
+      {
+       "type": "sign",
+       "label": "Greedy for wealth"
+      },
+      {
+       "type": "sign",
+       "label": "Impossible to overcome"
+      },
+      {
+       "type": "sign",
+       "label": "To make amends for a wrong"
+      },
+      {
+       "type": "moment",
+       "text": "expiate",
+       "short": "expiate"
+      },
+      {
+       "type": "moment",
+       "text": "insuperable",
+       "short": "insuperable"
+      },
+      {
+       "type": "moment",
+       "text": "cynosure",
+       "short": "cynosure"
+      },
+      {
+       "type": "moment",
+       "text": "avaricious",
+       "short": "avaricious"
+      },
+      {
+       "type": "moment",
+       "text": "inanition",
+       "short": "inanition"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w5-lesson4-self-respect-or-fear.html",
+   "week": 5,
+   "lesson": 4,
+   "title": "Self-Respect or Fear?",
+   "activities": [
+    {
+     "name": "The Evidence",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Self-respect"
+      },
+      {
+       "type": "sign",
+       "label": "Fear"
+      },
+      {
+       "type": "sign",
+       "label": "Love for him"
+      },
+      {
+       "type": "moment",
+       "text": "Jane: “I should fear even to cross his path now”",
+       "short": "Jane I should"
+      },
+      {
+       "type": "moment",
+       "text": "Jane: “I shuddered to hear the infatuated assertion.”",
+       "short": "Jane I shuddered"
+      },
+      {
+       "type": "moment",
+       "text": "Jane: “Laws and principles are not for the times when there is no temptation”",
+       "short": "Jane Laws and"
+      },
+      {
+       "type": "moment",
+       "text": "Jane: “Not a human being that ever lived could wish to be loved better than I was loved”",
+       "short": "Jane Not a"
+      },
+      {
+       "type": "moment",
+       "text": "Jane: “I care for myself.”",
+       "short": "Jane I care"
+      },
+      {
+       "type": "moment",
+       "text": "Jane: “I longed to be his; I panted to return”",
+       "short": "Jane I longed"
+      },
+      {
+       "type": "moment",
+       "text": "Jane: “I shook, I feared”",
+       "short": "Jane I shook"
+      },
+      {
+       "type": "moment",
+       "text": "Jane: “Preconceived opinions, foregone determinations, are all I have at this hour to stand by”",
+       "short": "Jane Preconceived"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w6-lesson1-what-is-left.html",
+   "week": 6,
+   "lesson": 1,
+   "title": "What Is Left",
+   "activities": [
+    {
+     "name": "Falls Away, Stays",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Falls away"
+      },
+      {
+       "type": "sign",
+       "label": "Stays"
+      },
+      {
+       "type": "moment",
+       "text": "“I am no beggar; any more than yourself or your young ladies.”",
+       "short": "I am no"
+      },
+      {
+       "type": "moment",
+       "text": "“Not a tie holds me to human society at this moment”",
+       "short": "Not a tie"
+      },
+      {
+       "type": "moment",
+       "text": "“It trembled for Mr. Rochester and his doom”",
+       "short": "It trembled for"
+      },
+      {
+       "type": "moment",
+       "text": "“I forgot to take my parcel out of the pocket of the coach”",
+       "short": "I forgot to"
+      },
+      {
+       "type": "moment",
+       "text": "“I have kept myself; and, I trust, shall keep myself again.”",
+       "short": "I have kept"
+      },
+      {
+       "type": "moment",
+       "text": "“I was not possessed of another shilling in the world”",
+       "short": "I was not"
+      },
+      {
+       "type": "moment",
+       "text": "“Show me how to work, or how to seek work: that is all I now ask”",
+       "short": "Show me how"
+      },
+      {
+       "type": "moment",
+       "text": "“My name is Jane Elliott.”",
+       "short": "My name is"
+      },
+      {
+       "type": "moment",
+       "text": "“I did say so; and it is the name by which I think it expedient to be called at present, but it is not my real name”",
+       "short": "I did say"
+      },
+      {
+       "type": "moment",
+       "text": "“the footing of fortitude was gone”",
+       "short": "the footing of"
+      }
+     ]
+    },
+    {
+     "name": "Two Nights on the Moor",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The first night"
+      },
+      {
+       "type": "sign",
+       "label": "The night of the rain"
+      },
+      {
+       "type": "moment",
+       "text": "“a kindly star twinkled just above the chasm ridge”",
+       "short": "a kindly star"
+      },
+      {
+       "type": "moment",
+       "text": "“Shall I be an outcast again this night?”",
+       "short": "Shall I be"
+      },
+      {
+       "type": "moment",
+       "text": "“I touched the heath: it was dry, and yet warm with the heat of the summer day.”",
+       "short": "I touched the"
+      },
+      {
+       "type": "moment",
+       "text": "“the rain fell fast, wetting me afresh to the skin”",
+       "short": "the rain fell"
+      },
+      {
+       "type": "moment",
+       "text": "“Nature seemed to me benign and good”",
+       "short": "Nature seemed to"
+      },
+      {
+       "type": "moment",
+       "text": "“While the rain descends so, must I lay my head on the cold, drenched ground?”",
+       "short": "While the rain"
+      },
+      {
+       "type": "moment",
+       "text": "“I folded my shawl double, and spread it over me for a coverlet”",
+       "short": "I folded my"
+      },
+      {
+       "type": "moment",
+       "text": "“I sank down where I stood, and hid my face against the ground.”",
+       "short": "I sank down"
+      }
+     ]
+    },
+    {
+     "name": "Read",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "p311",
+       "artist": "F. H. Townsend",
+       "label": "“I said my evening prayers.”",
+       "alt": "Pen-and-ink plate: Jane kneels in prayer at the foot of a great crag on the moor, tall grass round her, rain-strokes in the sky",
+       "caption": "illustration for Jane Eyre (1897)"
+      },
+      {
+       "type": "picture",
+       "img": "p316",
+       "artist": "F. H. Townsend",
+       "label": "“Will you give me that?” I asked.",
+       "alt": "Pen-and-ink plate: a girl with a bowl stands in a farmyard before a pig, and a woman in a shawl reaches out an arm toward her",
+       "caption": "illustration for Jane Eyre (1897)"
+      },
+      {
+       "type": "picture",
+       "img": "p323",
+       "artist": "F. H. Townsend",
+       "label": "“Hush, Hannah! I have a word to say to the woman.”",
+       "alt": "Pen-and-ink plate: Jane crouches on a doorstep in driving rain while a tall figure in a long cloak stands over her",
+       "caption": "illustration for Jane Eyre (1897)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w6-lesson2-what-a-choice-says.html",
+   "week": 6,
+   "lesson": 2,
+   "title": "What a Choice Says",
+   "activities": [
+    {
+     "name": "What a Choice Says",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "He refuses her for his work"
+      },
+      {
+       "type": "sign",
+       "label": "He says plainly how cold he is"
+      },
+      {
+       "type": "sign",
+       "label": "She trades money for a family"
+      },
+      {
+       "type": "sign",
+       "label": "She treats money as justice, not a prize"
+      },
+      {
+       "type": "moment",
+       "text": "“Rosamond a missionary’s wife? No!”",
+       "short": "Rosamond a"
+      },
+      {
+       "type": "moment",
+       "text": "“I like Moor House, and I will live at Moor House”",
+       "short": "I like Moor"
+      },
+      {
+       "type": "moment",
+       "text": "“a cold, hard, ambitious man”",
+       "short": "a cold hard"
+      },
+      {
+       "type": "moment",
+       "text": "“it is fully as much a matter of feeling as of conscience”",
+       "short": "it is fully"
+      },
+      {
+       "type": "moment",
+       "text": "“I want my kindred: those with whom I have full fellow-feeling.”",
+       "short": "I want my"
+      },
+      {
+       "type": "moment",
+       "text": "“a calm, unwarped consciousness that she would not make me a good wife”",
+       "short": "a calm unwarped"
+      },
+      {
+       "type": "moment",
+       "text": "“could never be mine in justice, though it might in law”",
+       "short": "could never be"
+      },
+      {
+       "type": "moment",
+       "text": "“Reason, and not feeling, is my guide”",
+       "short": "Reason and not"
+      }
+     ]
+    },
+    {
+     "name": "St. John’s Pressure",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "He asks for her work, not her heart"
+      },
+      {
+       "type": "sign",
+       "label": "He allows no way but marriage"
+      },
+      {
+       "type": "sign",
+       "label": "He makes her refusal a wrong against God"
+      },
+      {
+       "type": "sign",
+       "label": "He tells her what she was made for"
+      },
+      {
+       "type": "moment",
+       "text": "“I want a wife: the sole helpmeet I can influence efficiently in life, and retain absolutely till death.”",
+       "short": "I want a"
+      },
+      {
+       "type": "moment",
+       "text": "“Tremble lest in that case you should be numbered with those who have denied the faith, and are worse than infidels!”",
+       "short": "Tremble lest in"
+      },
+      {
+       "type": "moment",
+       "text": "“either our union must be consecrated and sealed by marriage, or it cannot exist”",
+       "short": "either our union"
+      },
+      {
+       "type": "moment",
+       "text": "“Adopted fraternity will not do in this case.”",
+       "short": "Adopted fraternity"
+      },
+      {
+       "type": "moment",
+       "text": "“God and nature intended you for a missionary’s wife.”",
+       "short": "God and nature"
+      },
+      {
+       "type": "moment",
+       "text": "“you are formed for labour, not for love”",
+       "short": "you are formed"
+      },
+      {
+       "type": "moment",
+       "text": "“it is not me you deny, but God”",
+       "short": "it is not"
+      },
+      {
+       "type": "moment",
+       "text": "“not for my pleasure, but for my Sovereign’s service”",
+       "short": "not for my"
+      }
+     ]
+    },
+    {
+     "name": "Read",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "p369",
+       "artist": "F. H. Townsend",
+       "label": "“And I am a hard woman,—impossible to put off.”",
+       "alt": "Pen-and-ink plate: in a plain room a young woman stands facing a tall man in a long caped coat who holds his hat; a round table with an open book and a candle stands beside them",
+       "caption": "illustration for Jane Eyre (1897)"
+      },
+      {
+       "type": "picture",
+       "img": "p389",
+       "artist": "F. H. Townsend",
+       "label": "He threw himself down on a swell of heath, and there lay still.",
+       "alt": "Pen-and-ink plate: a young woman in a bonnet sits against a boulder on a hillside of heath, and far behind her a man lies stretched on the slope",
+       "caption": "illustration for Jane Eyre (1897)"
+      }
+     ]
+    },
+    {
+     "name": "Moor House and Morton",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The moor"
+      },
+      {
+       "type": "sign",
+       "label": "The kitchen"
+      },
+      {
+       "type": "sign",
+       "label": "The schoolroom"
+      },
+      {
+       "type": "sign",
+       "label": "St. John's window recess"
+      },
+      {
+       "type": "moment",
+       "text": "The breeze was from the west: it came over the hills, sweet with scents of heath and rush; the sky was of stainless blue",
+       "short": "The breeze was"
+      },
+      {
+       "type": "moment",
+       "text": "St. John arrived first.",
+       "short": "St John arrived"
+      },
+      {
+       "type": "moment",
+       "text": "Rosamond Oliver kept her word in coming to visit me.",
+       "short": "Rosamond Oliver kept"
+      },
+      {
+       "type": "moment",
+       "text": "I showed him the volume on the shelf: he took it down, and withdrawing to his accustomed window recess, he began to read it.",
+       "short": "I showed him"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w6-lesson3-writers-desk.html",
+   "week": 6,
+   "lesson": 3,
+   "title": "The Writer's Desk",
+   "activities": [
+    {
+     "name": "Match",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Superiority or decisive advantage; domination"
+      },
+      {
+       "type": "sign",
+       "label": "A beggar"
+      },
+      {
+       "type": "sign",
+       "label": "Impossible to placate or appease"
+      },
+      {
+       "type": "sign",
+       "label": "Care or concern for another’s well-being"
+      },
+      {
+       "type": "sign",
+       "label": "To reason earnestly with someone to dissuade or correct"
+      },
+      {
+       "type": "moment",
+       "text": "mendicant",
+       "short": "mendicant"
+      },
+      {
+       "type": "moment",
+       "text": "expostulate",
+       "short": "expostulate"
+      },
+      {
+       "type": "moment",
+       "text": "solicitude",
+       "short": "solicitude"
+      },
+      {
+       "type": "moment",
+       "text": "ascendancy",
+       "short": "ascendancy"
+      },
+      {
+       "type": "moment",
+       "text": "implacable",
+       "short": "implacable"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w6-lesson4-why-reject-both.html",
+   "week": 6,
+   "lesson": 4,
+   "title": "Why Reject Both?",
+   "activities": [
+    {
+     "name": "The Two Offers",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Rochester offers"
+      },
+      {
+       "type": "sign",
+       "label": "St. John offers"
+      },
+      {
+       "type": "sign",
+       "label": "Rochester asks her to set aside"
+      },
+      {
+       "type": "sign",
+       "label": "St. John asks her to set aside"
+      },
+      {
+       "type": "moment",
+       "text": "“do you think you can live with me, and see me daily”",
+       "short": "do you think"
+      },
+      {
+       "type": "moment",
+       "text": "“Is it better to drive a fellow-creature to despair than to transgress a mere human law”",
+       "short": "Is it better"
+      },
+      {
+       "type": "moment",
+       "text": "“I can set you your task from hour to hour; stand by you always; help you from moment to moment.”",
+       "short": "I can set"
+      },
+      {
+       "type": "moment",
+       "text": "“merge all considerations in one purpose”",
+       "short": "merge all"
+      },
+      {
+       "type": "moment",
+       "text": "“Do you think God will be satisfied with half an oblation?”",
+       "short": "Do you think"
+      },
+      {
+       "type": "moment",
+       "text": "“I can trust you unreservedly”",
+       "short": "I can trust"
+      },
+      {
+       "type": "moment",
+       "text": "“There you shall live a happy, and guarded, and most innocent life.”",
+       "short": "There you shall"
+      },
+      {
+       "type": "moment",
+       "text": "“I offer you my hand, my heart, and a share of all my possessions.”",
+       "short": "I offer you"
+      }
+     ]
+    },
+    {
+     "name": "What She Holds Onto",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Her freedom and self-respect"
+      },
+      {
+       "type": "sign",
+       "label": "Her right to be loved"
+      },
+      {
+       "type": "moment",
+       "text": "“I cannot marry you and become part of you.”",
+       "short": "I cannot marry"
+      },
+      {
+       "type": "moment",
+       "text": "“The more solitary, the more friendless, the more unsustained I am, the more I will respect myself.”",
+       "short": "The more solitary"
+      },
+      {
+       "type": "moment",
+       "text": "“I scorn the counterfeit sentiment you offer”",
+       "short": "I scorn the"
+      },
+      {
+       "type": "moment",
+       "text": "“I am no bird; and no net ensnares me”",
+       "short": "I am no"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "studio3-look-sound-and-sources.html",
+   "week": 6,
+   "lesson": 5,
+   "title": "Look, Sound and Sources",
+   "activities": [
+    {
+     "name": "Sound",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Voice"
+      },
+      {
+       "type": "sign",
+       "label": "Effects, ambience, silence"
+      },
+      {
+       "type": "sign",
+       "label": "Music"
+      },
+      {
+       "type": "moment",
+       "text": "Jane's voice reading a line",
+       "short": "Jane's voice reading a"
+      },
+      {
+       "type": "moment",
+       "text": "Rain on the window of the red room",
+       "short": "Rain on the window"
+      },
+      {
+       "type": "moment",
+       "text": "A slow piano piece under the ending",
+       "short": "A slow piano piece"
+      },
+      {
+       "type": "moment",
+       "text": "Nothing at all, for three seconds",
+       "short": "Nothing at all for"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w7-lesson1-ferndean.html",
+   "week": 7,
+   "lesson": 1,
+   "title": "Ferndean",
+   "activities": [
+    {
+     "name": "At the Inn",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "He knows it first-hand"
+      },
+      {
+       "type": "sign",
+       "label": "He was told it, or he guesses"
+      },
+      {
+       "type": "moment",
+       "text": "“It was a terrible spectacle: I witnessed it myself.”",
+       "short": "It was a"
+      },
+      {
+       "type": "moment",
+       "text": "“Some say it was a just judgment on him”",
+       "short": "Some say it"
+      },
+      {
+       "type": "moment",
+       "text": "“I witnessed, and several more witnessed, Mr. Rochester ascend through the sky-light on to the roof”",
+       "short": "I witnessed and"
+      },
+      {
+       "type": "moment",
+       "text": "“I never saw her myself; but I’ve heard Leah, the house-maid, tell of her.”",
+       "short": "I never saw"
+      },
+      {
+       "type": "moment",
+       "text": "“I knew him from a boy, you see”",
+       "short": "I knew him"
+      },
+      {
+       "type": "moment",
+       "text": "“They guessed, ma’am: they guessed.”",
+       "short": "They guessed ma’am"
+      },
+      {
+       "type": "moment",
+       "text": "“before the engines arrived from Millcote, the building was one mass of flame”",
+       "short": "before the engines"
+      },
+      {
+       "type": "moment",
+       "text": "“many think he had better be dead”",
+       "short": "many think he"
+      }
+     ]
+    },
+    {
+     "name": "Read",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "plate",
+       "artist": "F. H. Townsend",
+       "label": "illustration for Jane Eyre (1897)",
+       "alt": "Pen drawing: a seated blind man holds the hand of a standing young woman in a long dark dress; a curtained window behind them"
+      }
+     ]
+    },
+    {
+     "name": "Ferndean",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The wood"
+      },
+      {
+       "type": "sign",
+       "label": "The front door"
+      },
+      {
+       "type": "sign",
+       "label": "The garden"
+      },
+      {
+       "type": "sign",
+       "label": "The parlour"
+      },
+      {
+       "type": "moment",
+       "text": "Iron gates between granite pillars showed me where to enter, and passing through them, I found myself at once in the twilight of close-ranked trees.",
+       "short": "Iron gates between"
+      },
+      {
+       "type": "moment",
+       "text": "The house presented two pointed gables in its front; the windows were latticed and narrow: the front door was narrow too, one step led up to it.",
+       "short": "The house presented"
+      },
+      {
+       "type": "moment",
+       "text": "Entering a portal, fastened only by a latch, I stood amidst a space of enclosed ground, from which the wood swept away in a semicircle.",
+       "short": "Entering a portal"
+      },
+      {
+       "type": "moment",
+       "text": "He put out his hand with a quick gesture, but not seeing where I stood, he did not touch me.",
+       "short": "He put out"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w7-lesson2-reader-i-married-him.html",
+   "week": 7,
+   "lesson": 2,
+   "title": "Reader, I Married Him",
+   "activities": [
+    {
+     "name": "Two Readings",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "A triumph of conscience"
+      },
+      {
+       "type": "sign",
+       "label": "A quiet compromise"
+      },
+      {
+       "type": "moment",
+       "text": "“I hold myself supremely blest”",
+       "short": "I hold myself"
+      },
+      {
+       "type": "moment",
+       "text": "“I meant to become her governess once more, but I soon found this impracticable”",
+       "short": "I meant to"
+      },
+      {
+       "type": "moment",
+       "text": "“we are precisely suited in character”",
+       "short": "we are precisely"
+      },
+      {
+       "type": "moment",
+       "text": "“I was then his vision, as I am still his right hand”",
+       "short": "I was then"
+      },
+      {
+       "type": "moment",
+       "text": "“I am my husband’s life as fully as he is mine”",
+       "short": "I am my"
+      },
+      {
+       "type": "moment",
+       "text": "“he cannot read or write much”",
+       "short": "he cannot read"
+      }
+     ]
+    },
+    {
+     "name": "Read",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "plate",
+       "artist": "F. H. Townsend",
+       "label": "illustration for Jane Eyre (1897)",
+       "alt": "Pen drawing: a young woman in a full skirt sits by a window while a tall man in a dark coat stands over her"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w7-lesson3-writers-desk.html",
+   "week": 7,
+   "lesson": 3,
+   "title": "The Writer's Desk",
+   "activities": [
+    {
+     "name": "Match",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The act of making one thing subordinate to another"
+      },
+      {
+       "type": "sign",
+       "label": "A large destructive fire"
+      },
+      {
+       "type": "sign",
+       "label": "Went along without protest"
+      },
+      {
+       "type": "sign",
+       "label": "Strong and imposing"
+      },
+      {
+       "type": "sign",
+       "label": "A frank admission"
+      },
+      {
+       "type": "moment",
+       "text": "conflagration",
+       "short": "conflagration"
+      },
+      {
+       "type": "moment",
+       "text": "avowal",
+       "short": "avowal"
+      },
+      {
+       "type": "moment",
+       "text": "stalwart",
+       "short": "stalwart"
+      },
+      {
+       "type": "moment",
+       "text": "acquiesced",
+       "short": "acquiesced"
+      },
+      {
+       "type": "moment",
+       "text": "subjugation",
+       "short": "subjugation"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w7-lesson4-triumph-or-compromise.html",
+   "week": 7,
+   "lesson": 4,
+   "title": "Triumph or Compromise?",
+   "activities": [
+    {
+     "name": "The Case",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "triumph of conscience"
+      },
+      {
+       "type": "sign",
+       "label": "quiet compromise"
+      },
+      {
+       "type": "moment",
+       "text": "I hold myself supremely blest",
+       "short": "I hold myself"
+      },
+      {
+       "type": "moment",
+       "text": "I was then his vision, as I am still his right hand",
+       "short": "I was then"
+      },
+      {
+       "type": "moment",
+       "text": "he never will marry now",
+       "short": "he never will"
+      },
+      {
+       "type": "moment",
+       "text": "Amen; even so come, Lord Jesus!",
+       "short": "Amen even so"
+      }
+     ]
+    },
+    {
+     "name": "A Life in Five Places",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Gateshead"
+      },
+      {
+       "type": "sign",
+       "label": "Lowood"
+      },
+      {
+       "type": "sign",
+       "label": "Thornfield"
+      },
+      {
+       "type": "sign",
+       "label": "Moor House"
+      },
+      {
+       "type": "sign",
+       "label": "Ferndean"
+      },
+      {
+       "type": "moment",
+       "text": "I am not deceitful: if I were, I should say I loved you",
+       "short": "I am not"
+      },
+      {
+       "type": "moment",
+       "text": "grant me at least a new servitude!",
+       "short": "grant me at"
+      },
+      {
+       "type": "moment",
+       "text": "I am no bird; and no net ensnares me; I am a free human being with an independent will",
+       "short": "I am no"
+      },
+      {
+       "type": "moment",
+       "text": "I scorn your idea of love",
+       "short": "I scorn your"
+      },
+      {
+       "type": "moment",
+       "text": "I am my own mistress",
+       "short": "I am my"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w8-lesson1-the-workshop.html",
+   "week": 8,
+   "lesson": 1,
+   "title": "The Workshop",
+   "activities": [
+    {
+     "name": "Sort the Parts",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Headline"
+      },
+      {
+       "type": "sign",
+       "label": "Standfirst"
+      },
+      {
+       "type": "sign",
+       "label": "Lead"
+      },
+      {
+       "type": "sign",
+       "label": "Section heading"
+      },
+      {
+       "type": "sign",
+       "label": "Pull-quote"
+      },
+      {
+       "type": "sign",
+       "label": "Sidebar"
+      },
+      {
+       "type": "sign",
+       "label": "Source list"
+      },
+      {
+       "type": "moment",
+       "text": "Why the Town Keeps Painting It",
+       "short": "Why the Town"
+      },
+      {
+       "type": "moment",
+       "text": "How a payphone worked: a caller lifted the receiver, put in coins, and dialed.",
+       "short": "How a payphone"
+      },
+      {
+       "type": "moment",
+       "text": "“It is the one thing here that never changed.” Dele Okafor, shopkeeper",
+       "short": "It is the"
+      },
+      {
+       "type": "moment",
+       "text": "The Last Red Telephone Box in Marlow Green",
+       "short": "The Last Red"
+      },
+      {
+       "type": "moment",
+       "text": "Okafor, Dele. Interview with the author. 9 Nov. 2024.",
+       "short": "Okafor Dele"
+      },
+      {
+       "type": "moment",
+       "text": "It has not carried a call in years, and the town will not let it go.",
+       "short": "It has not"
+      },
+      {
+       "type": "moment",
+       "text": "Every winter, someone in Marlow Green climbs a ladder with a pot of red paint, though nobody has made a call from the box in years.",
+       "short": "Every winter someone"
+      }
+     ]
+    },
+    {
+     "name": "Four Rooms at Thornfield",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Jane’s room"
+      },
+      {
+       "type": "sign",
+       "label": "The room on the third storey"
+      },
+      {
+       "type": "sign",
+       "label": "The drawing-room fire"
+      },
+      {
+       "type": "sign",
+       "label": "The library fire"
+      },
+      {
+       "type": "moment",
+       "text": "I thought that a fairer era of life was beginning for me, one that was to have its flowers and pleasures, as well as its thorns and toils.",
+       "short": "I thought that"
+      },
+      {
+       "type": "moment",
+       "text": "Here then I was in the third storey, fastened into one of its mystic cells; night around me",
+       "short": "Here then I"
+      },
+      {
+       "type": "moment",
+       "text": "I noticed her; I am a judge of physiognomy, and in hers I see all the faults of her class.",
+       "short": "I noticed her"
+      },
+      {
+       "type": "moment",
+       "text": "he learned from him that he could and would give the latter a fortune of thirty thousand pounds: that sufficed.",
+       "short": "he learned from"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w8-lesson2-the-draft.html",
+   "week": 8,
+   "lesson": 2,
+   "title": "The Draft",
+   "activities": [
+    {
+     "name": "Fix the Sentence",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Define the term where it first appears"
+      },
+      {
+       "type": "sign",
+       "label": "Cut the frame and state the claim"
+      },
+      {
+       "type": "sign",
+       "label": "Say what happened before you use it"
+      },
+      {
+       "type": "moment",
+       "text": "As we saw with Blanche Ingram’s comments, governesses had it rough.",
+       "short": "As we saw"
+      },
+      {
+       "type": "moment",
+       "text": "Brontë employs the Bildungsroman structure throughout the novel.",
+       "short": "Bront employs the"
+      },
+      {
+       "type": "moment",
+       "text": "This essay will demonstrate that Jane Eyre subverts Victorian expectations of the governess.",
+       "short": "This essay will"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w9-lesson1-going-to-press.html",
+   "week": 9,
+   "lesson": 1,
+   "title": "Going to Press",
+   "activities": [
+    {
+     "name": "The Passes in Order",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "First"
+      },
+      {
+       "type": "sign",
+       "label": "Second"
+      },
+      {
+       "type": "sign",
+       "label": "Third"
+      },
+      {
+       "type": "sign",
+       "label": "Last"
+      },
+      {
+       "type": "moment",
+       "text": "Sharpen the lead and one section",
+       "short": "Sharpen the lead"
+      },
+      {
+       "type": "moment",
+       "text": "Cut every sentence that fails the stranger test or strays from its section",
+       "short": "Cut every sentence"
+      },
+      {
+       "type": "moment",
+       "text": "Proofread and check every quotation and citation",
+       "short": "Proofread and check"
+      },
+      {
+       "type": "moment",
+       "text": "Reorder the sections so each idea comes before the reader needs it",
+       "short": "Reorder the sections"
+      }
+     ]
+    },
+    {
+     "name": "Can You Use It?",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Use it and caption it"
+      },
+      {
+       "type": "sign",
+       "label": "Read the license first"
+      },
+      {
+       "type": "sign",
+       "label": "Do not use it"
+      },
+      {
+       "type": "moment",
+       "text": "A file page states Public domain and names an artist and a date before 1900.",
+       "short": "A file page"
+      },
+      {
+       "type": "moment",
+       "text": "A picture turns up in a search result with no page that says where it came from.",
+       "short": "A picture turns"
+      },
+      {
+       "type": "moment",
+       "text": "A stock site asks you to sign up and agree to a license you have not read.",
+       "short": "A stock site"
+      },
+      {
+       "type": "moment",
+       "text": "A modern illustrated cover of the novel looks perfect for your page.",
+       "short": "A modern illustrated"
+      }
+     ]
+    },
+    {
+     "name": "Jane’s Pictures",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Mr. Rochester’s sofa"
+      },
+      {
+       "type": "sign",
+       "label": "The second picture"
+      },
+      {
+       "type": "sign",
+       "label": "The looking-glass"
+      },
+      {
+       "type": "sign",
+       "label": "Jane’s drawing-table"
+      },
+      {
+       "type": "moment",
+       "text": "I perceive those pictures were done by one hand: was that hand yours?",
+       "short": "I perceive those"
+      },
+      {
+       "type": "moment",
+       "text": "rising into the sky was a woman’s shape to the bust, portrayed in tints as dusk and soft as I could combine.",
+       "short": "rising into the"
+      },
+      {
+       "type": "moment",
+       "text": "write under it, ‘Portrait of a Governess, disconnected, poor, and plain.’",
+       "short": "write under it"
+      },
+      {
+       "type": "moment",
+       "text": "call it ‘Blanche, an accomplished lady of rank.’",
+       "short": "call it ‘Blanche"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

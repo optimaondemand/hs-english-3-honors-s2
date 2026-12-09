@@ -1,0 +1,4229 @@
+{
+ "version": 1,
+ "module": "Jane Eyre",
+ "made": "2026-12-09",
+ "lessons": [
+  {
+   "page": "w1-lesson1-the-window-seat.html",
+   "week": 1,
+   "lesson": 1,
+   "title": "The Window-Seat",
+   "folder": "Week 1/Lesson 1 - The Window-Seat",
+   "combined": {
+    "path": "Week 1/Lesson 1 - The Window-Seat/Lesson 1 - all cards.pdf",
+    "bytes": 43618
+   },
+   "files": [
+    {
+     "path": "Week 1/Lesson 1 - The Window-Seat/Who Speaks Where/01 - Sign - The red-room.pdf",
+     "thumb": "thumbs/Week 1/Lesson 1 - The Window-Seat/Who Speaks Where/01 - Sign - The red-room.jpg",
+     "activity": "Who Speaks Where",
+     "label": "The red-room",
+     "bytes": 17153
+    },
+    {
+     "path": "Week 1/Lesson 1 - The Window-Seat/Who Speaks Where/02 - Sign - The drawing-room.pdf",
+     "thumb": "thumbs/Week 1/Lesson 1 - The Window-Seat/Who Speaks Where/02 - Sign - The drawing-room.jpg",
+     "activity": "Who Speaks Where",
+     "label": "The drawing-room",
+     "bytes": 18440
+    },
+    {
+     "path": "Week 1/Lesson 1 - The Window-Seat/Who Speaks Where/03 - Sign - The breakfast-room.pdf",
+     "thumb": "thumbs/Week 1/Lesson 1 - The Window-Seat/Who Speaks Where/03 - Sign - The breakfast-room.jpg",
+     "activity": "Who Speaks Where",
+     "label": "The breakfast-room",
+     "bytes": 17683
+    },
+    {
+     "path": "Week 1/Lesson 1 - The Window-Seat/Who Speaks Where/04 - Sign - The stairs.pdf",
+     "thumb": "thumbs/Week 1/Lesson 1 - The Window-Seat/Who Speaks Where/04 - Sign - The stairs.jpg",
+     "activity": "Who Speaks Where",
+     "label": "The stairs",
+     "bytes": 16624
+    },
+    {
+     "path": "Week 1/Lesson 1 - The Window-Seat/Who Speaks Where/05 - Moment 1 - you are a.pdf",
+     "thumb": "thumbs/Week 1/Lesson 1 - The Window-Seat/Who Speaks Where/05 - Moment 1 - you are a.jpg",
+     "activity": "Who Speaks Where",
+     "label": "“you are a dependent, mama says; you have no money”",
+     "bytes": 18513
+    },
+    {
+     "path": "Week 1/Lesson 1 - The Window-Seat/Who Speaks Where/06 - Moment 2 - if she were.pdf",
+     "thumb": "thumbs/Week 1/Lesson 1 - The Window-Seat/Who Speaks Where/06 - Moment 2 - if she were.jpg",
+     "activity": "Who Speaks Where",
+     "label": "“if she were to turn you off, you would have to go to the poorhouse.”",
+     "bytes": 19861
+    },
+    {
+     "path": "Week 1/Lesson 1 - The Window-Seat/Who Speaks Where/07 - Moment 3 - Be seated somewhere.pdf",
+     "thumb": "thumbs/Week 1/Lesson 1 - The Window-Seat/Who Speaks Where/07 - Moment 3 - Be seated somewhere.jpg",
+     "activity": "Who Speaks Where",
+     "label": "“Be seated somewhere; and until you can speak pleasantly, remain silent.”",
+     "bytes": 20378
+    },
+    {
+     "path": "Week 1/Lesson 1 - The Window-Seat/Who Speaks Where/08 - Moment 4 - Hold her arms.pdf",
+     "thumb": "thumbs/Week 1/Lesson 1 - The Window-Seat/Who Speaks Where/08 - Moment 4 - Hold her arms.jpg",
+     "activity": "Who Speaks Where",
+     "label": "“Hold her arms, Miss Abbot: she’s like a mad cat.”",
+     "bytes": 19537
+    },
+    {
+     "path": "Week 1/Lesson 1 - The Window-Seat/Who Speaks Where/09 - Moment 5 - it is your.pdf",
+     "thumb": "thumbs/Week 1/Lesson 1 - The Window-Seat/Who Speaks Where/09 - Moment 5 - it is your.jpg",
+     "activity": "Who Speaks Where",
+     "label": "“it is your place to be humble, and to try to make yourself agreeable to them.”",
+     "bytes": 20339
+    },
+    {
+     "path": "Week 1/Lesson 1 - The Window-Seat/Who Speaks Where/10 - Moment 6 - Take her away.pdf",
+     "thumb": "thumbs/Week 1/Lesson 1 - The Window-Seat/Who Speaks Where/10 - Moment 6 - Take her away.jpg",
+     "activity": "Who Speaks Where",
+     "label": "“Take her away to the red-room, and lock her in there.”",
+     "bytes": 18971
+    },
+    {
+     "path": "Week 1/Lesson 1 - The Window-Seat/Who Speaks Where/11 - Moment 7 - she really must.pdf",
+     "thumb": "thumbs/Week 1/Lesson 1 - The Window-Seat/Who Speaks Where/11 - Moment 7 - she really must.jpg",
+     "activity": "Who Speaks Where",
+     "label": "“she really must exclude me from privileges intended only for contented, happy, little children.”",
+     "bytes": 20654
+    },
+    {
+     "path": "Week 1/Lesson 1 - The Window-Seat/Who Speaks Where/12 - Moment 8 - No you are.pdf",
+     "thumb": "thumbs/Week 1/Lesson 1 - The Window-Seat/Who Speaks Where/12 - Moment 8 - No you are.jpg",
+     "activity": "Who Speaks Where",
+     "label": "“No; you are less than a servant, for you do nothing for your keep.”",
+     "bytes": 19266
+    },
+    {
+     "path": "Week 1/Lesson 1 - The Window-Seat/Obey or Push Back/01 - Sign - Jane obeys.pdf",
+     "thumb": "thumbs/Week 1/Lesson 1 - The Window-Seat/Obey or Push Back/01 - Sign - Jane obeys.jpg",
+     "activity": "Obey or Push Back",
+     "label": "Jane obeys",
+     "bytes": 17410
+    },
+    {
+     "path": "Week 1/Lesson 1 - The Window-Seat/Obey or Push Back/02 - Sign - Jane pushes back.pdf",
+     "thumb": "thumbs/Week 1/Lesson 1 - The Window-Seat/Obey or Push Back/02 - Sign - Jane pushes back.jpg",
+     "activity": "Obey or Push Back",
+     "label": "Jane pushes back",
+     "bytes": 18774
+    },
+    {
+     "path": "Week 1/Lesson 1 - The Window-Seat/Obey or Push Back/03 - Moment 1 - Wicked and cruel.pdf",
+     "thumb": "thumbs/Week 1/Lesson 1 - The Window-Seat/Obey or Push Back/03 - Moment 1 - Wicked and cruel.jpg",
+     "activity": "Obey or Push Back",
+     "label": "“Wicked and cruel boy!”",
+     "bytes": 17702
+    },
+    {
+     "path": "Week 1/Lesson 1 - The Window-Seat/Obey or Push Back/04 - Moment 2 - I returned to.pdf",
+     "thumb": "thumbs/Week 1/Lesson 1 - The Window-Seat/Obey or Push Back/04 - Moment 2 - I returned to.jpg",
+     "activity": "Obey or Push Back",
+     "label": "“I returned to the window and fetched it thence.”",
+     "bytes": 18883
+    },
+    {
+     "path": "Week 1/Lesson 1 - The Window-Seat/Obey or Push Back/05 - Moment 3 - I resisted all.pdf",
+     "thumb": "thumbs/Week 1/Lesson 1 - The Window-Seat/Obey or Push Back/05 - Moment 3 - I resisted all.jpg",
+     "activity": "Obey or Push Back",
+     "label": "“I resisted all the way”",
+     "bytes": 18248
+    },
+    {
+     "path": "Week 1/Lesson 1 - The Window-Seat/Obey or Push Back/06 - Moment 4 - I never had.pdf",
+     "thumb": "thumbs/Week 1/Lesson 1 - The Window-Seat/Obey or Push Back/06 - Moment 4 - I never had.jpg",
+     "activity": "Obey or Push Back",
+     "label": "“I never had an idea of replying to it”",
+     "bytes": 19057
+    },
+    {
+     "path": "Week 1/Lesson 1 - The Window-Seat/Obey or Push Back/07 - Moment 5 - I received him.pdf",
+     "thumb": "thumbs/Week 1/Lesson 1 - The Window-Seat/Obey or Push Back/07 - Moment 5 - I received him.jpg",
+     "activity": "Obey or Push Back",
+     "label": "“I received him in frantic sort.”",
+     "bytes": 18943
+    },
+    {
+     "path": "Week 1/Lesson 1 - The Window-Seat/Obey or Push Back/08 - Moment 6 - I came out.pdf",
+     "thumb": "thumbs/Week 1/Lesson 1 - The Window-Seat/Obey or Push Back/08 - Moment 6 - I came out.jpg",
+     "activity": "Obey or Push Back",
+     "label": "“I came out immediately”",
+     "bytes": 18466
+    },
+    {
+     "path": "Week 1/Lesson 1 - The Window-Seat/Obey or Push Back/09 - Moment 7 - Master How is.pdf",
+     "thumb": "thumbs/Week 1/Lesson 1 - The Window-Seat/Obey or Push Back/09 - Moment 7 - Master How is.jpg",
+     "activity": "Obey or Push Back",
+     "label": "“Master! How is he my master? Am I a servant?”",
+     "bytes": 19378
+    },
+    {
+     "path": "Week 1/Lesson 1 - The Window-Seat/Obey or Push Back/10 - Moment 8 - I will not.pdf",
+     "thumb": "thumbs/Week 1/Lesson 1 - The Window-Seat/Obey or Push Back/10 - Moment 8 - I will not.jpg",
+     "activity": "Obey or Push Back",
+     "label": "“I will not stir.”",
+     "bytes": 17113
+    }
+   ]
+  },
+  {
+   "page": "w1-lesson2-i-am-not-deceitful.html",
+   "week": 1,
+   "lesson": 2,
+   "title": "I Am Not Deceitful",
+   "folder": "Week 1/Lesson 2 - I Am Not Deceitful",
+   "combined": {
+    "path": "Week 1/Lesson 2 - I Am Not Deceitful/Lesson 2 - all cards.pdf",
+    "bytes": 256714
+   },
+   "files": [
+    {
+     "path": "Week 1/Lesson 2 - I Am Not Deceitful/Who Wants What/01 - Sign - Mrs. Reed.pdf",
+     "thumb": "thumbs/Week 1/Lesson 2 - I Am Not Deceitful/Who Wants What/01 - Sign - Mrs. Reed.jpg",
+     "activity": "Who Wants What",
+     "label": "Mrs. Reed",
+     "bytes": 16587
+    },
+    {
+     "path": "Week 1/Lesson 2 - I Am Not Deceitful/Who Wants What/02 - Sign - Mr. Brocklehurst.pdf",
+     "thumb": "thumbs/Week 1/Lesson 2 - I Am Not Deceitful/Who Wants What/02 - Sign - Mr. Brocklehurst.jpg",
+     "activity": "Who Wants What",
+     "label": "Mr. Brocklehurst",
+     "bytes": 17744
+    },
+    {
+     "path": "Week 1/Lesson 2 - I Am Not Deceitful/Who Wants What/03 - Sign - Jane.pdf",
+     "thumb": "thumbs/Week 1/Lesson 2 - I Am Not Deceitful/Who Wants What/03 - Sign - Jane.jpg",
+     "activity": "Who Wants What",
+     "label": "Jane",
+     "bytes": 15465
+    },
+    {
+     "path": "Week 1/Lesson 2 - I Am Not Deceitful/Who Wants What/04 - Moment 1 - Do you know.pdf",
+     "thumb": "thumbs/Week 1/Lesson 2 - I Am Not Deceitful/Who Wants What/04 - Moment 1 - Do you know.jpg",
+     "activity": "Who Wants What",
+     "label": "“Do you know where the wicked go after death?”",
+     "bytes": 19530
+    },
+    {
+     "path": "Week 1/Lesson 2 - I Am Not Deceitful/Who Wants What/05 - Moment 2 - I mention this.pdf",
+     "thumb": "thumbs/Week 1/Lesson 2 - I Am Not Deceitful/Who Wants What/05 - Moment 2 - I mention this.jpg",
+     "activity": "Who Wants What",
+     "label": "“I mention this in your hearing, Jane, that you may not attempt to impose on Mr. Brocklehurst.”",
+     "bytes": 19682
+    },
+    {
+     "path": "Week 1/Lesson 2 - I Am Not Deceitful/Who Wants What/06 - Moment 3 - I must keep.pdf",
+     "thumb": "thumbs/Week 1/Lesson 2 - I Am Not Deceitful/Who Wants What/06 - Moment 3 - I must keep.jpg",
+     "activity": "Who Wants What",
+     "label": "“I must keep in good health, and not die.”",
+     "bytes": 19718
+    },
+    {
+     "path": "Week 1/Lesson 2 - I Am Not Deceitful/Who Wants What/07 - Moment 4 - That proves you.pdf",
+     "thumb": "thumbs/Week 1/Lesson 2 - I Am Not Deceitful/Who Wants What/07 - Moment 4 - That proves you.jpg",
+     "activity": "Who Wants What",
+     "label": "“That proves you have a wicked heart; and you must pray to God to change it”",
+     "bytes": 20652
+    },
+    {
+     "path": "Week 1/Lesson 2 - I Am Not Deceitful/Who Wants What/08 - Moment 5 - Consistency my dear.pdf",
+     "thumb": "thumbs/Week 1/Lesson 2 - I Am Not Deceitful/Who Wants What/08 - Moment 5 - Consistency my dear.jpg",
+     "activity": "Who Wants What",
+     "label": "“Consistency, my dear Mr. Brocklehurst; I advocate consistency in all things.”",
+     "bytes": 20868
+    },
+    {
+     "path": "Week 1/Lesson 2 - I Am Not Deceitful/Who Wants What/09 - Moment 6 - Deceit is not.pdf",
+     "thumb": "thumbs/Week 1/Lesson 2 - I Am Not Deceitful/Who Wants What/09 - Moment 6 - Deceit is not.jpg",
+     "activity": "Who Wants What",
+     "label": "“Deceit is not my fault!”",
+     "bytes": 18719
+    },
+    {
+     "path": "Week 1/Lesson 2 - I Am Not Deceitful/Who Wants What/10 - Moment 7 - Humility is a.pdf",
+     "thumb": "thumbs/Week 1/Lesson 2 - I Am Not Deceitful/Who Wants What/10 - Moment 7 - Humility is a.jpg",
+     "activity": "Who Wants What",
+     "label": "“Humility is a Christian grace, and one peculiarly appropriate to the pupils of Lowood”",
+     "bytes": 21091
+    },
+    {
+     "path": "Week 1/Lesson 2 - I Am Not Deceitful/Who Wants What/11 - Moment 8 - I will send.pdf",
+     "thumb": "thumbs/Week 1/Lesson 2 - I Am Not Deceitful/Who Wants What/11 - Moment 8 - I will send.jpg",
+     "activity": "Who Wants What",
+     "label": "“I will send her, then, as soon as possible, Mr. Brocklehurst”",
+     "bytes": 20324
+    },
+    {
+     "path": "Week 1/Lesson 2 - I Am Not Deceitful/Who Wants What/12 - Moment 9 - Psalms are not.pdf",
+     "thumb": "thumbs/Week 1/Lesson 2 - I Am Not Deceitful/Who Wants What/12 - Moment 9 - Psalms are not.jpg",
+     "activity": "Who Wants What",
+     "label": "“Psalms are not interesting”",
+     "bytes": 18038
+    },
+    {
+     "path": "Week 1/Lesson 2 - I Am Not Deceitful/Who Wants What/13 - Moment 10 - Consistency madam is.pdf",
+     "thumb": "thumbs/Week 1/Lesson 2 - I Am Not Deceitful/Who Wants What/13 - Moment 10 - Consistency madam is.jpg",
+     "activity": "Who Wants What",
+     "label": "“Consistency, madam, is the first of Christian duties”",
+     "bytes": 18907
+    },
+    {
+     "path": "Week 1/Lesson 2 - I Am Not Deceitful/After the Answer/01 - Sign - What it won her.pdf",
+     "thumb": "thumbs/Week 1/Lesson 2 - I Am Not Deceitful/After the Answer/01 - Sign - What it won her.jpg",
+     "activity": "After the Answer",
+     "label": "What it won her",
+     "bytes": 17152
+    },
+    {
+     "path": "Week 1/Lesson 2 - I Am Not Deceitful/After the Answer/02 - Sign - What it cost her.pdf",
+     "thumb": "thumbs/Week 1/Lesson 2 - I Am Not Deceitful/After the Answer/02 - Sign - What it cost her.jpg",
+     "activity": "After the Answer",
+     "label": "What it cost her",
+     "bytes": 16965
+    },
+    {
+     "path": "Week 1/Lesson 2 - I Am Not Deceitful/After the Answer/03 - Moment 1 - the strangest sense.pdf",
+     "thumb": "thumbs/Week 1/Lesson 2 - I Am Not Deceitful/After the Answer/03 - Moment 1 - the strangest sense.jpg",
+     "activity": "After the Answer",
+     "label": "“the strangest sense of freedom, of triumph, I ever felt”",
+     "bytes": 20050
+    },
+    {
+     "path": "Week 1/Lesson 2 - I Am Not Deceitful/After the Answer/04 - Moment 2 - the pang of.pdf",
+     "thumb": "thumbs/Week 1/Lesson 2 - I Am Not Deceitful/After the Answer/04 - Moment 2 - the pang of.jpg",
+     "activity": "After the Answer",
+     "label": "“the pang of remorse and the chill of reaction”",
+     "bytes": 19292
+    },
+    {
+     "path": "Week 1/Lesson 2 - I Am Not Deceitful/After the Answer/05 - Moment 3 - an invisible bond.pdf",
+     "thumb": "thumbs/Week 1/Lesson 2 - I Am Not Deceitful/After the Answer/05 - Moment 3 - an invisible bond.jpg",
+     "activity": "After the Answer",
+     "label": "“an invisible bond had burst”",
+     "bytes": 18770
+    },
+    {
+     "path": "Week 1/Lesson 2 - I Am Not Deceitful/After the Answer/06 - Moment 4 - as if I.pdf",
+     "thumb": "thumbs/Week 1/Lesson 2 - I Am Not Deceitful/After the Answer/06 - Moment 4 - as if I.jpg",
+     "activity": "After the Answer",
+     "label": "“as if I had been poisoned”",
+     "bytes": 18477
+    },
+    {
+     "path": "Week 1/Lesson 2 - I Am Not Deceitful/After the Answer/07 - Moment 5 - winner of the.pdf",
+     "thumb": "thumbs/Week 1/Lesson 2 - I Am Not Deceitful/After the Answer/07 - Moment 5 - winner of the.jpg",
+     "activity": "After the Answer",
+     "label": "“winner of the field”",
+     "bytes": 18556
+    },
+    {
+     "path": "Week 1/Lesson 2 - I Am Not Deceitful/After the Answer/08 - Moment 6 - the dreariness of.pdf",
+     "thumb": "thumbs/Week 1/Lesson 2 - I Am Not Deceitful/After the Answer/08 - Moment 6 - the dreariness of.jpg",
+     "activity": "After the Answer",
+     "label": "“the dreariness of my hated and hating position”",
+     "bytes": 19179
+    },
+    {
+     "path": "Week 1/Lesson 2 - I Am Not Deceitful/After the Answer/09 - Moment 7 - Mrs Reed looked.pdf",
+     "thumb": "thumbs/Week 1/Lesson 2 - I Am Not Deceitful/After the Answer/09 - Moment 7 - Mrs Reed looked.jpg",
+     "activity": "After the Answer",
+     "label": "“Mrs. Reed looked frightened”",
+     "bytes": 18736
+    },
+    {
+     "path": "Week 1/Lesson 2 - I Am Not Deceitful/After the Answer/10 - Moment 8 - a wretched child.pdf",
+     "thumb": "thumbs/Week 1/Lesson 2 - I Am Not Deceitful/After the Answer/10 - Moment 8 - a wretched child.jpg",
+     "activity": "After the Answer",
+     "label": "“a wretched child enough”",
+     "bytes": 18986
+    },
+    {
+     "path": "Week 1/Lesson 2 - I Am Not Deceitful/Read/01 - How dare I, Mrs. Reed How dare I Because it is the truth.pdf",
+     "thumb": "thumbs/Week 1/Lesson 2 - I Am Not Deceitful/Read/01 - How dare I, Mrs. Reed How dare I Because it is the truth.jpg",
+     "activity": "Read",
+     "label": "“How dare I, Mrs. Reed? How dare I? Because it is the truth.”",
+     "bytes": 233501
+    }
+   ]
+  },
+  {
+   "page": "w1-lesson3-writers-desk.html",
+   "week": 1,
+   "lesson": 3,
+   "title": "The Writer's Desk",
+   "folder": "Week 1/Lesson 3 - The Writer's Desk",
+   "combined": {
+    "path": "Week 1/Lesson 3 - The Writer's Desk/Lesson 3 - all cards.pdf",
+    "bytes": 29735
+   },
+   "files": [
+    {
+     "path": "Week 1/Lesson 3 - The Writer's Desk/Match/01 - Sign - Scornful reproach, shame heaped on someone by others.pdf",
+     "thumb": "thumbs/Week 1/Lesson 3 - The Writer's Desk/Match/01 - Sign - Scornful reproach, shame heaped on someone by others.jpg",
+     "activity": "Match",
+     "label": "Scornful reproach, shame heaped on someone by others",
+     "bytes": 19233
+    },
+    {
+     "path": "Week 1/Lesson 3 - The Writer's Desk/Match/02 - Sign - A woman who gives aid, especially financial aid.pdf",
+     "thumb": "thumbs/Week 1/Lesson 3 - The Writer's Desk/Match/02 - Sign - A woman who gives aid, especially financial aid.jpg",
+     "activity": "Match",
+     "label": "A woman who gives aid, especially financial aid",
+     "bytes": 19384
+    },
+    {
+     "path": "Week 1/Lesson 3 - The Writer's Desk/Match/03 - Sign - One that intrudes; a meddler.pdf",
+     "thumb": "thumbs/Week 1/Lesson 3 - The Writer's Desk/Match/03 - Sign - One that intrudes; a meddler.jpg",
+     "activity": "Match",
+     "label": "One that intrudes; a meddler",
+     "bytes": 18036
+    },
+    {
+     "path": "Week 1/Lesson 3 - The Writer's Desk/Match/04 - Sign - Advanced for one's age.pdf",
+     "thumb": "thumbs/Week 1/Lesson 3 - The Writer's Desk/Match/04 - Sign - Advanced for one's age.jpg",
+     "activity": "Match",
+     "label": "Advanced for one’s age",
+     "bytes": 17323
+    },
+    {
+     "path": "Week 1/Lesson 3 - The Writer's Desk/Match/05 - Sign - A sermon on a practical topic; a tedious moralizing lecture.pdf",
+     "thumb": "thumbs/Week 1/Lesson 3 - The Writer's Desk/Match/05 - Sign - A sermon on a practical topic; a tedious moralizing lecture.jpg",
+     "activity": "Match",
+     "label": "A sermon on a practical topic; a tedious moralizing lecture",
+     "bytes": 18975
+    },
+    {
+     "path": "Week 1/Lesson 3 - The Writer's Desk/Match/06 - Moment 1 - interloper.pdf",
+     "thumb": "thumbs/Week 1/Lesson 3 - The Writer's Desk/Match/06 - Moment 1 - interloper.jpg",
+     "activity": "Match",
+     "label": "interloper",
+     "bytes": 16749
+    },
+    {
+     "path": "Week 1/Lesson 3 - The Writer's Desk/Match/07 - Moment 2 - homily.pdf",
+     "thumb": "thumbs/Week 1/Lesson 3 - The Writer's Desk/Match/07 - Moment 2 - homily.jpg",
+     "activity": "Match",
+     "label": "homily",
+     "bytes": 17146
+    },
+    {
+     "path": "Week 1/Lesson 3 - The Writer's Desk/Match/08 - Moment 3 - opprobrium.pdf",
+     "thumb": "thumbs/Week 1/Lesson 3 - The Writer's Desk/Match/08 - Moment 3 - opprobrium.jpg",
+     "activity": "Match",
+     "label": "opprobrium",
+     "bytes": 17570
+    },
+    {
+     "path": "Week 1/Lesson 3 - The Writer's Desk/Match/09 - Moment 4 - precocious.pdf",
+     "thumb": "thumbs/Week 1/Lesson 3 - The Writer's Desk/Match/09 - Moment 4 - precocious.jpg",
+     "activity": "Match",
+     "label": "precocious",
+     "bytes": 17273
+    },
+    {
+     "path": "Week 1/Lesson 3 - The Writer's Desk/Match/10 - Moment 5 - benefactress.pdf",
+     "thumb": "thumbs/Week 1/Lesson 3 - The Writer's Desk/Match/10 - Moment 5 - benefactress.jpg",
+     "activity": "Match",
+     "label": "benefactress",
+     "bytes": 16869
+    }
+   ]
+  },
+  {
+   "page": "w1-lesson4-gateshead-hall.html",
+   "week": 1,
+   "lesson": 4,
+   "title": "Gateshead Hall",
+   "folder": "Week 1/Lesson 4 - Gateshead Hall",
+   "combined": {
+    "path": "Week 1/Lesson 4 - Gateshead Hall/Lesson 4 - all cards.pdf",
+    "bytes": 29024
+   },
+   "files": [
+    {
+     "path": "Week 1/Lesson 4 - Gateshead Hall/Gateshead Hall/01 - Sign - The breakfast-room window-seat.pdf",
+     "thumb": "thumbs/Week 1/Lesson 4 - Gateshead Hall/Gateshead Hall/01 - Sign - The breakfast-room window-seat.jpg",
+     "activity": "Gateshead Hall",
+     "label": "The breakfast-room window-seat",
+     "bytes": 18540
+    },
+    {
+     "path": "Week 1/Lesson 4 - Gateshead Hall/Gateshead Hall/02 - Sign - The red-room.pdf",
+     "thumb": "thumbs/Week 1/Lesson 4 - Gateshead Hall/Gateshead Hall/02 - Sign - The red-room.jpg",
+     "activity": "Gateshead Hall",
+     "label": "The red-room",
+     "bytes": 16877
+    },
+    {
+     "path": "Week 1/Lesson 4 - Gateshead Hall/Gateshead Hall/03 - Sign - The hearth-rug.pdf",
+     "thumb": "thumbs/Week 1/Lesson 4 - Gateshead Hall/Gateshead Hall/03 - Sign - The hearth-rug.jpg",
+     "activity": "Gateshead Hall",
+     "label": "The hearth-rug",
+     "bytes": 17120
+    },
+    {
+     "path": "Week 1/Lesson 4 - Gateshead Hall/Gateshead Hall/04 - Sign - The nursery.pdf",
+     "thumb": "thumbs/Week 1/Lesson 4 - Gateshead Hall/Gateshead Hall/04 - Sign - The nursery.jpg",
+     "activity": "Gateshead Hall",
+     "label": "The nursery",
+     "bytes": 16288
+    },
+    {
+     "path": "Week 1/Lesson 4 - Gateshead Hall/Gateshead Hall/05 - Moment 1 - having drawn the.pdf",
+     "thumb": "thumbs/Week 1/Lesson 4 - Gateshead Hall/Gateshead Hall/05 - Moment 1 - having drawn the.jpg",
+     "activity": "Gateshead Hall",
+     "label": "having drawn the red moreen curtain nearly close, I was shrined in double retirement.",
+     "bytes": 19582
+    },
+    {
+     "path": "Week 1/Lesson 4 - Gateshead Hall/Gateshead Hall/06 - Moment 2 - A bed supported.pdf",
+     "thumb": "thumbs/Week 1/Lesson 4 - Gateshead Hall/Gateshead Hall/06 - Moment 2 - A bed supported.jpg",
+     "activity": "Gateshead Hall",
+     "label": "A bed supported on massive pillars of mahogany, hung with curtains of deep red damask, stood out like a tabernacle in the centre",
+     "bytes": 20741
+    },
+    {
+     "path": "Week 1/Lesson 4 - Gateshead Hall/Gateshead Hall/07 - Moment 3 - The handle turned.pdf",
+     "thumb": "thumbs/Week 1/Lesson 4 - Gateshead Hall/Gateshead Hall/07 - Moment 3 - The handle turned.jpg",
+     "activity": "Gateshead Hall",
+     "label": "The handle turned, the door unclosed, and passing through and curtseying low, I looked up at—a black pillar!—such, at least, appeared to me, at first sight",
+     "bytes": 20889
+    },
+    {
+     "path": "Week 1/Lesson 4 - Gateshead Hall/Gateshead Hall/08 - Moment 4 - Next day by.pdf",
+     "thumb": "thumbs/Week 1/Lesson 4 - Gateshead Hall/Gateshead Hall/08 - Moment 4 - Next day by.jpg",
+     "activity": "Gateshead Hall",
+     "label": "Next day, by noon, I was up and dressed, and sat wrapped in a shawl by the nursery hearth.",
+     "bytes": 18949
+    }
+   ]
+  },
+  {
+   "page": "w2-lesson1-lowood-and-brocklehurst.html",
+   "week": 2,
+   "lesson": 1,
+   "title": "Lowood and Brocklehurst",
+   "folder": "Week 2/Lesson 1 - Lowood and Brocklehurst",
+   "combined": {
+    "path": "Week 2/Lesson 1 - Lowood and Brocklehurst/Lesson 1 - all cards.pdf",
+    "bytes": 34969
+   },
+   "files": [
+    {
+     "path": "Week 2/Lesson 1 - Lowood and Brocklehurst/Said and Shown/01 - Sign - not to accustom them to habits of luxury and indulgence.pdf",
+     "thumb": "thumbs/Week 2/Lesson 1 - Lowood and Brocklehurst/Said and Shown/01 - Sign - not to accustom them to habits of luxury and indulgence.jpg",
+     "activity": "Said and Shown",
+     "label": "“not to accustom them to habits of luxury and indulgence”",
+     "bytes": 20377
+    },
+    {
+     "path": "Week 2/Lesson 1 - Lowood and Brocklehurst/Said and Shown/02 - Sign - I desire the hair to be arranged closely, modestly, plainly.pdf",
+     "thumb": "thumbs/Week 2/Lesson 1 - Lowood and Brocklehurst/Said and Shown/02 - Sign - I desire the hair to be arranged closely, modestly, plainly.jpg",
+     "activity": "Said and Shown",
+     "label": "“I desire the hair to be arranged closely, modestly, plainly”",
+     "bytes": 19789
+    },
+    {
+     "path": "Week 2/Lesson 1 - Lowood and Brocklehurst/Said and Shown/03 - Sign - not with braided hair and costly apparel.pdf",
+     "thumb": "thumbs/Week 2/Lesson 1 - Lowood and Brocklehurst/Said and Shown/03 - Sign - not with braided hair and costly apparel.jpg",
+     "activity": "Said and Shown",
+     "label": "“not with braided hair and costly apparel”",
+     "bytes": 19127
+    },
+    {
+     "path": "Week 2/Lesson 1 - Lowood and Brocklehurst/Said and Shown/04 - Moment 1 - from under the.pdf",
+     "thumb": "thumbs/Week 2/Lesson 1 - Lowood and Brocklehurst/Said and Shown/04 - Moment 1 - from under the.jpg",
+     "activity": "Said and Shown",
+     "label": "from under the brim of this graceful head-dress fell a profusion of light tresses, elaborately curled",
+     "bytes": 19834
+    },
+    {
+     "path": "Week 2/Lesson 1 - Lowood and Brocklehurst/Said and Shown/05 - Moment 2 - they were splendidly.pdf",
+     "thumb": "thumbs/Week 2/Lesson 1 - Lowood and Brocklehurst/Said and Shown/05 - Moment 2 - they were splendidly.jpg",
+     "activity": "Said and Shown",
+     "label": "they were splendidly attired in velvet, silk, and furs",
+     "bytes": 18891
+    },
+    {
+     "path": "Week 2/Lesson 1 - Lowood and Brocklehurst/Said and Shown/06 - Moment 3 - the elder lady.pdf",
+     "thumb": "thumbs/Week 2/Lesson 1 - Lowood and Brocklehurst/Said and Shown/06 - Moment 3 - the elder lady.jpg",
+     "activity": "Said and Shown",
+     "label": "the elder lady was enveloped in a costly velvet shawl, trimmed with ermine",
+     "bytes": 19036
+    },
+    {
+     "path": "Week 2/Lesson 1 - Lowood and Brocklehurst/Lowood/01 - Sign - The schoolroom.pdf",
+     "thumb": "thumbs/Week 2/Lesson 1 - Lowood and Brocklehurst/Lowood/01 - Sign - The schoolroom.jpg",
+     "activity": "Lowood",
+     "label": "The schoolroom",
+     "bytes": 15645
+    },
+    {
+     "path": "Week 2/Lesson 1 - Lowood and Brocklehurst/Lowood/02 - Sign - The refectory.pdf",
+     "thumb": "thumbs/Week 2/Lesson 1 - Lowood and Brocklehurst/Lowood/02 - Sign - The refectory.jpg",
+     "activity": "Lowood",
+     "label": "The refectory",
+     "bytes": 15484
+    },
+    {
+     "path": "Week 2/Lesson 1 - Lowood and Brocklehurst/Lowood/03 - Sign - The garden.pdf",
+     "thumb": "thumbs/Week 2/Lesson 1 - Lowood and Brocklehurst/Lowood/03 - Sign - The garden.jpg",
+     "activity": "Lowood",
+     "label": "The garden",
+     "bytes": 15546
+    },
+    {
+     "path": "Week 2/Lesson 1 - Lowood and Brocklehurst/Lowood/04 - Sign - Mr. Brocklehurst's stool.pdf",
+     "thumb": "thumbs/Week 2/Lesson 1 - Lowood and Brocklehurst/Lowood/04 - Sign - Mr. Brocklehurst's stool.jpg",
+     "activity": "Lowood",
+     "label": "Mr. Brocklehurst’s stool",
+     "bytes": 16568
+    },
+    {
+     "path": "Week 2/Lesson 1 - Lowood and Brocklehurst/Lowood/05 - Moment 1 - Discipline prevailed.pdf",
+     "thumb": "thumbs/Week 2/Lesson 1 - Lowood and Brocklehurst/Lowood/05 - Moment 1 - Discipline prevailed.jpg",
+     "activity": "Lowood",
+     "label": "Discipline prevailed: in five minutes the confused throng was resolved into order, and comparative silence quelled the Babel clamour of tongues.",
+     "bytes": 21644
+    },
+    {
+     "path": "Week 2/Lesson 1 - Lowood and Brocklehurst/Lowood/06 - Moment 2 - The refectory was.pdf",
+     "thumb": "thumbs/Week 2/Lesson 1 - Lowood and Brocklehurst/Lowood/06 - Moment 2 - The refectory was.jpg",
+     "activity": "Lowood",
+     "label": "The refectory was a great, low-ceiled, gloomy room; on two long tables smoked basins of something hot, which, however, to my dismay",
+     "bytes": 19903
+    },
+    {
+     "path": "Week 2/Lesson 1 - Lowood and Brocklehurst/Lowood/07 - Moment 3 - The garden was.pdf",
+     "thumb": "thumbs/Week 2/Lesson 1 - Lowood and Brocklehurst/Lowood/07 - Moment 3 - The garden was.jpg",
+     "activity": "Lowood",
+     "label": "The garden was a wide inclosure, surrounded with walls so high as to exclude every glimpse of prospect",
+     "bytes": 20909
+    },
+    {
+     "path": "Week 2/Lesson 1 - Lowood and Brocklehurst/Lowood/08 - Moment 4 - Fetch that stool.pdf",
+     "thumb": "thumbs/Week 2/Lesson 1 - Lowood and Brocklehurst/Lowood/08 - Moment 4 - Fetch that stool.jpg",
+     "activity": "Lowood",
+     "label": "“Fetch that stool,” said Mr. Brocklehurst, pointing to a very high one from which a monitor had just risen: it was brought.",
+     "bytes": 21681
+    }
+   ]
+  },
+  {
+   "page": "w2-lesson2-helen-burns-and-resurgam.html",
+   "week": 2,
+   "lesson": 2,
+   "title": "Helen Burns and Resurgam",
+   "folder": "Week 2/Lesson 2 - Helen Burns and Resurgam",
+   "combined": {
+    "path": "Week 2/Lesson 2 - Helen Burns and Resurgam/Lesson 2 - all cards.pdf",
+    "bytes": 38554
+   },
+   "files": [
+    {
+     "path": "Week 2/Lesson 2 - Helen Burns and Resurgam/Creed and Deed/01 - Sign - Jane answers back.pdf",
+     "thumb": "thumbs/Week 2/Lesson 2 - Helen Burns and Resurgam/Creed and Deed/01 - Sign - Jane answers back.jpg",
+     "activity": "Creed and Deed",
+     "label": "Jane: answers back",
+     "bytes": 16217
+    },
+    {
+     "path": "Week 2/Lesson 2 - Helen Burns and Resurgam/Creed and Deed/02 - Sign - Helen endures and forgives.pdf",
+     "thumb": "thumbs/Week 2/Lesson 2 - Helen Burns and Resurgam/Creed and Deed/02 - Sign - Helen endures and forgives.jpg",
+     "activity": "Creed and Deed",
+     "label": "Helen: endures and forgives",
+     "bytes": 17739
+    },
+    {
+     "path": "Week 2/Lesson 2 - Helen Burns and Resurgam/Creed and Deed/03 - Moment 1 - I ran to.pdf",
+     "thumb": "thumbs/Week 2/Lesson 2 - Helen Burns and Resurgam/Creed and Deed/03 - Moment 1 - I ran to.jpg",
+     "activity": "Creed and Deed",
+     "label": "I ran to Helen, tore it off, and thrust it into the fire",
+     "bytes": 18073
+    },
+    {
+     "path": "Week 2/Lesson 2 - Helen Burns and Resurgam/Creed and Deed/04 - Moment 2 - It is not.pdf",
+     "thumb": "thumbs/Week 2/Lesson 2 - Helen Burns and Resurgam/Creed and Deed/04 - Moment 2 - It is not.jpg",
+     "activity": "Creed and Deed",
+     "label": "It is not violence that best overcomes hate",
+     "bytes": 17744
+    },
+    {
+     "path": "Week 2/Lesson 2 - Helen Burns and Resurgam/Creed and Deed/05 - Moment 3 - Life appears to.pdf",
+     "thumb": "thumbs/Week 2/Lesson 2 - Helen Burns and Resurgam/Creed and Deed/05 - Moment 3 - Life appears to.jpg",
+     "activity": "Creed and Deed",
+     "label": "Life appears to me too short to be spent in nursing animosity or registering wrongs",
+     "bytes": 19313
+    },
+    {
+     "path": "Week 2/Lesson 2 - Helen Burns and Resurgam/Creed and Deed/06 - Moment 4 - I must resist.pdf",
+     "thumb": "thumbs/Week 2/Lesson 2 - Helen Burns and Resurgam/Creed and Deed/06 - Moment 4 - I must resist.jpg",
+     "activity": "Creed and Deed",
+     "label": "I must resist those who punish me unjustly",
+     "bytes": 18602
+    },
+    {
+     "path": "Week 2/Lesson 2 - Helen Burns and Resurgam/Creed and Deed/07 - Moment 5 - When we are.pdf",
+     "thumb": "thumbs/Week 2/Lesson 2 - Helen Burns and Resurgam/Creed and Deed/07 - Moment 5 - When we are.jpg",
+     "activity": "Creed and Deed",
+     "label": "When we are struck at without a reason, we should strike back again very hard",
+     "bytes": 19358
+    },
+    {
+     "path": "Week 2/Lesson 2 - Helen Burns and Resurgam/Creed and Deed/08 - Moment 6 - Love your enemies.pdf",
+     "thumb": "thumbs/Week 2/Lesson 2 - Helen Burns and Resurgam/Creed and Deed/08 - Moment 6 - Love your enemies.jpg",
+     "activity": "Creed and Deed",
+     "label": "Love your enemies; bless them that curse you",
+     "bytes": 18416
+    },
+    {
+     "path": "Week 2/Lesson 2 - Helen Burns and Resurgam/Creed and Deed/09 - Moment 7 - She wore it.pdf",
+     "thumb": "thumbs/Week 2/Lesson 2 - Helen Burns and Resurgam/Creed and Deed/09 - Moment 7 - She wore it.jpg",
+     "activity": "Creed and Deed",
+     "label": "She wore it till evening, patient, unresentful",
+     "bytes": 19024
+    },
+    {
+     "path": "Week 2/Lesson 2 - Helen Burns and Resurgam/Story Time and Page Time/01 - Sign - Told slowly, moment by moment.pdf",
+     "thumb": "thumbs/Week 2/Lesson 2 - Helen Burns and Resurgam/Story Time and Page Time/01 - Sign - Told slowly, moment by moment.jpg",
+     "activity": "Story Time and Page Time",
+     "label": "Told slowly, moment by moment",
+     "bytes": 19586
+    },
+    {
+     "path": "Week 2/Lesson 2 - Helen Burns and Resurgam/Story Time and Page Time/02 - Sign - Told quickly, in a sentence.pdf",
+     "thumb": "thumbs/Week 2/Lesson 2 - Helen Burns and Resurgam/Story Time and Page Time/02 - Sign - Told quickly, in a sentence.jpg",
+     "activity": "Story Time and Page Time",
+     "label": "Told quickly, in a sentence",
+     "bytes": 19572
+    },
+    {
+     "path": "Week 2/Lesson 2 - Helen Burns and Resurgam/Story Time and Page Time/03 - Moment 1 - therefore I now.pdf",
+     "thumb": "thumbs/Week 2/Lesson 2 - Helen Burns and Resurgam/Story Time and Page Time/03 - Moment 1 - therefore I now.jpg",
+     "activity": "Story Time and Page Time",
+     "label": "therefore I now pass a space of eight years almost in silence",
+     "bytes": 19135
+    },
+    {
+     "path": "Week 2/Lesson 2 - Helen Burns and Resurgam/Story Time and Page Time/04 - Moment 2 - Jane your little.pdf",
+     "thumb": "thumbs/Week 2/Lesson 2 - Helen Burns and Resurgam/Story Time and Page Time/04 - Moment 2 - Jane your little.jpg",
+     "activity": "Story Time and Page Time",
+     "label": "Jane, your little feet are bare; lie down and cover yourself with my quilt.",
+     "bytes": 19853
+    },
+    {
+     "path": "Week 2/Lesson 2 - Helen Burns and Resurgam/Story Time and Page Time/05 - Moment 3 - forty-five out of.pdf",
+     "thumb": "thumbs/Week 2/Lesson 2 - Helen Burns and Resurgam/Story Time and Page Time/05 - Moment 3 - forty-five out of.jpg",
+     "activity": "Story Time and Page Time",
+     "label": "forty-five out of the eighty girls lay ill at one time",
+     "bytes": 18686
+    },
+    {
+     "path": "Week 2/Lesson 2 - Helen Burns and Resurgam/Story Time and Page Time/06 - Moment 4 - During these eight.pdf",
+     "thumb": "thumbs/Week 2/Lesson 2 - Helen Burns and Resurgam/Story Time and Page Time/06 - Moment 4 - During these eight.jpg",
+     "activity": "Story Time and Page Time",
+     "label": "During these eight years my life was uniform",
+     "bytes": 18911
+    },
+    {
+     "path": "Week 2/Lesson 2 - Helen Burns and Resurgam/Story Time and Page Time/07 - Moment 5 - Are there any.pdf",
+     "thumb": "thumbs/Week 2/Lesson 2 - Helen Burns and Resurgam/Story Time and Page Time/07 - Moment 5 - Are there any.jpg",
+     "activity": "Story Time and Page Time",
+     "label": "Are there any letters for J.E.?",
+     "bytes": 17367
+    },
+    {
+     "path": "Week 2/Lesson 2 - Helen Burns and Resurgam/Story Time and Page Time/08 - Moment 6 - A new servitude.pdf",
+     "thumb": "thumbs/Week 2/Lesson 2 - Helen Burns and Resurgam/Story Time and Page Time/08 - Moment 6 - A new servitude.jpg",
+     "activity": "Story Time and Page Time",
+     "label": "A new servitude! There is something in that",
+     "bytes": 19009
+    }
+   ]
+  },
+  {
+   "page": "w2-lesson3-writers-desk.html",
+   "week": 2,
+   "lesson": 3,
+   "title": "The Writer's Desk",
+   "folder": "Week 2/Lesson 3 - The Writer's Desk",
+   "combined": {
+    "path": "Week 2/Lesson 3 - The Writer's Desk/Lesson 3 - all cards.pdf",
+    "bytes": 29329
+   },
+   "files": [
+    {
+     "path": "Week 2/Lesson 3 - The Writer's Desk/Match/01 - Sign - Stormy; showing no clemency.pdf",
+     "thumb": "thumbs/Week 2/Lesson 3 - The Writer's Desk/Match/01 - Sign - Stormy; showing no clemency.jpg",
+     "activity": "Match",
+     "label": "Stormy; showing no clemency",
+     "bytes": 18759
+    },
+    {
+     "path": "Week 2/Lesson 3 - The Writer's Desk/Match/02 - Sign - Sullenly melancholy; gloomy.pdf",
+     "thumb": "thumbs/Week 2/Lesson 3 - The Writer's Desk/Match/02 - Sign - Sullenly melancholy; gloomy.jpg",
+     "activity": "Match",
+     "label": "Sullenly melancholy; gloomy",
+     "bytes": 18209
+    },
+    {
+     "path": "Week 2/Lesson 3 - The Writer's Desk/Match/03 - Sign - Scanty or meager.pdf",
+     "thumb": "thumbs/Week 2/Lesson 3 - The Writer's Desk/Match/03 - Sign - Scanty or meager.jpg",
+     "activity": "Match",
+     "label": "Scanty or meager",
+     "bytes": 17303
+    },
+    {
+     "path": "Week 2/Lesson 3 - The Writer's Desk/Match/04 - Sign - To reason or plead in protest; present an objection.pdf",
+     "thumb": "thumbs/Week 2/Lesson 3 - The Writer's Desk/Match/04 - Sign - To reason or plead in protest; present an objection.jpg",
+     "activity": "Match",
+     "label": "To reason or plead in protest; present an objection",
+     "bytes": 17989
+    },
+    {
+     "path": "Week 2/Lesson 3 - The Writer's Desk/Match/05 - Sign - A state of subjection to a master; lack of personal freedom.pdf",
+     "thumb": "thumbs/Week 2/Lesson 3 - The Writer's Desk/Match/05 - Sign - A state of subjection to a master; lack of personal freedom.jpg",
+     "activity": "Match",
+     "label": "A state of subjection to a master; lack of personal freedom",
+     "bytes": 19122
+    },
+    {
+     "path": "Week 2/Lesson 3 - The Writer's Desk/Match/06 - Moment 1 - morose.pdf",
+     "thumb": "thumbs/Week 2/Lesson 3 - The Writer's Desk/Match/06 - Moment 1 - morose.jpg",
+     "activity": "Match",
+     "label": "morose",
+     "bytes": 16397
+    },
+    {
+     "path": "Week 2/Lesson 3 - The Writer's Desk/Match/07 - Moment 2 - servitude.pdf",
+     "thumb": "thumbs/Week 2/Lesson 3 - The Writer's Desk/Match/07 - Moment 2 - servitude.jpg",
+     "activity": "Match",
+     "label": "servitude",
+     "bytes": 17262
+    },
+    {
+     "path": "Week 2/Lesson 3 - The Writer's Desk/Match/08 - Moment 3 - penurious.pdf",
+     "thumb": "thumbs/Week 2/Lesson 3 - The Writer's Desk/Match/08 - Moment 3 - penurious.jpg",
+     "activity": "Match",
+     "label": "penurious",
+     "bytes": 16810
+    },
+    {
+     "path": "Week 2/Lesson 3 - The Writer's Desk/Match/09 - Moment 4 - remonstrate.pdf",
+     "thumb": "thumbs/Week 2/Lesson 3 - The Writer's Desk/Match/09 - Moment 4 - remonstrate.jpg",
+     "activity": "Match",
+     "label": "remonstrate",
+     "bytes": 16639
+    },
+    {
+     "path": "Week 2/Lesson 3 - The Writer's Desk/Match/10 - Moment 5 - inclement.pdf",
+     "thumb": "thumbs/Week 2/Lesson 3 - The Writer's Desk/Match/10 - Moment 5 - inclement.jpg",
+     "activity": "Match",
+     "label": "inclement",
+     "bytes": 17156
+    }
+   ]
+  },
+  {
+   "page": "w2-lesson4-helen-and-jane.html",
+   "week": 2,
+   "lesson": 4,
+   "title": "Helen and Jane",
+   "folder": "Week 2/Lesson 4 - Helen and Jane",
+   "combined": {
+    "path": "Week 2/Lesson 4 - Helen and Jane/Lesson 4 - all cards.pdf",
+    "bytes": 33759
+   },
+   "files": [
+    {
+     "path": "Week 2/Lesson 4 - Helen and Jane/Cost and Gain/01 - Sign - Jane's creed what it costs her.pdf",
+     "thumb": "thumbs/Week 2/Lesson 4 - Helen and Jane/Cost and Gain/01 - Sign - Jane's creed what it costs her.jpg",
+     "activity": "Cost and Gain",
+     "label": "Jane’s creed: what it costs her",
+     "bytes": 18794
+    },
+    {
+     "path": "Week 2/Lesson 4 - Helen and Jane/Cost and Gain/02 - Sign - Jane's creed what it gives her.pdf",
+     "thumb": "thumbs/Week 2/Lesson 4 - Helen and Jane/Cost and Gain/02 - Sign - Jane's creed what it gives her.jpg",
+     "activity": "Cost and Gain",
+     "label": "Jane’s creed: what it gives her",
+     "bytes": 19559
+    },
+    {
+     "path": "Week 2/Lesson 4 - Helen and Jane/Cost and Gain/03 - Sign - Helen's creed what it costs her.pdf",
+     "thumb": "thumbs/Week 2/Lesson 4 - Helen and Jane/Cost and Gain/03 - Sign - Helen's creed what it costs her.jpg",
+     "activity": "Cost and Gain",
+     "label": "Helen’s creed: what it costs her",
+     "bytes": 19252
+    },
+    {
+     "path": "Week 2/Lesson 4 - Helen and Jane/Cost and Gain/04 - Sign - Helen's creed what it gives her.pdf",
+     "thumb": "thumbs/Week 2/Lesson 4 - Helen and Jane/Cost and Gain/04 - Sign - Helen's creed what it gives her.jpg",
+     "activity": "Cost and Gain",
+     "label": "Helen’s creed: what it gives her",
+     "bytes": 20025
+    },
+    {
+     "path": "Week 2/Lesson 4 - Helen and Jane/Cost and Gain/05 - Moment 1 - I am very.pdf",
+     "thumb": "thumbs/Week 2/Lesson 4 - Helen and Jane/Cost and Gain/05 - Moment 1 - I am very.jpg",
+     "activity": "Cost and Gain",
+     "label": "I am very happy, Jane; and when you hear that I am dead, you must be sure and not grieve",
+     "bytes": 20443
+    },
+    {
+     "path": "Week 2/Lesson 4 - Helen and Jane/Cost and Gain/06 - Moment 2 - I mastered the.pdf",
+     "thumb": "thumbs/Week 2/Lesson 4 - Helen and Jane/Cost and Gain/06 - Moment 2 - I mastered the.jpg",
+     "activity": "Cost and Gain",
+     "label": "I mastered the rising hysteria, lifted up my head, and took a firm stand on the stool",
+     "bytes": 19408
+    },
+    {
+     "path": "Week 2/Lesson 4 - Helen and Jane/Cost and Gain/07 - Moment 3 - Burns made no.pdf",
+     "thumb": "thumbs/Week 2/Lesson 4 - Helen and Jane/Cost and Gain/07 - Moment 3 - Burns made no.jpg",
+     "activity": "Cost and Gain",
+     "label": "Burns made no answer: I wondered at her silence.",
+     "bytes": 19835
+    },
+    {
+     "path": "Week 2/Lesson 4 - Helen and Jane/Cost and Gain/08 - Moment 4 - tears hot and.pdf",
+     "thumb": "thumbs/Week 2/Lesson 4 - Helen and Jane/Cost and Gain/08 - Moment 4 - tears hot and.jpg",
+     "activity": "Cost and Gain",
+     "label": "tears, hot and large, had continually been scalding my cheek",
+     "bytes": 19091
+    },
+    {
+     "path": "Week 2/Lesson 4 - Helen and Jane/Cost and Gain/09 - Moment 5 - the fury of.pdf",
+     "thumb": "thumbs/Week 2/Lesson 4 - Helen and Jane/Cost and Gain/09 - Moment 5 - the fury of.jpg",
+     "activity": "Cost and Gain",
+     "label": "the fury of which she was incapable had been burning in my soul all day",
+     "bytes": 20522
+    },
+    {
+     "path": "Week 2/Lesson 4 - Helen and Jane/Cost and Gain/10 - Moment 6 - I ran to.pdf",
+     "thumb": "thumbs/Week 2/Lesson 4 - Helen and Jane/Cost and Gain/10 - Moment 6 - I ran to.jpg",
+     "activity": "Cost and Gain",
+     "label": "I ran to Helen, tore it off, and thrust it into the fire",
+     "bytes": 18610
+    },
+    {
+     "path": "Week 2/Lesson 4 - Helen and Jane/Cost and Gain/11 - Moment 7 - She wore it.pdf",
+     "thumb": "thumbs/Week 2/Lesson 4 - Helen and Jane/Cost and Gain/11 - Moment 7 - She wore it.jpg",
+     "activity": "Cost and Gain",
+     "label": "She wore it till evening, patient, unresentful, regarding it as a deserved punishment.",
+     "bytes": 20665
+    },
+    {
+     "path": "Week 2/Lesson 4 - Helen and Jane/Cost and Gain/12 - Moment 8 - I live in.pdf",
+     "thumb": "thumbs/Week 2/Lesson 4 - Helen and Jane/Cost and Gain/12 - Moment 8 - I live in.jpg",
+     "activity": "Cost and Gain",
+     "label": "I live in calm, looking to the end.",
+     "bytes": 18889
+    }
+   ]
+  },
+  {
+   "page": "studio1-pick-your-film.html",
+   "week": 2,
+   "lesson": 5,
+   "title": "Pick Your Film",
+   "folder": "Week 2/Lesson 5 - Pick Your Film",
+   "combined": {
+    "path": "Week 2/Lesson 5 - Pick Your Film/Lesson 5 - all cards.pdf",
+    "bytes": 28104
+   },
+   "files": [
+    {
+     "path": "Week 2/Lesson 5 - Pick Your Film/Ways to Make It/01 - Sign - Real people acting a scene.pdf",
+     "thumb": "thumbs/Week 2/Lesson 5 - Pick Your Film/Ways to Make It/01 - Sign - Real people acting a scene.jpg",
+     "activity": "Ways to Make It",
+     "label": "Real people acting a scene",
+     "bytes": 18702
+    },
+    {
+     "path": "Week 2/Lesson 5 - Pick Your Film/Ways to Make It/02 - Sign - A world you build by hand.pdf",
+     "thumb": "thumbs/Week 2/Lesson 5 - Pick Your Film/Ways to Make It/02 - Sign - A world you build by hand.jpg",
+     "activity": "Ways to Make It",
+     "label": "A world you build by hand",
+     "bytes": 18866
+    },
+    {
+     "path": "Week 2/Lesson 5 - Pick Your Film/Ways to Make It/03 - Sign - A documentary of a real time and place.pdf",
+     "thumb": "thumbs/Week 2/Lesson 5 - Pick Your Film/Ways to Make It/03 - Sign - A documentary of a real time and place.jpg",
+     "activity": "Ways to Make It",
+     "label": "A documentary of a real time and place",
+     "bytes": 19396
+    },
+    {
+     "path": "Week 2/Lesson 5 - Pick Your Film/Ways to Make It/04 - Moment 1 - Live action with a.pdf",
+     "thumb": "thumbs/Week 2/Lesson 5 - Pick Your Film/Ways to Make It/04 - Moment 1 - Live action with a.jpg",
+     "activity": "Ways to Make It",
+     "label": "Live action with a phone",
+     "bytes": 18033
+    },
+    {
+     "path": "Week 2/Lesson 5 - Pick Your Film/Ways to Make It/05 - Moment 2 - Claymation or stop motion.pdf",
+     "thumb": "thumbs/Week 2/Lesson 5 - Pick Your Film/Ways to Make It/05 - Moment 2 - Claymation or stop motion.jpg",
+     "activity": "Ways to Make It",
+     "label": "Claymation or stop-motion",
+     "bytes": 17504
+    },
+    {
+     "path": "Week 2/Lesson 5 - Pick Your Film/Ways to Make It/06 - Moment 3 - Archive pictures with voice.pdf",
+     "thumb": "thumbs/Week 2/Lesson 5 - Pick Your Film/Ways to Make It/06 - Moment 3 - Archive pictures with voice.jpg",
+     "activity": "Ways to Make It",
+     "label": "Archive pictures with voice-over",
+     "bytes": 19058
+    },
+    {
+     "path": "Week 2/Lesson 5 - Pick Your Film/Ways to Make It/07 - Moment 4 - Paper cut outs or.pdf",
+     "thumb": "thumbs/Week 2/Lesson 5 - Pick Your Film/Ways to Make It/07 - Moment 4 - Paper cut outs or.jpg",
+     "activity": "Ways to Make It",
+     "label": "Paper cut-outs or drawn animation",
+     "bytes": 18835
+    }
+   ]
+  },
+  {
+   "page": "w3-lesson1-arrival-at-thornfield.html",
+   "week": 3,
+   "lesson": 1,
+   "title": "Arrival at Thornfield",
+   "folder": "Week 3/Lesson 1 - Arrival at Thornfield",
+   "combined": {
+    "path": "Week 3/Lesson 1 - Arrival at Thornfield/Lesson 1 - all cards.pdf",
+    "bytes": 180133
+   },
+   "files": [
+    {
+     "path": "Week 3/Lesson 1 - Arrival at Thornfield/The Sidebar/01 - Sign - Main text.pdf",
+     "thumb": "thumbs/Week 3/Lesson 1 - Arrival at Thornfield/The Sidebar/01 - Sign - Main text.jpg",
+     "activity": "The Sidebar",
+     "label": "Main text",
+     "bytes": 17711
+    },
+    {
+     "path": "Week 3/Lesson 1 - Arrival at Thornfield/The Sidebar/02 - Sign - Sidebar.pdf",
+     "thumb": "thumbs/Week 3/Lesson 1 - Arrival at Thornfield/The Sidebar/02 - Sign - Sidebar.jpg",
+     "activity": "The Sidebar",
+     "label": "Sidebar",
+     "bytes": 17359
+    },
+    {
+     "path": "Week 3/Lesson 1 - Arrival at Thornfield/The Sidebar/03 - Moment 1 - In the census.pdf",
+     "thumb": "thumbs/Week 3/Lesson 1 - Arrival at Thornfield/The Sidebar/03 - Moment 1 - In the census.jpg",
+     "activity": "The Sidebar",
+     "label": "In 1851 the census counted 25,000 women who earned their living teaching and caring for other women’s children.",
+     "bytes": 21629
+    },
+    {
+     "path": "Week 3/Lesson 1 - Arrival at Thornfield/The Sidebar/04 - Moment 2 - A governess was.pdf",
+     "thumb": "thumbs/Week 3/Lesson 1 - Arrival at Thornfield/The Sidebar/04 - Moment 2 - A governess was.jpg",
+     "activity": "The Sidebar",
+     "label": "A governess was rarely invited to sit down to dinner with her employers, even when they were kind.",
+     "bytes": 19958
+    },
+    {
+     "path": "Week 3/Lesson 1 - Arrival at Thornfield/The Sidebar/05 - Moment 3 - In the Governesses'.pdf",
+     "thumb": "thumbs/Week 3/Lesson 1 - Arrival at Thornfield/The Sidebar/05 - Moment 3 - In the Governesses'.jpg",
+     "activity": "The Sidebar",
+     "label": "In 1841 the Governesses’ Benevolent Institution was set up to help some governesses with pensions.",
+     "bytes": 21132
+    },
+    {
+     "path": "Week 3/Lesson 1 - Arrival at Thornfield/The Sidebar/06 - Moment 4 - Most governesses.pdf",
+     "thumb": "thumbs/Week 3/Lesson 1 - Arrival at Thornfield/The Sidebar/06 - Moment 4 - Most governesses.jpg",
+     "activity": "The Sidebar",
+     "label": "Most governesses lived with their employers and were paid a small salary on top of their board and lodging.",
+     "bytes": 20074
+    },
+    {
+     "path": "Week 3/Lesson 1 - Arrival at Thornfield/The Sidebar/07 - Moment 5 - Charlotte Bront s.pdf",
+     "thumb": "thumbs/Week 3/Lesson 1 - Arrival at Thornfield/The Sidebar/07 - Moment 5 - Charlotte Bront s.jpg",
+     "activity": "The Sidebar",
+     "label": "Charlotte Brontë’s own letters about her first post as a governess, in 1839, are printed in Gaskell’s biography.",
+     "bytes": 22611
+    },
+    {
+     "path": "Week 3/Lesson 1 - Arrival at Thornfield/The Sidebar/08 - Moment 6 - a private governess.pdf",
+     "thumb": "thumbs/Week 3/Lesson 1 - Arrival at Thornfield/The Sidebar/08 - Moment 6 - a private governess.jpg",
+     "activity": "The Sidebar",
+     "label": "“a private governess has no existence, is not considered as a living rational being”",
+     "bytes": 19923
+    },
+    {
+     "path": "Week 3/Lesson 1 - Arrival at Thornfield/Where Is Jane/01 - Sign - The leads.pdf",
+     "thumb": "thumbs/Week 3/Lesson 1 - Arrival at Thornfield/Where Is Jane/01 - Sign - The leads.jpg",
+     "activity": "Where Is Jane?",
+     "label": "The leads",
+     "bytes": 17161
+    },
+    {
+     "path": "Week 3/Lesson 1 - Arrival at Thornfield/Where Is Jane/02 - Sign - Third storey.pdf",
+     "thumb": "thumbs/Week 3/Lesson 1 - Arrival at Thornfield/Where Is Jane/02 - Sign - Third storey.jpg",
+     "activity": "Where Is Jane?",
+     "label": "Third storey",
+     "bytes": 17415
+    },
+    {
+     "path": "Week 3/Lesson 1 - Arrival at Thornfield/Where Is Jane/03 - Sign - Bedrooms and gallery.pdf",
+     "thumb": "thumbs/Week 3/Lesson 1 - Arrival at Thornfield/Where Is Jane/03 - Sign - Bedrooms and gallery.jpg",
+     "activity": "Where Is Jane?",
+     "label": "Bedrooms and gallery",
+     "bytes": 17998
+    },
+    {
+     "path": "Week 3/Lesson 1 - Arrival at Thornfield/Where Is Jane/04 - Sign - Ground floor.pdf",
+     "thumb": "thumbs/Week 3/Lesson 1 - Arrival at Thornfield/Where Is Jane/04 - Sign - Ground floor.jpg",
+     "activity": "Where Is Jane?",
+     "label": "Ground floor",
+     "bytes": 17662
+    },
+    {
+     "path": "Week 3/Lesson 1 - Arrival at Thornfield/Where Is Jane/05 - Moment 1 - gay blue chintz.pdf",
+     "thumb": "thumbs/Week 3/Lesson 1 - Arrival at Thornfield/Where Is Jane/05 - Moment 1 - gay blue chintz.jpg",
+     "activity": "Where Is Jane?",
+     "label": "“gay blue chintz window curtains”",
+     "bytes": 19754
+    },
+    {
+     "path": "Week 3/Lesson 1 - Arrival at Thornfield/Where Is Jane/06 - Moment 2 - Leaning over the.pdf",
+     "thumb": "thumbs/Week 3/Lesson 1 - Arrival at Thornfield/Where Is Jane/06 - Moment 2 - Leaning over the.jpg",
+     "activity": "Where Is Jane?",
+     "label": "“Leaning over the battlements and looking far down”",
+     "bytes": 20174
+    },
+    {
+     "path": "Week 3/Lesson 1 - Arrival at Thornfield/Where Is Jane/07 - Moment 3 - narrow low and.pdf",
+     "thumb": "thumbs/Week 3/Lesson 1 - Arrival at Thornfield/Where Is Jane/07 - Moment 3 - narrow low and.jpg",
+     "activity": "Where Is Jane?",
+     "label": "“narrow, low, and dim, with only one little window at the far end”",
+     "bytes": 18985
+    },
+    {
+     "path": "Week 3/Lesson 1 - Arrival at Thornfield/Where Is Jane/08 - Moment 4 - a bronze lamp.pdf",
+     "thumb": "thumbs/Week 3/Lesson 1 - Arrival at Thornfield/Where Is Jane/08 - Moment 4 - a bronze lamp.jpg",
+     "activity": "Where Is Jane?",
+     "label": "“a bronze lamp pendent from the ceiling”",
+     "bytes": 20308
+    },
+    {
+     "path": "Week 3/Lesson 1 - Arrival at Thornfield/Where Is Jane/09 - Moment 5 - A very chill.pdf",
+     "thumb": "thumbs/Week 3/Lesson 1 - Arrival at Thornfield/Where Is Jane/09 - Moment 5 - A very chill.jpg",
+     "activity": "Where Is Jane?",
+     "label": "“A very chill and vault-like air pervaded the stairs and gallery”",
+     "bytes": 20272
+    },
+    {
+     "path": "Week 3/Lesson 1 - Arrival at Thornfield/Where Is Jane/10 - Moment 6 - bedsteads of a.pdf",
+     "thumb": "thumbs/Week 3/Lesson 1 - Arrival at Thornfield/Where Is Jane/10 - Moment 6 - bedsteads of a.jpg",
+     "activity": "Where Is Jane?",
+     "label": "“bedsteads of a hundred years old”",
+     "bytes": 18660
+    },
+    {
+     "path": "Week 3/Lesson 1 - Arrival at Thornfield/Where Is Jane/11 - Moment 7 - A snug small.pdf",
+     "thumb": "thumbs/Week 3/Lesson 1 - Arrival at Thornfield/Where Is Jane/11 - Moment 7 - A snug small.jpg",
+     "activity": "Where Is Jane?",
+     "label": "“A snug small room; a round table by a cheerful fire”",
+     "bytes": 20582
+    },
+    {
+     "path": "Week 3/Lesson 1 - Arrival at Thornfield/Where Is Jane/12 - Moment 8 - a Turkey carpet.pdf",
+     "thumb": "thumbs/Week 3/Lesson 1 - Arrival at Thornfield/Where Is Jane/12 - Moment 8 - a Turkey carpet.jpg",
+     "activity": "Where Is Jane?",
+     "label": "“a Turkey carpet, walnut-panelled walls, one vast window rich in stained glass”",
+     "bytes": 20144
+    },
+    {
+     "path": "Week 3/Lesson 1 - Arrival at Thornfield/The Third Storey/01 - Sign - Shut in.pdf",
+     "thumb": "thumbs/Week 3/Lesson 1 - Arrival at Thornfield/The Third Storey/01 - Sign - Shut in.jpg",
+     "activity": "The Third Storey",
+     "label": "Shut in",
+     "bytes": 17423
+    },
+    {
+     "path": "Week 3/Lesson 1 - Arrival at Thornfield/The Third Storey/02 - Sign - Light and dark.pdf",
+     "thumb": "thumbs/Week 3/Lesson 1 - Arrival at Thornfield/The Third Storey/02 - Sign - Light and dark.jpg",
+     "activity": "The Third Storey",
+     "label": "Light and dark",
+     "bytes": 17944
+    },
+    {
+     "path": "Week 3/Lesson 1 - Arrival at Thornfield/The Third Storey/03 - Sign - The past.pdf",
+     "thumb": "thumbs/Week 3/Lesson 1 - Arrival at Thornfield/The Third Storey/03 - Sign - The past.jpg",
+     "activity": "The Third Storey",
+     "label": "The past",
+     "bytes": 17190
+    },
+    {
+     "path": "Week 3/Lesson 1 - Arrival at Thornfield/The Third Storey/04 - Sign - Something strange.pdf",
+     "thumb": "thumbs/Week 3/Lesson 1 - Arrival at Thornfield/The Third Storey/04 - Sign - Something strange.jpg",
+     "activity": "The Third Storey",
+     "label": "Something strange",
+     "bytes": 18074
+    },
+    {
+     "path": "Week 3/Lesson 1 - Arrival at Thornfield/The Third Storey/05 - Moment 1 - its two rows.pdf",
+     "thumb": "thumbs/Week 3/Lesson 1 - Arrival at Thornfield/The Third Storey/05 - Moment 1 - its two rows.jpg",
+     "activity": "The Third Storey",
+     "label": "“its two rows of small black doors all shut”",
+     "bytes": 19774
+    },
+    {
+     "path": "Week 3/Lesson 1 - Arrival at Thornfield/The Third Storey/06 - Moment 2 - the attic seemed.pdf",
+     "thumb": "thumbs/Week 3/Lesson 1 - Arrival at Thornfield/The Third Storey/06 - Moment 2 - the attic seemed.jpg",
+     "activity": "The Third Storey",
+     "label": "“the attic seemed black as a vault”",
+     "bytes": 19506
+    },
+    {
+     "path": "Week 3/Lesson 1 - Arrival at Thornfield/The Third Storey/07 - Moment 3 - wrought by fingers.pdf",
+     "thumb": "thumbs/Week 3/Lesson 1 - Arrival at Thornfield/The Third Storey/07 - Moment 3 - wrought by fingers.jpg",
+     "activity": "The Third Storey",
+     "label": "“wrought by fingers that for two generations had been coffin-dust”",
+     "bytes": 19750
+    },
+    {
+     "path": "Week 3/Lesson 1 - Arrival at Thornfield/The Third Storey/08 - Moment 4 - It was a.pdf",
+     "thumb": "thumbs/Week 3/Lesson 1 - Arrival at Thornfield/The Third Storey/08 - Moment 4 - It was a.jpg",
+     "activity": "The Third Storey",
+     "label": "“It was a curious laugh; distinct, formal, mirthless.”",
+     "bytes": 20780
+    },
+    {
+     "path": "Week 3/Lesson 1 - Arrival at Thornfield/The Third Storey/09 - Moment 5 - shut in some.pdf",
+     "thumb": "thumbs/Week 3/Lesson 1 - Arrival at Thornfield/The Third Storey/09 - Moment 5 - shut in some.jpg",
+     "activity": "The Third Storey",
+     "label": "“shut in, some of them, with doors of oak”",
+     "bytes": 19580
+    },
+    {
+     "path": "Week 3/Lesson 1 - Arrival at Thornfield/The Third Storey/10 - Moment 6 - the pallid gleam.pdf",
+     "thumb": "thumbs/Week 3/Lesson 1 - Arrival at Thornfield/The Third Storey/10 - Moment 6 - the pallid gleam.jpg",
+     "activity": "The Third Storey",
+     "label": "“the pallid gleam of moonlight”",
+     "bytes": 19499
+    },
+    {
+     "path": "Week 3/Lesson 1 - Arrival at Thornfield/The Third Storey/11 - Moment 7 - the aspect of.pdf",
+     "thumb": "thumbs/Week 3/Lesson 1 - Arrival at Thornfield/The Third Storey/11 - Moment 7 - the aspect of.jpg",
+     "activity": "The Third Storey",
+     "label": "“the aspect of a home of the past: a shrine of memory”",
+     "bytes": 18847
+    },
+    {
+     "path": "Week 3/Lesson 1 - Arrival at Thornfield/The Third Storey/12 - Moment 8 - the laugh was.pdf",
+     "thumb": "thumbs/Week 3/Lesson 1 - Arrival at Thornfield/The Third Storey/12 - Moment 8 - the laugh was.jpg",
+     "activity": "The Third Storey",
+     "label": "“the laugh was as tragic, as preternatural a laugh as any I ever heard”",
+     "bytes": 20266
+    },
+    {
+     "path": "Week 3/Lesson 1 - Arrival at Thornfield/Read/01 - I was mortally afraid of its trampling fore-feet.pdf",
+     "thumb": "thumbs/Week 3/Lesson 1 - Arrival at Thornfield/Read/01 - I was mortally afraid of its trampling fore-feet.jpg",
+     "activity": "Read",
+     "label": "“I was mortally afraid of its trampling fore-feet.”",
+     "bytes": 148431
+    }
+   ]
+  },
+  {
+   "page": "w3-lesson2-fireside-and-fire.html",
+   "week": 3,
+   "lesson": 2,
+   "title": "Fireside and Fire",
+   "folder": "Week 3/Lesson 2 - Fireside and Fire",
+   "combined": {
+    "path": "Week 3/Lesson 2 - Fireside and Fire/Lesson 2 - all cards.pdf",
+    "bytes": 157010
+   },
+   "files": [
+    {
+     "path": "Week 3/Lesson 2 - Fireside and Fire/Set Up and Delivered/01 - Sign - What it sets up.pdf",
+     "thumb": "thumbs/Week 3/Lesson 2 - Fireside and Fire/Set Up and Delivered/01 - Sign - What it sets up.jpg",
+     "activity": "Set Up and Delivered",
+     "label": "What it sets up",
+     "bytes": 18524
+    },
+    {
+     "path": "Week 3/Lesson 2 - Fireside and Fire/Set Up and Delivered/02 - Sign - What it delivers.pdf",
+     "thumb": "thumbs/Week 3/Lesson 2 - Fireside and Fire/Set Up and Delivered/02 - Sign - What it delivers.jpg",
+     "activity": "Set Up and Delivered",
+     "label": "What it delivers",
+     "bytes": 18624
+    },
+    {
+     "path": "Week 3/Lesson 2 - Fireside and Fire/Set Up and Delivered/03 - Moment 1 - a lion-like creature.pdf",
+     "thumb": "thumbs/Week 3/Lesson 2 - Fireside and Fire/Set Up and Delivered/03 - Moment 1 - a lion-like creature.jpg",
+     "activity": "Set Up and Delivered",
+     "label": "“a lion-like creature with long hair and a huge head”",
+     "bytes": 19556
+    },
+    {
+     "path": "Week 3/Lesson 2 - Fireside and Fire/Set Up and Delivered/04 - Moment 2 - only a traveller.pdf",
+     "thumb": "thumbs/Week 3/Lesson 2 - Fireside and Fire/Set Up and Delivered/04 - Moment 2 - only a traveller.jpg",
+     "activity": "Set Up and Delivered",
+     "label": "“only a traveller taking the short cut to Millcote”",
+     "bytes": 18654
+    },
+    {
+     "path": "Week 3/Lesson 2 - Fireside and Fire/Set Up and Delivered/05 - Moment 3 - Nothing ever rode.pdf",
+     "thumb": "thumbs/Week 3/Lesson 2 - Fireside and Fire/Set Up and Delivered/05 - Moment 3 - Nothing ever rode.jpg",
+     "activity": "Set Up and Delivered",
+     "label": "“Nothing ever rode the Gytrash: it was always alone”",
+     "bytes": 19389
+    },
+    {
+     "path": "Week 3/Lesson 2 - Fireside and Fire/Set Up and Delivered/06 - Moment 4 - I cannot think.pdf",
+     "thumb": "thumbs/Week 3/Lesson 2 - Fireside and Fire/Set Up and Delivered/06 - Moment 4 - I cannot think.jpg",
+     "activity": "Set Up and Delivered",
+     "label": "“I cannot think of leaving you, sir, at so late an hour”",
+     "bytes": 19598
+    },
+    {
+     "path": "Week 3/Lesson 2 - Fireside and Fire/Set Up and Delivered/07 - Moment 5 - Madam I should.pdf",
+     "thumb": "thumbs/Week 3/Lesson 2 - Fireside and Fire/Set Up and Delivered/07 - Moment 5 - Madam I should.jpg",
+     "activity": "Set Up and Delivered",
+     "label": "“Madam, I should like some tea”",
+     "bytes": 19241
+    },
+    {
+     "path": "Week 3/Lesson 2 - Fireside and Fire/Set Up and Delivered/08 - Moment 6 - He went on.pdf",
+     "thumb": "thumbs/Week 3/Lesson 2 - Fireside and Fire/Set Up and Delivered/08 - Moment 6 - He went on.jpg",
+     "activity": "Set Up and Delivered",
+     "label": "“He went on as a statue would, that is, he neither spoke nor moved.”",
+     "bytes": 20463
+    },
+    {
+     "path": "Week 3/Lesson 2 - Fireside and Fire/Set Up and Delivered/09 - Moment 7 - Mr Rochester would.pdf",
+     "thumb": "thumbs/Week 3/Lesson 2 - Fireside and Fire/Set Up and Delivered/09 - Moment 7 - Mr Rochester would.jpg",
+     "activity": "Set Up and Delivered",
+     "label": "“Mr. Rochester would be glad if you and your pupil would take tea with him”",
+     "bytes": 21380
+    },
+    {
+     "path": "Week 3/Lesson 2 - Fireside and Fire/Set Up and Delivered/10 - Moment 8 - I always dress.pdf",
+     "thumb": "thumbs/Week 3/Lesson 2 - Fireside and Fire/Set Up and Delivered/10 - Moment 8 - I always dress.jpg",
+     "activity": "Set Up and Delivered",
+     "label": "“I always dress for the evening when Mr. Rochester is here.”",
+     "bytes": 20060
+    },
+    {
+     "path": "Week 3/Lesson 2 - Fireside and Fire/Adding Up/01 - Sign - Chapter XI.pdf",
+     "thumb": "thumbs/Week 3/Lesson 2 - Fireside and Fire/Adding Up/01 - Sign - Chapter XI.jpg",
+     "activity": "Adding Up",
+     "label": "Chapter XI",
+     "bytes": 17708
+    },
+    {
+     "path": "Week 3/Lesson 2 - Fireside and Fire/Adding Up/02 - Sign - Chapter XII.pdf",
+     "thumb": "thumbs/Week 3/Lesson 2 - Fireside and Fire/Adding Up/02 - Sign - Chapter XII.jpg",
+     "activity": "Adding Up",
+     "label": "Chapter XII",
+     "bytes": 17708
+    },
+    {
+     "path": "Week 3/Lesson 2 - Fireside and Fire/Adding Up/03 - Sign - Chapter XIII.pdf",
+     "thumb": "thumbs/Week 3/Lesson 2 - Fireside and Fire/Adding Up/03 - Sign - Chapter XIII.jpg",
+     "activity": "Adding Up",
+     "label": "Chapter XIII",
+     "bytes": 17710
+    },
+    {
+     "path": "Week 3/Lesson 2 - Fireside and Fire/Adding Up/04 - Sign - Chapter XIV.pdf",
+     "thumb": "thumbs/Week 3/Lesson 2 - Fireside and Fire/Adding Up/04 - Sign - Chapter XIV.jpg",
+     "activity": "Adding Up",
+     "label": "Chapter XIV",
+     "bytes": 17987
+    },
+    {
+     "path": "Week 3/Lesson 2 - Fireside and Fire/Adding Up/05 - Sign - Chapter XV.pdf",
+     "thumb": "thumbs/Week 3/Lesson 2 - Fireside and Fire/Adding Up/05 - Sign - Chapter XV.jpg",
+     "activity": "Adding Up",
+     "label": "Chapter XV",
+     "bytes": 17985
+    },
+    {
+     "path": "Week 3/Lesson 2 - Fireside and Fire/Adding Up/06 - Moment 1 - I have a.pdf",
+     "thumb": "thumbs/Week 3/Lesson 2 - Fireside and Fire/Adding Up/06 - Moment 1 - I have a.jpg",
+     "activity": "Adding Up",
+     "label": "“I have a past existence, a series of deeds, a colour of life to contemplate within my own breast”",
+     "bytes": 21606
+    },
+    {
+     "path": "Week 3/Lesson 2 - Fireside and Fire/Adding Up/07 - Moment 2 - Dread remorse when.pdf",
+     "thumb": "thumbs/Week 3/Lesson 2 - Fireside and Fire/Adding Up/07 - Moment 2 - Dread remorse when.jpg",
+     "activity": "Adding Up",
+     "label": "“Dread remorse when you are tempted to err”",
+     "bytes": 19233
+    },
+    {
+     "path": "Week 3/Lesson 2 - Fireside and Fire/Adding Up/08 - Moment 3 - Tongues of flame.pdf",
+     "thumb": "thumbs/Week 3/Lesson 2 - Fireside and Fire/Adding Up/08 - Moment 3 - Tongues of flame.jpg",
+     "activity": "Adding Up",
+     "label": "“Tongues of flame darted round the bed”",
+     "bytes": 19342
+    },
+    {
+     "path": "Week 3/Lesson 2 - Fireside and Fire/Adding Up/09 - Moment 4 - I not unfrequently.pdf",
+     "thumb": "thumbs/Week 3/Lesson 2 - Fireside and Fire/Adding Up/09 - Moment 4 - I not unfrequently.jpg",
+     "activity": "Adding Up",
+     "label": "“I not unfrequently heard Grace Poole’s laugh”",
+     "bytes": 20410
+    },
+    {
+     "path": "Week 3/Lesson 2 - Fireside and Fire/Adding Up/10 - Moment 5 - uttered as it.pdf",
+     "thumb": "thumbs/Week 3/Lesson 2 - Fireside and Fire/Adding Up/10 - Moment 5 - uttered as it.jpg",
+     "activity": "Adding Up",
+     "label": "“uttered, as it seemed, at the very keyhole of my chamber door”",
+     "bytes": 20209
+    },
+    {
+     "path": "Week 3/Lesson 2 - Fireside and Fire/Adding Up/11 - Moment 6 - I thought no.pdf",
+     "thumb": "thumbs/Week 3/Lesson 2 - Fireside and Fire/Adding Up/11 - Moment 6 - I thought no.jpg",
+     "activity": "Adding Up",
+     "label": "“I thought no more of Grace Poole, or the laugh”",
+     "bytes": 20273
+    },
+    {
+     "path": "Week 3/Lesson 2 - Fireside and Fire/Adding Up/12 - Moment 7 - It was a.pdf",
+     "thumb": "thumbs/Week 3/Lesson 2 - Fireside and Fire/Adding Up/12 - Moment 7 - It was a.jpg",
+     "activity": "Adding Up",
+     "label": "“It was a curious laugh; distinct, formal, mirthless.”",
+     "bytes": 20835
+    },
+    {
+     "path": "Week 3/Lesson 2 - Fireside and Fire/Adding Up/13 - Moment 8 - he has painful.pdf",
+     "thumb": "thumbs/Week 3/Lesson 2 - Fireside and Fire/Adding Up/13 - Moment 8 - he has painful.jpg",
+     "activity": "Adding Up",
+     "label": "“he has painful thoughts, no doubt, to harass him”",
+     "bytes": 20107
+    },
+    {
+     "path": "Week 3/Lesson 2 - Fireside and Fire/Read/01 - What is it and who did it he asked.pdf",
+     "thumb": "thumbs/Week 3/Lesson 2 - Fireside and Fire/Read/01 - What is it and who did it he asked.jpg",
+     "activity": "Read",
+     "label": "“What is it? and who did it?” he asked.",
+     "bytes": 124244
+    },
+    {
+     "path": "Week 3/Lesson 2 - Fireside and Fire/Thornfield by Night/01 - Sign - The gallery.pdf",
+     "thumb": "thumbs/Week 3/Lesson 2 - Fireside and Fire/Thornfield by Night/01 - Sign - The gallery.jpg",
+     "activity": "Thornfield by Night",
+     "label": "The gallery",
+     "bytes": 18363
+    },
+    {
+     "path": "Week 3/Lesson 2 - Fireside and Fire/Thornfield by Night/02 - Sign - The third-storey corridor.pdf",
+     "thumb": "thumbs/Week 3/Lesson 2 - Fireside and Fire/Thornfield by Night/02 - Sign - The third-storey corridor.jpg",
+     "activity": "Thornfield by Night",
+     "label": "The third-storey corridor",
+     "bytes": 18945
+    },
+    {
+     "path": "Week 3/Lesson 2 - Fireside and Fire/Thornfield by Night/03 - Sign - Mr. Rochester's door.pdf",
+     "thumb": "thumbs/Week 3/Lesson 2 - Fireside and Fire/Thornfield by Night/03 - Sign - Mr. Rochester's door.jpg",
+     "activity": "Thornfield by Night",
+     "label": "Mr. Rochester’s door",
+     "bytes": 19154
+    },
+    {
+     "path": "Week 3/Lesson 2 - Fireside and Fire/Thornfield by Night/04 - Sign - The stair.pdf",
+     "thumb": "thumbs/Week 3/Lesson 2 - Fireside and Fire/Thornfield by Night/04 - Sign - The stair.jpg",
+     "activity": "Thornfield by Night",
+     "label": "The stair",
+     "bytes": 18136
+    },
+    {
+     "path": "Week 3/Lesson 2 - Fireside and Fire/Thornfield by Night/05 - Moment 1 - The steps and.pdf",
+     "thumb": "thumbs/Week 3/Lesson 2 - Fireside and Fire/Thornfield by Night/05 - Moment 1 - The steps and.jpg",
+     "activity": "Thornfield by Night",
+     "label": "The steps and banisters were of oak; the staircase window was high and latticed",
+     "bytes": 19667
+    },
+    {
+     "path": "Week 3/Lesson 2 - Fireside and Fire/Thornfield by Night/06 - Moment 2 - I lingered in.pdf",
+     "thumb": "thumbs/Week 3/Lesson 2 - Fireside and Fire/Thornfield by Night/06 - Moment 2 - I lingered in.jpg",
+     "activity": "Thornfield by Night",
+     "label": "I lingered in the long passage to which this led, separating the front and back rooms of the third storey",
+     "bytes": 20132
+    },
+    {
+     "path": "Week 3/Lesson 2 - Fireside and Fire/Thornfield by Night/07 - Moment 3 - There was a.pdf",
+     "thumb": "thumbs/Week 3/Lesson 2 - Fireside and Fire/Thornfield by Night/07 - Moment 3 - There was a.jpg",
+     "activity": "Thornfield by Night",
+     "label": "There was a candle burning just outside, and on the matting in the gallery.",
+     "bytes": 19844
+    },
+    {
+     "path": "Week 3/Lesson 2 - Fireside and Fire/Thornfield by Night/08 - Moment 4 - Something gurgled.pdf",
+     "thumb": "thumbs/Week 3/Lesson 2 - Fireside and Fire/Thornfield by Night/08 - Moment 4 - Something gurgled.jpg",
+     "activity": "Thornfield by Night",
+     "label": "Something gurgled and moaned.",
+     "bytes": 18711
+    }
+   ]
+  },
+  {
+   "page": "w3-lesson3-writers-desk.html",
+   "week": 3,
+   "lesson": 3,
+   "title": "The Writer's Desk",
+   "folder": "Week 3/Lesson 3 - The Writer's Desk",
+   "combined": {
+    "path": "Week 3/Lesson 3 - The Writer's Desk/Lesson 3 - all cards.pdf",
+    "bytes": 38465
+   },
+   "files": [
+    {
+     "path": "Week 3/Lesson 3 - The Writer's Desk/Participial and Absolute Phrases/01 - Sign - Describes one noun.pdf",
+     "thumb": "thumbs/Week 3/Lesson 3 - The Writer's Desk/Participial and Absolute Phrases/01 - Sign - Describes one noun.jpg",
+     "activity": "Participial and Absolute Phrases",
+     "label": "Describes one noun",
+     "bytes": 19019
+    },
+    {
+     "path": "Week 3/Lesson 3 - The Writer's Desk/Participial and Absolute Phrases/02 - Sign - Adds to the whole scene.pdf",
+     "thumb": "thumbs/Week 3/Lesson 3 - The Writer's Desk/Participial and Absolute Phrases/02 - Sign - Adds to the whole scene.jpg",
+     "activity": "Participial and Absolute Phrases",
+     "label": "Adds to the whole scene",
+     "bytes": 19637
+    },
+    {
+     "path": "Week 3/Lesson 3 - The Writer's Desk/Participial and Absolute Phrases/03 - Moment 1 - Leaning over the.pdf",
+     "thumb": "thumbs/Week 3/Lesson 3 - The Writer's Desk/Participial and Absolute Phrases/03 - Moment 1 - Leaning over the.jpg",
+     "activity": "Participial and Absolute Phrases",
+     "label": "“Leaning over the battlements”",
+     "bytes": 18659
+    },
+    {
+     "path": "Week 3/Lesson 3 - The Writer's Desk/Participial and Absolute Phrases/04 - Moment 2 - his foot supported.pdf",
+     "thumb": "thumbs/Week 3/Lesson 3 - The Writer's Desk/Participial and Absolute Phrases/04 - Moment 2 - his foot supported.jpg",
+     "activity": "Participial and Absolute Phrases",
+     "label": "“his foot supported by the cushion”",
+     "bytes": 18995
+    },
+    {
+     "path": "Week 3/Lesson 3 - The Writer's Desk/Participial and Absolute Phrases/05 - Moment 3 - This achieved.pdf",
+     "thumb": "thumbs/Week 3/Lesson 3 - The Writer's Desk/Participial and Absolute Phrases/05 - Moment 3 - This achieved.jpg",
+     "activity": "Participial and Absolute Phrases",
+     "label": "“This achieved”",
+     "bytes": 17377
+    },
+    {
+     "path": "Week 3/Lesson 3 - The Writer's Desk/Participial and Absolute Phrases/06 - Moment 4 - basking in the.pdf",
+     "thumb": "thumbs/Week 3/Lesson 3 - The Writer's Desk/Participial and Absolute Phrases/06 - Moment 4 - basking in the.jpg",
+     "activity": "Participial and Absolute Phrases",
+     "label": "“basking in the light and heat of a superb fire”",
+     "bytes": 19388
+    },
+    {
+     "path": "Week 3/Lesson 3 - The Writer's Desk/Participial and Absolute Phrases/07 - Moment 5 - Having once caught.pdf",
+     "thumb": "thumbs/Week 3/Lesson 3 - The Writer's Desk/Participial and Absolute Phrases/07 - Moment 5 - Having once caught.jpg",
+     "activity": "Participial and Absolute Phrases",
+     "label": "“Having once caught the bridle”",
+     "bytes": 19708
+    },
+    {
+     "path": "Week 3/Lesson 3 - The Writer's Desk/Participial and Absolute Phrases/08 - Moment 6 - her orb seeming.pdf",
+     "thumb": "thumbs/Week 3/Lesson 3 - The Writer's Desk/Participial and Absolute Phrases/08 - Moment 6 - her orb seeming.jpg",
+     "activity": "Participial and Absolute Phrases",
+     "label": "“her orb seeming to look up as she left the hill-tops”",
+     "bytes": 19351
+    },
+    {
+     "path": "Week 3/Lesson 3 - The Writer's Desk/Match/01 - Sign - To make an offense seem less serious.pdf",
+     "thumb": "thumbs/Week 3/Lesson 3 - The Writer's Desk/Match/01 - Sign - To make an offense seem less serious.jpg",
+     "activity": "Match",
+     "label": "To make an offense seem less serious",
+     "bytes": 16783
+    },
+    {
+     "path": "Week 3/Lesson 3 - The Writer's Desk/Match/02 - Sign - The state of being quiet, still, or inactive.pdf",
+     "thumb": "thumbs/Week 3/Lesson 3 - The Writer's Desk/Match/02 - Sign - The state of being quiet, still, or inactive.jpg",
+     "activity": "Match",
+     "label": "The state of being quiet, still, or inactive",
+     "bytes": 18760
+    },
+    {
+     "path": "Week 3/Lesson 3 - The Writer's Desk/Match/03 - Sign - An impulsive change of mind.pdf",
+     "thumb": "thumbs/Week 3/Lesson 3 - The Writer's Desk/Match/03 - Sign - An impulsive change of mind.jpg",
+     "activity": "Match",
+     "label": "An impulsive change of mind",
+     "bytes": 18882
+    },
+    {
+     "path": "Week 3/Lesson 3 - The Writer's Desk/Match/04 - Sign - Seeking and enjoying the company of others.pdf",
+     "thumb": "thumbs/Week 3/Lesson 3 - The Writer's Desk/Match/04 - Sign - Seeking and enjoying the company of others.jpg",
+     "activity": "Match",
+     "label": "Seeking and enjoying the company of others",
+     "bytes": 18975
+    },
+    {
+     "path": "Week 3/Lesson 3 - The Writer's Desk/Match/05 - Sign - Ready and willing to be taught.pdf",
+     "thumb": "thumbs/Week 3/Lesson 3 - The Writer's Desk/Match/05 - Sign - Ready and willing to be taught.jpg",
+     "activity": "Match",
+     "label": "Ready and willing to be taught",
+     "bytes": 18566
+    },
+    {
+     "path": "Week 3/Lesson 3 - The Writer's Desk/Match/06 - Moment 1 - caprice.pdf",
+     "thumb": "thumbs/Week 3/Lesson 3 - The Writer's Desk/Match/06 - Moment 1 - caprice.jpg",
+     "activity": "Match",
+     "label": "caprice",
+     "bytes": 16618
+    },
+    {
+     "path": "Week 3/Lesson 3 - The Writer's Desk/Match/07 - Moment 2 - docile.pdf",
+     "thumb": "thumbs/Week 3/Lesson 3 - The Writer's Desk/Match/07 - Moment 2 - docile.jpg",
+     "activity": "Match",
+     "label": "docile",
+     "bytes": 16837
+    },
+    {
+     "path": "Week 3/Lesson 3 - The Writer's Desk/Match/08 - Moment 3 - gregarious.pdf",
+     "thumb": "thumbs/Week 3/Lesson 3 - The Writer's Desk/Match/08 - Moment 3 - gregarious.jpg",
+     "activity": "Match",
+     "label": "gregarious",
+     "bytes": 16643
+    },
+    {
+     "path": "Week 3/Lesson 3 - The Writer's Desk/Match/09 - Moment 4 - palliate.pdf",
+     "thumb": "thumbs/Week 3/Lesson 3 - The Writer's Desk/Match/09 - Moment 4 - palliate.jpg",
+     "activity": "Match",
+     "label": "palliate",
+     "bytes": 16748
+    },
+    {
+     "path": "Week 3/Lesson 3 - The Writer's Desk/Match/10 - Moment 5 - quiescence.pdf",
+     "thumb": "thumbs/Week 3/Lesson 3 - The Writer's Desk/Match/10 - Moment 5 - quiescence.jpg",
+     "activity": "Match",
+     "label": "quiescence",
+     "bytes": 16820
+    }
+   ]
+  },
+  {
+   "page": "w3-lesson4-what-the-house-withholds.html",
+   "week": 3,
+   "lesson": 4,
+   "title": "What the House Withholds",
+   "folder": "Week 3/Lesson 4 - What the House Withholds",
+   "combined": {
+    "path": "Week 3/Lesson 4 - What the House Withholds/Lesson 4 - all cards.pdf",
+    "bytes": 32929
+   },
+   "files": [
+    {
+     "path": "Week 3/Lesson 4 - What the House Withholds/The Case File/01 - Sign - What it withholds.pdf",
+     "thumb": "thumbs/Week 3/Lesson 4 - What the House Withholds/The Case File/01 - Sign - What it withholds.jpg",
+     "activity": "The Case File",
+     "label": "What it withholds",
+     "bytes": 17803
+    },
+    {
+     "path": "Week 3/Lesson 4 - What the House Withholds/The Case File/02 - Sign - What it repeats.pdf",
+     "thumb": "thumbs/Week 3/Lesson 4 - What the House Withholds/The Case File/02 - Sign - What it repeats.jpg",
+     "activity": "The Case File",
+     "label": "What it repeats",
+     "bytes": 17132
+    },
+    {
+     "path": "Week 3/Lesson 4 - What the House Withholds/The Case File/03 - Sign - Where it is placed.pdf",
+     "thumb": "thumbs/Week 3/Lesson 4 - What the House Withholds/The Case File/03 - Sign - Where it is placed.jpg",
+     "activity": "The Case File",
+     "label": "Where it is placed",
+     "bytes": 17980
+    },
+    {
+     "path": "Week 3/Lesson 4 - What the House Withholds/The Case File/04 - Moment 1 - its two rows.pdf",
+     "thumb": "thumbs/Week 3/Lesson 4 - What the House Withholds/The Case File/04 - Moment 1 - its two rows.jpg",
+     "activity": "The Case File",
+     "label": "“its two rows of small black doors all shut”",
+     "bytes": 20023
+    },
+    {
+     "path": "Week 3/Lesson 4 - What the House Withholds/The Case File/05 - Moment 2 - steps retreated up.pdf",
+     "thumb": "thumbs/Week 3/Lesson 4 - What the House Withholds/The Case File/05 - Moment 2 - steps retreated up.jpg",
+     "activity": "The Case File",
+     "label": "“steps retreated up the gallery towards the third-storey staircase”",
+     "bytes": 20009
+    },
+    {
+     "path": "Week 3/Lesson 4 - What the House Withholds/The Case File/06 - Moment 3 - the unnatural sound.pdf",
+     "thumb": "thumbs/Week 3/Lesson 4 - What the House Withholds/The Case File/06 - Moment 3 - the unnatural sound.jpg",
+     "activity": "The Case File",
+     "label": "“the unnatural sound was reiterated”",
+     "bytes": 18442
+    },
+    {
+     "path": "Week 3/Lesson 4 - What the House Withholds/The Case File/07 - Moment 4 - perhaps Grace Poole.pdf",
+     "thumb": "thumbs/Week 3/Lesson 4 - What the House Withholds/The Case File/07 - Moment 4 - perhaps Grace Poole.jpg",
+     "activity": "The Case File",
+     "label": "“perhaps Grace Poole”",
+     "bytes": 18062
+    },
+    {
+     "path": "Week 3/Lesson 4 - What the House Withholds/The Case File/08 - Moment 5 - it is as.pdf",
+     "thumb": "thumbs/Week 3/Lesson 4 - What the House Withholds/The Case File/08 - Moment 5 - it is as.jpg",
+     "activity": "The Case File",
+     "label": "“it is as I thought”",
+     "bytes": 18492
+    },
+    {
+     "path": "Week 3/Lesson 4 - What the House Withholds/The Case File/09 - Moment 6 - at the very.pdf",
+     "thumb": "thumbs/Week 3/Lesson 4 - What the House Withholds/The Case File/09 - Moment 6 - at the very.jpg",
+     "activity": "The Case File",
+     "label": "“at the very keyhole of my chamber door”",
+     "bytes": 19344
+    },
+    {
+     "path": "Week 3/Lesson 4 - What the House Withholds/The Case File/10 - Moment 7 - I not unfrequently.pdf",
+     "thumb": "thumbs/Week 3/Lesson 4 - What the House Withholds/The Case File/10 - Moment 7 - I not unfrequently.jpg",
+     "activity": "The Case File",
+     "label": "“I not unfrequently heard Grace Poole’s laugh”",
+     "bytes": 20365
+    },
+    {
+     "path": "Week 3/Lesson 4 - What the House Withholds/The Case File/11 - Moment 8 - the same peal.pdf",
+     "thumb": "thumbs/Week 3/Lesson 4 - What the House Withholds/The Case File/11 - Moment 8 - the same peal.jpg",
+     "activity": "The Case File",
+     "label": "“the same peal, the same low, slow ha! ha!”",
+     "bytes": 18632
+    }
+   ]
+  },
+  {
+   "page": "w4-lesson1-the-house-party.html",
+   "week": 4,
+   "lesson": 1,
+   "title": "The House Party",
+   "folder": "Week 4/Lesson 1 - The House Party",
+   "combined": {
+    "path": "Week 4/Lesson 1 - The House Party/Lesson 1 - all cards.pdf",
+    "bytes": 205173
+   },
+   "files": [
+    {
+     "path": "Week 4/Lesson 1 - The House Party/The Three Charades/01 - Sign - First rising.pdf",
+     "thumb": "thumbs/Week 4/Lesson 1 - The House Party/The Three Charades/01 - Sign - First rising.jpg",
+     "activity": "The Three Charades",
+     "label": "First rising",
+     "bytes": 17152
+    },
+    {
+     "path": "Week 4/Lesson 1 - The House Party/The Three Charades/02 - Sign - Second rising.pdf",
+     "thumb": "thumbs/Week 4/Lesson 1 - The House Party/The Three Charades/02 - Sign - Second rising.jpg",
+     "activity": "The Three Charades",
+     "label": "Second rising",
+     "bytes": 17321
+    },
+    {
+     "path": "Week 4/Lesson 1 - The House Party/The Three Charades/03 - Sign - Third rising.pdf",
+     "thumb": "thumbs/Week 4/Lesson 1 - The House Party/The Three Charades/03 - Sign - Third rising.jpg",
+     "activity": "The Three Charades",
+     "label": "Third rising",
+     "bytes": 17304
+    },
+    {
+     "path": "Week 4/Lesson 1 - The House Party/The Three Charades/04 - Moment 1 - A woman lifts.pdf",
+     "thumb": "thumbs/Week 4/Lesson 1 - The House Party/The Three Charades/04 - Moment 1 - A woman lifts.jpg",
+     "activity": "The Three Charades",
+     "label": "A woman lifts a pitcher at a marble basin, and a man beside her shows her bracelets",
+     "bytes": 19704
+    },
+    {
+     "path": "Week 4/Lesson 1 - The House Party/The Three Charades/05 - Moment 2 - A man in.pdf",
+     "thumb": "thumbs/Week 4/Lesson 1 - The House Party/The Three Charades/05 - Moment 2 - A man in.jpg",
+     "activity": "The Three Charades",
+     "label": "A man in chains sits at a plain table by a dim lantern",
+     "bytes": 18979
+    },
+    {
+     "path": "Week 4/Lesson 1 - The House Party/The Three Charades/06 - Moment 3 - A woman in.pdf",
+     "thumb": "thumbs/Week 4/Lesson 1 - The House Party/The Three Charades/06 - Moment 3 - A woman in.jpg",
+     "activity": "The Three Charades",
+     "label": "A woman in a veil and wreath kneels beside Mr. Rochester while a man in a sheet holds a book",
+     "bytes": 19525
+    },
+    {
+     "path": "Week 4/Lesson 1 - The House Party/Read/01 - Miss Ingram with her book, and Jane at the window.pdf",
+     "thumb": "thumbs/Week 4/Lesson 1 - The House Party/Read/01 - Miss Ingram with her book, and Jane at the window.jpg",
+     "activity": "Read",
+     "label": "Miss Ingram with her book, and Jane at the window.",
+     "bytes": 190334
+    },
+    {
+     "path": "Week 4/Lesson 1 - The House Party/The Drawing-Room/01 - Sign - The window-seat.pdf",
+     "thumb": "thumbs/Week 4/Lesson 1 - The House Party/The Drawing-Room/01 - Sign - The window-seat.jpg",
+     "activity": "The Drawing-Room",
+     "label": "The window-seat",
+     "bytes": 18468
+    },
+    {
+     "path": "Week 4/Lesson 1 - The House Party/The Drawing-Room/02 - Sign - The piano.pdf",
+     "thumb": "thumbs/Week 4/Lesson 1 - The House Party/The Drawing-Room/02 - Sign - The piano.jpg",
+     "activity": "The Drawing-Room",
+     "label": "The piano",
+     "bytes": 17768
+    },
+    {
+     "path": "Week 4/Lesson 1 - The House Party/The Drawing-Room/03 - Sign - The charade's stage.pdf",
+     "thumb": "thumbs/Week 4/Lesson 1 - The House Party/The Drawing-Room/03 - Sign - The charade's stage.jpg",
+     "activity": "The Drawing-Room",
+     "label": "The charade’s stage",
+     "bytes": 18721
+    },
+    {
+     "path": "Week 4/Lesson 1 - The House Party/The Drawing-Room/04 - Sign - The fire.pdf",
+     "thumb": "thumbs/Week 4/Lesson 1 - The House Party/The Drawing-Room/04 - Sign - The fire.jpg",
+     "activity": "The Drawing-Room",
+     "label": "The fire",
+     "bytes": 17675
+    },
+    {
+     "path": "Week 4/Lesson 1 - The House Party/The Drawing-Room/05 - Moment 1 - I retired to.pdf",
+     "thumb": "thumbs/Week 4/Lesson 1 - The House Party/The Drawing-Room/05 - Moment 1 - I retired to.jpg",
+     "activity": "The Drawing-Room",
+     "label": "I retired to a window-seat, and taking a book from a table near, endeavoured to read.",
+     "bytes": 19410
+    },
+    {
+     "path": "Week 4/Lesson 1 - The House Party/The Drawing-Room/06 - Moment 2 - Miss Ingram who.pdf",
+     "thumb": "thumbs/Week 4/Lesson 1 - The House Party/The Drawing-Room/06 - Moment 2 - Miss Ingram who.jpg",
+     "activity": "The Drawing-Room",
+     "label": "Miss Ingram, who had now seated herself with proud grace at the piano, spreading out her snowy robes in queenly amplitude, commenced a brilliant prelude",
+     "bytes": 20717
+    },
+    {
+     "path": "Week 4/Lesson 1 - The House Party/The Drawing-Room/07 - Moment 3 - Then appeared the.pdf",
+     "thumb": "thumbs/Week 4/Lesson 1 - The House Party/The Drawing-Room/07 - Moment 3 - Then appeared the.jpg",
+     "activity": "The Drawing-Room",
+     "label": "Then appeared the magnificent figure of Miss Ingram, clad in white, a long veil on her head, and a wreath of roses round her brow",
+     "bytes": 20779
+    },
+    {
+     "path": "Week 4/Lesson 1 - The House Party/The Drawing-Room/08 - Moment 4 - Mr Rochester having.pdf",
+     "thumb": "thumbs/Week 4/Lesson 1 - The House Party/The Drawing-Room/08 - Moment 4 - Mr Rochester having.jpg",
+     "activity": "The Drawing-Room",
+     "label": "Mr. Rochester, having quitted the Eshtons, stands on the hearth as solitary as she stands by the table",
+     "bytes": 19175
+    }
+   ]
+  },
+  {
+   "page": "w4-lesson2-the-fortune-teller.html",
+   "week": 4,
+   "lesson": 2,
+   "title": "The Fortune-Teller",
+   "folder": "Week 4/Lesson 2 - The Fortune-Teller",
+   "combined": {
+    "path": "Week 4/Lesson 2 - The Fortune-Teller/Lesson 2 - all cards.pdf",
+    "bytes": 168459
+   },
+   "files": [
+    {
+     "path": "Week 4/Lesson 2 - The Fortune-Teller/Probe or Parry/01 - Sign - Probe.pdf",
+     "thumb": "thumbs/Week 4/Lesson 2 - The Fortune-Teller/Probe or Parry/01 - Sign - Probe.jpg",
+     "activity": "Probe or Parry",
+     "label": "Probe",
+     "bytes": 15934
+    },
+    {
+     "path": "Week 4/Lesson 2 - The Fortune-Teller/Probe or Parry/02 - Sign - Parry.pdf",
+     "thumb": "thumbs/Week 4/Lesson 2 - The Fortune-Teller/Probe or Parry/02 - Sign - Parry.jpg",
+     "activity": "Probe or Parry",
+     "label": "Parry",
+     "bytes": 15551
+    },
+    {
+     "path": "Week 4/Lesson 2 - The Fortune-Teller/Probe or Parry/03 - Moment 1 - Why don't you.pdf",
+     "thumb": "thumbs/Week 4/Lesson 2 - The Fortune-Teller/Probe or Parry/03 - Moment 1 - Why don't you.jpg",
+     "activity": "Probe or Parry",
+     "label": "“Why don’t you consult my art?”",
+     "bytes": 18926
+    },
+    {
+     "path": "Week 4/Lesson 2 - The Fortune-Teller/Probe or Parry/04 - Moment 2 - I'm not silly.pdf",
+     "thumb": "thumbs/Week 4/Lesson 2 - The Fortune-Teller/Probe or Parry/04 - Moment 2 - I'm not silly.jpg",
+     "activity": "Probe or Parry",
+     "label": "“I’m not silly.”",
+     "bytes": 17526
+    },
+    {
+     "path": "Week 4/Lesson 2 - The Fortune-Teller/Probe or Parry/05 - Moment 3 - I don't care.pdf",
+     "thumb": "thumbs/Week 4/Lesson 2 - The Fortune-Teller/Probe or Parry/05 - Moment 3 - I don't care.jpg",
+     "activity": "Probe or Parry",
+     "label": "“I don’t care about it, mother; you may please yourself: but I ought to warn you, I have no faith.”",
+     "bytes": 22075
+    },
+    {
+     "path": "Week 4/Lesson 2 - The Fortune-Teller/Probe or Parry/06 - Moment 4 - I came here.pdf",
+     "thumb": "thumbs/Week 4/Lesson 2 - The Fortune-Teller/Probe or Parry/06 - Moment 4 - I came here.jpg",
+     "activity": "Probe or Parry",
+     "label": "“I came here to inquire, not to confess.”",
+     "bytes": 19097
+    },
+    {
+     "path": "Week 4/Lesson 2 - The Fortune-Teller/Probe or Parry/07 - Moment 5 - Is it known.pdf",
+     "thumb": "thumbs/Week 4/Lesson 2 - The Fortune-Teller/Probe or Parry/07 - Moment 5 - Is it known.jpg",
+     "activity": "Probe or Parry",
+     "label": "“Is it known that Mr. Rochester is to be married?”",
+     "bytes": 20157
+    },
+    {
+     "path": "Week 4/Lesson 2 - The Fortune-Teller/Probe or Parry/08 - Moment 6 - Well Jane do.pdf",
+     "thumb": "thumbs/Week 4/Lesson 2 - The Fortune-Teller/Probe or Parry/08 - Moment 6 - Well Jane do.jpg",
+     "activity": "Probe or Parry",
+     "label": "“Well, Jane, do you know me?”",
+     "bytes": 18766
+    },
+    {
+     "path": "Week 4/Lesson 2 - The Fortune-Teller/Probe or Parry/09 - Moment 7 - I cannot tell.pdf",
+     "thumb": "thumbs/Week 4/Lesson 2 - The Fortune-Teller/Probe or Parry/09 - Moment 7 - I cannot tell.jpg",
+     "activity": "Probe or Parry",
+     "label": "“I cannot tell till I have thought it all over.”",
+     "bytes": 18941
+    },
+    {
+     "path": "Week 4/Lesson 2 - The Fortune-Teller/Probe or Parry/10 - Moment 8 - Do you forgive.pdf",
+     "thumb": "thumbs/Week 4/Lesson 2 - The Fortune-Teller/Probe or Parry/10 - Moment 8 - Do you forgive.jpg",
+     "activity": "Probe or Parry",
+     "label": "“Do you forgive me, Jane?”",
+     "bytes": 19070
+    },
+    {
+     "path": "Week 4/Lesson 2 - The Fortune-Teller/The Night of the Wound/01 - Sign - First.pdf",
+     "thumb": "thumbs/Week 4/Lesson 2 - The Fortune-Teller/The Night of the Wound/01 - Sign - First.jpg",
+     "activity": "The Night of the Wound",
+     "label": "First",
+     "bytes": 16843
+    },
+    {
+     "path": "Week 4/Lesson 2 - The Fortune-Teller/The Night of the Wound/02 - Sign - Second.pdf",
+     "thumb": "thumbs/Week 4/Lesson 2 - The Fortune-Teller/The Night of the Wound/02 - Sign - Second.jpg",
+     "activity": "The Night of the Wound",
+     "label": "Second",
+     "bytes": 17437
+    },
+    {
+     "path": "Week 4/Lesson 2 - The Fortune-Teller/The Night of the Wound/03 - Sign - Third.pdf",
+     "thumb": "thumbs/Week 4/Lesson 2 - The Fortune-Teller/The Night of the Wound/03 - Sign - Third.jpg",
+     "activity": "The Night of the Wound",
+     "label": "Third",
+     "bytes": 17295
+    },
+    {
+     "path": "Week 4/Lesson 2 - The Fortune-Teller/The Night of the Wound/04 - Sign - Fourth.pdf",
+     "thumb": "thumbs/Week 4/Lesson 2 - The Fortune-Teller/The Night of the Wound/04 - Sign - Fourth.jpg",
+     "activity": "The Night of the Wound",
+     "label": "Fourth",
+     "bytes": 17257
+    },
+    {
+     "path": "Week 4/Lesson 2 - The Fortune-Teller/The Night of the Wound/05 - Sign - Fifth.pdf",
+     "thumb": "thumbs/Week 4/Lesson 2 - The Fortune-Teller/The Night of the Wound/05 - Sign - Fifth.jpg",
+     "activity": "The Night of the Wound",
+     "label": "Fifth",
+     "bytes": 17443
+    },
+    {
+     "path": "Week 4/Lesson 2 - The Fortune-Teller/The Night of the Wound/06 - Moment 1 - Jane sponges the.pdf",
+     "thumb": "thumbs/Week 4/Lesson 2 - The Fortune-Teller/The Night of the Wound/06 - Moment 1 - Jane sponges the.jpg",
+     "activity": "The Night of the Wound",
+     "label": "Jane sponges the wounded man as the night drags on",
+     "bytes": 19204
+    },
+    {
+     "path": "Week 4/Lesson 2 - The Fortune-Teller/The Night of the Wound/07 - Moment 2 - The surgeon arrives.pdf",
+     "thumb": "thumbs/Week 4/Lesson 2 - The Fortune-Teller/The Night of the Wound/07 - Moment 2 - The surgeon arrives.jpg",
+     "activity": "The Night of the Wound",
+     "label": "The surgeon arrives at dawn and the man is driven away",
+     "bytes": 18870
+    },
+    {
+     "path": "Week 4/Lesson 2 - The Fortune-Teller/The Night of the Wound/08 - Moment 3 - A cry tears.pdf",
+     "thumb": "thumbs/Week 4/Lesson 2 - The Fortune-Teller/The Night of the Wound/08 - Moment 3 - A cry tears.jpg",
+     "activity": "The Night of the Wound",
+     "label": "A cry tears through the night from above Jane’s room",
+     "bytes": 19887
+    },
+    {
+     "path": "Week 4/Lesson 2 - The Fortune-Teller/The Night of the Wound/09 - Moment 4 - Mr Rochester asks.pdf",
+     "thumb": "thumbs/Week 4/Lesson 2 - The Fortune-Teller/The Night of the Wound/09 - Moment 4 - Mr Rochester asks.jpg",
+     "activity": "The Night of the Wound",
+     "label": "Mr. Rochester asks Jane, in a low voice, whether she is up and dressed",
+     "bytes": 19295
+    },
+    {
+     "path": "Week 4/Lesson 2 - The Fortune-Teller/The Night of the Wound/10 - Moment 5 - Mr Rochester tells.pdf",
+     "thumb": "thumbs/Week 4/Lesson 2 - The Fortune-Teller/The Night of the Wound/10 - Moment 5 - Mr Rochester tells.jpg",
+     "activity": "The Night of the Wound",
+     "label": "Mr. Rochester tells the frightened guests it was only a nightmare",
+     "bytes": 19711
+    },
+    {
+     "path": "Week 4/Lesson 2 - The Fortune-Teller/Read/01 - Jane before the fire, and the old woman in the chair.pdf",
+     "thumb": "thumbs/Week 4/Lesson 2 - The Fortune-Teller/Read/01 - Jane before the fire, and the old woman in the chair.jpg",
+     "activity": "Read",
+     "label": "Jane before the fire, and the old woman in the chair.",
+     "bytes": 146404
+    }
+   ]
+  },
+  {
+   "page": "w4-lesson3-writers-desk.html",
+   "week": 4,
+   "lesson": 3,
+   "title": "The Writer's Desk",
+   "folder": "Week 4/Lesson 3 - The Writer's Desk",
+   "combined": {
+    "path": "Week 4/Lesson 3 - The Writer's Desk/Lesson 3 - all cards.pdf",
+    "bytes": 29398
+   },
+   "files": [
+    {
+     "path": "Week 4/Lesson 3 - The Writer's Desk/Match/01 - Sign - A member of the lower classes.pdf",
+     "thumb": "thumbs/Week 4/Lesson 3 - The Writer's Desk/Match/01 - Sign - A member of the lower classes.jpg",
+     "activity": "Match",
+     "label": "A member of the lower classes",
+     "bytes": 18041
+    },
+    {
+     "path": "Week 4/Lesson 3 - The Writer's Desk/Match/02 - Sign - Close observation of a person, especially one under suspicion.pdf",
+     "thumb": "thumbs/Week 4/Lesson 3 - The Writer's Desk/Match/02 - Sign - Close observation of a person, especially one under suspicion.jpg",
+     "activity": "Match",
+     "label": "Close observation of a person, especially one under suspicion",
+     "bytes": 18601
+    },
+    {
+     "path": "Week 4/Lesson 3 - The Writer's Desk/Match/03 - Sign - Scornfully or cynically mocking.pdf",
+     "thumb": "thumbs/Week 4/Lesson 3 - The Writer's Desk/Match/03 - Sign - Scornfully or cynically mocking.jpg",
+     "activity": "Match",
+     "label": "Scornfully or cynically mocking",
+     "bytes": 18227
+    },
+    {
+     "path": "Week 4/Lesson 3 - The Writer's Desk/Match/04 - Sign - Habitually untalkative.pdf",
+     "thumb": "thumbs/Week 4/Lesson 3 - The Writer's Desk/Match/04 - Sign - Habitually untalkative.jpg",
+     "activity": "Match",
+     "label": "Habitually untalkative",
+     "bytes": 17072
+    },
+    {
+     "path": "Week 4/Lesson 3 - The Writer's Desk/Match/05 - Sign - Bitter, sharp animosity in speech or behavior.pdf",
+     "thumb": "thumbs/Week 4/Lesson 3 - The Writer's Desk/Match/05 - Sign - Bitter, sharp animosity in speech or behavior.jpg",
+     "activity": "Match",
+     "label": "Bitter, sharp animosity in speech or behavior",
+     "bytes": 18582
+    },
+    {
+     "path": "Week 4/Lesson 3 - The Writer's Desk/Match/06 - Moment 1 - sardonic.pdf",
+     "thumb": "thumbs/Week 4/Lesson 3 - The Writer's Desk/Match/06 - Moment 1 - sardonic.jpg",
+     "activity": "Match",
+     "label": "sardonic",
+     "bytes": 16825
+    },
+    {
+     "path": "Week 4/Lesson 3 - The Writer's Desk/Match/07 - Moment 2 - acrimony.pdf",
+     "thumb": "thumbs/Week 4/Lesson 3 - The Writer's Desk/Match/07 - Moment 2 - acrimony.jpg",
+     "activity": "Match",
+     "label": "acrimony",
+     "bytes": 16980
+    },
+    {
+     "path": "Week 4/Lesson 3 - The Writer's Desk/Match/08 - Moment 3 - taciturn.pdf",
+     "thumb": "thumbs/Week 4/Lesson 3 - The Writer's Desk/Match/08 - Moment 3 - taciturn.jpg",
+     "activity": "Match",
+     "label": "taciturn",
+     "bytes": 16861
+    },
+    {
+     "path": "Week 4/Lesson 3 - The Writer's Desk/Match/09 - Moment 4 - plebeian.pdf",
+     "thumb": "thumbs/Week 4/Lesson 3 - The Writer's Desk/Match/09 - Moment 4 - plebeian.jpg",
+     "activity": "Match",
+     "label": "plebeian",
+     "bytes": 16890
+    },
+    {
+     "path": "Week 4/Lesson 3 - The Writer's Desk/Match/10 - Moment 5 - surveillance.pdf",
+     "thumb": "thumbs/Week 4/Lesson 3 - The Writer's Desk/Match/10 - Moment 5 - surveillance.jpg",
+     "activity": "Match",
+     "label": "surveillance",
+     "bytes": 17114
+    }
+   ]
+  },
+  {
+   "page": "w4-lesson4-a-meeting-of-equals.html",
+   "week": 4,
+   "lesson": 4,
+   "title": "A Meeting of Equals?",
+   "folder": "Week 4/Lesson 4 - A Meeting of Equals",
+   "combined": {
+    "path": "Week 4/Lesson 4 - A Meeting of Equals/Lesson 4 - all cards.pdf",
+    "bytes": 32638
+   },
+   "files": [
+    {
+     "path": "Week 4/Lesson 4 - A Meeting of Equals/The Evidence/01 - Sign - Jane holds her ground.pdf",
+     "thumb": "thumbs/Week 4/Lesson 4 - A Meeting of Equals/The Evidence/01 - Sign - Jane holds her ground.jpg",
+     "activity": "The Evidence",
+     "label": "Jane holds her ground",
+     "bytes": 17203
+    },
+    {
+     "path": "Week 4/Lesson 4 - A Meeting of Equals/The Evidence/02 - Sign - Rank gives the order.pdf",
+     "thumb": "thumbs/Week 4/Lesson 4 - A Meeting of Equals/The Evidence/02 - Sign - Rank gives the order.jpg",
+     "activity": "The Evidence",
+     "label": "Rank gives the order",
+     "bytes": 17701
+    },
+    {
+     "path": "Week 4/Lesson 4 - A Meeting of Equals/The Evidence/03 - Moment 1 - I want you.pdf",
+     "thumb": "thumbs/Week 4/Lesson 4 - A Meeting of Equals/The Evidence/03 - Moment 1 - I want you.jpg",
+     "activity": "The Evidence",
+     "label": "“I want you,” he said: “come this way: take your time, and make no noise.”",
+     "bytes": 19368
+    },
+    {
+     "path": "Week 4/Lesson 4 - A Meeting of Equals/The Evidence/04 - Moment 2 - I think I.pdf",
+     "thumb": "thumbs/Week 4/Lesson 4 - A Meeting of Equals/The Evidence/04 - Moment 2 - I think I.jpg",
+     "activity": "The Evidence",
+     "label": "“I think I shall not: I have never been tried yet.”",
+     "bytes": 18441
+    },
+    {
+     "path": "Week 4/Lesson 4 - A Meeting of Equals/The Evidence/05 - Moment 3 - I expect you.pdf",
+     "thumb": "thumbs/Week 4/Lesson 4 - A Meeting of Equals/The Evidence/05 - Moment 3 - I expect you.jpg",
+     "activity": "The Evidence",
+     "label": "“I expect you to appear in the drawing-room every evening; it is my wish; don’t neglect it.”",
+     "bytes": 21555
+    },
+    {
+     "path": "Week 4/Lesson 4 - A Meeting of Equals/The Evidence/06 - Moment 4 - It is scarcely.pdf",
+     "thumb": "thumbs/Week 4/Lesson 4 - A Meeting of Equals/The Evidence/06 - Moment 4 - It is scarcely.jpg",
+     "activity": "The Evidence",
+     "label": "“It is scarcely fair, sir.”",
+     "bytes": 17432
+    },
+    {
+     "path": "Week 4/Lesson 4 - A Meeting of Equals/The Evidence/07 - Moment 5 - Hold the candle.pdf",
+     "thumb": "thumbs/Week 4/Lesson 4 - A Meeting of Equals/The Evidence/07 - Moment 5 - Hold the candle.jpg",
+     "activity": "The Evidence",
+     "label": "“Hold the candle,” said Mr. Rochester, and I took it.",
+     "bytes": 18887
+    },
+    {
+     "path": "Week 4/Lesson 4 - A Meeting of Equals/The Evidence/08 - Moment 6 - But mother I.pdf",
+     "thumb": "thumbs/Week 4/Lesson 4 - A Meeting of Equals/The Evidence/08 - Moment 6 - But mother I.jpg",
+     "activity": "The Evidence",
+     "label": "“But, mother, I did not come to hear Mr. Rochester’s fortune: I came to hear my own”",
+     "bytes": 20684
+    },
+    {
+     "path": "Week 4/Lesson 4 - A Meeting of Equals/The Evidence/09 - Moment 7 - Now Jane trip.pdf",
+     "thumb": "thumbs/Week 4/Lesson 4 - A Meeting of Equals/The Evidence/09 - Moment 7 - Now Jane trip.jpg",
+     "activity": "The Evidence",
+     "label": "“Now, Jane, trip on before us away to the backstairs”",
+     "bytes": 19200
+    },
+    {
+     "path": "Week 4/Lesson 4 - A Meeting of Equals/The Evidence/10 - Moment 8 - Wonder and.pdf",
+     "thumb": "thumbs/Week 4/Lesson 4 - A Meeting of Equals/The Evidence/10 - Moment 8 - Wonder and.jpg",
+     "activity": "The Evidence",
+     "label": "“Wonder and self-congratulation, sir.”",
+     "bytes": 18574
+    }
+   ]
+  },
+  {
+   "page": "studio2-script-and-storyboard.html",
+   "week": 4,
+   "lesson": 5,
+   "title": "Script and Storyboard",
+   "folder": "Week 4/Lesson 5 - Script and Storyboard",
+   "combined": {
+    "path": "Week 4/Lesson 5 - Script and Storyboard/Lesson 5 - all cards.pdf",
+    "bytes": 31541
+   },
+   "files": [
+    {
+     "path": "Week 4/Lesson 5 - Script and Storyboard/Two Kinds of Script/01 - Sign - Scene heading.pdf",
+     "thumb": "thumbs/Week 4/Lesson 5 - Script and Storyboard/Two Kinds of Script/01 - Sign - Scene heading.jpg",
+     "activity": "Two Kinds of Script",
+     "label": "Scene heading",
+     "bytes": 18884
+    },
+    {
+     "path": "Week 4/Lesson 5 - Script and Storyboard/Two Kinds of Script/02 - Sign - Action.pdf",
+     "thumb": "thumbs/Week 4/Lesson 5 - Script and Storyboard/Two Kinds of Script/02 - Sign - Action.jpg",
+     "activity": "Two Kinds of Script",
+     "label": "Action",
+     "bytes": 18265
+    },
+    {
+     "path": "Week 4/Lesson 5 - Script and Storyboard/Two Kinds of Script/03 - Sign - Spoken dialogue or voice-over.pdf",
+     "thumb": "thumbs/Week 4/Lesson 5 - Script and Storyboard/Two Kinds of Script/03 - Sign - Spoken dialogue or voice-over.jpg",
+     "activity": "Two Kinds of Script",
+     "label": "Spoken: dialogue or voice-over",
+     "bytes": 20160
+    },
+    {
+     "path": "Week 4/Lesson 5 - Script and Storyboard/Two Kinds of Script/04 - Moment 1 - INT RED ROOM GATESHEAD.pdf",
+     "thumb": "thumbs/Week 4/Lesson 5 - Script and Storyboard/Two Kinds of Script/04 - Moment 1 - INT RED ROOM GATESHEAD.jpg",
+     "activity": "Two Kinds of Script",
+     "label": "INT. RED-ROOM, GATESHEAD. NIGHT.",
+     "bytes": 18050
+    },
+    {
+     "path": "Week 4/Lesson 5 - Script and Storyboard/Two Kinds of Script/05 - Moment 2 - Jane presses her back.pdf",
+     "thumb": "thumbs/Week 4/Lesson 5 - Script and Storyboard/Two Kinds of Script/05 - Moment 2 - Jane presses her back.jpg",
+     "activity": "Two Kinds of Script",
+     "label": "Jane presses her back to the locked door. The mirror shows a small pale stranger.",
+     "bytes": 19445
+    },
+    {
+     "path": "Week 4/Lesson 5 - Script and Storyboard/Two Kinds of Script/06 - Moment 3 - JANE V O Unjust.pdf",
+     "thumb": "thumbs/Week 4/Lesson 5 - Script and Storyboard/Two Kinds of Script/06 - Moment 3 - JANE V O Unjust.jpg",
+     "activity": "Two Kinds of Script",
+     "label": "JANE (V.O.): Unjust!—unjust!",
+     "bytes": 18451
+    },
+    {
+     "path": "Week 4/Lesson 5 - Script and Storyboard/Two Kinds of Script/07 - Moment 4 - NARRATOR V O In.pdf",
+     "thumb": "thumbs/Week 4/Lesson 5 - Script and Storyboard/Two Kinds of Script/07 - Moment 4 - NARRATOR V O In.jpg",
+     "activity": "Two Kinds of Script",
+     "label": "NARRATOR (V.O.): In 1847, a girl locked in a room was not news. Brontë made it news.",
+     "bytes": 21576
+    }
+   ]
+  },
+  {
+   "page": "w5-lesson1-the-orchard.html",
+   "week": 5,
+   "lesson": 1,
+   "title": "The Orchard",
+   "folder": "Week 5/Lesson 1 - The Orchard",
+   "combined": {
+    "path": "Week 5/Lesson 1 - The Orchard/Lesson 1 - all cards.pdf",
+    "bytes": 41426
+   },
+   "files": [
+    {
+     "path": "Week 5/Lesson 1 - The Orchard/Which Signal/01 - Sign - Reciprocal address.pdf",
+     "thumb": "thumbs/Week 5/Lesson 1 - The Orchard/Which Signal/01 - Sign - Reciprocal address.jpg",
+     "activity": "Which Signal?",
+     "label": "Reciprocal address",
+     "bytes": 18151
+    },
+    {
+     "path": "Week 5/Lesson 1 - The Orchard/Which Signal/02 - Sign - A refusal that holds.pdf",
+     "thumb": "thumbs/Week 5/Lesson 1 - The Orchard/Which Signal/02 - Sign - A refusal that holds.jpg",
+     "activity": "Which Signal?",
+     "label": "A refusal that holds",
+     "bytes": 18106
+    },
+    {
+     "path": "Week 5/Lesson 1 - The Orchard/Which Signal/03 - Sign - Plain speech.pdf",
+     "thumb": "thumbs/Week 5/Lesson 1 - The Orchard/Which Signal/03 - Sign - Plain speech.jpg",
+     "activity": "Which Signal?",
+     "label": "Plain speech",
+     "bytes": 17972
+    },
+    {
+     "path": "Week 5/Lesson 1 - The Orchard/Which Signal/04 - Sign - Self-naming.pdf",
+     "thumb": "thumbs/Week 5/Lesson 1 - The Orchard/Which Signal/04 - Sign - Self-naming.jpg",
+     "activity": "Which Signal?",
+     "label": "Self-naming",
+     "bytes": 18101
+    },
+    {
+     "path": "Week 5/Lesson 1 - The Orchard/Which Signal/05 - Moment 1 - Rochester Jane will.pdf",
+     "thumb": "thumbs/Week 5/Lesson 1 - The Orchard/Which Signal/05 - Moment 1 - Rochester Jane will.jpg",
+     "activity": "Which Signal?",
+     "label": "Rochester: “Jane, will you marry me?”",
+     "bytes": 19738
+    },
+    {
+     "path": "Week 5/Lesson 1 - The Orchard/Which Signal/06 - Moment 2 - Jane Till I.pdf",
+     "thumb": "thumbs/Week 5/Lesson 1 - The Orchard/Which Signal/06 - Moment 2 - Jane Till I.jpg",
+     "activity": "Which Signal?",
+     "label": "Jane: “Till I can’t help it.”",
+     "bytes": 18560
+    },
+    {
+     "path": "Week 5/Lesson 1 - The Orchard/Which Signal/07 - Moment 3 - Jane Don't flatter.pdf",
+     "thumb": "thumbs/Week 5/Lesson 1 - The Orchard/Which Signal/07 - Moment 3 - Jane Don't flatter.jpg",
+     "activity": "Which Signal?",
+     "label": "Jane: “Don’t flatter me.”",
+     "bytes": 18352
+    },
+    {
+     "path": "Week 5/Lesson 1 - The Orchard/Which Signal/08 - Moment 4 - Jane I am.pdf",
+     "thumb": "thumbs/Week 5/Lesson 1 - The Orchard/Which Signal/08 - Moment 4 - Jane I am.jpg",
+     "activity": "Which Signal?",
+     "label": "Jane: “I am no bird; and no net ensnares me”",
+     "bytes": 18627
+    },
+    {
+     "path": "Week 5/Lesson 1 - The Orchard/Which Signal/09 - Moment 5 - Jane Dear Edward.pdf",
+     "thumb": "thumbs/Week 5/Lesson 1 - The Orchard/Which Signal/09 - Moment 5 - Jane Dear Edward.jpg",
+     "activity": "Which Signal?",
+     "label": "Jane: “Dear Edward!”",
+     "bytes": 17631
+    },
+    {
+     "path": "Week 5/Lesson 1 - The Orchard/Which Signal/10 - Moment 6 - Jane Indeed begging.pdf",
+     "thumb": "thumbs/Week 5/Lesson 1 - The Orchard/Which Signal/10 - Moment 6 - Jane Indeed begging.jpg",
+     "activity": "Which Signal?",
+     "label": "Jane: “Indeed, begging your pardon, sir, I shall not.”",
+     "bytes": 19984
+    },
+    {
+     "path": "Week 5/Lesson 1 - The Orchard/Which Signal/11 - Moment 7 - Jane I only.pdf",
+     "thumb": "thumbs/Week 5/Lesson 1 - The Orchard/Which Signal/11 - Moment 7 - Jane I only.jpg",
+     "activity": "Which Signal?",
+     "label": "Jane: “I only want an easy mind, sir; not crushed by crowded obligations.”",
+     "bytes": 20909
+    },
+    {
+     "path": "Week 5/Lesson 1 - The Orchard/Which Signal/12 - Moment 8 - Jane I am.pdf",
+     "thumb": "thumbs/Week 5/Lesson 1 - The Orchard/Which Signal/12 - Moment 8 - Jane I am.jpg",
+     "activity": "Which Signal?",
+     "label": "Jane: “I am your plain, Quakerish governess.”",
+     "bytes": 19756
+    },
+    {
+     "path": "Week 5/Lesson 1 - The Orchard/The Orchard at Dusk/01 - Sign - The laurel walk.pdf",
+     "thumb": "thumbs/Week 5/Lesson 1 - The Orchard/The Orchard at Dusk/01 - Sign - The laurel walk.jpg",
+     "activity": "The Orchard at Dusk",
+     "label": "The laurel walk",
+     "bytes": 18452
+    },
+    {
+     "path": "Week 5/Lesson 1 - The Orchard/The Orchard at Dusk/02 - Sign - The wicket gate.pdf",
+     "thumb": "thumbs/Week 5/Lesson 1 - The Orchard/The Orchard at Dusk/02 - Sign - The wicket gate.jpg",
+     "activity": "The Orchard at Dusk",
+     "label": "The wicket gate",
+     "bytes": 19112
+    },
+    {
+     "path": "Week 5/Lesson 1 - The Orchard/The Orchard at Dusk/03 - Sign - The horse-chestnut.pdf",
+     "thumb": "thumbs/Week 5/Lesson 1 - The Orchard/The Orchard at Dusk/03 - Sign - The horse-chestnut.jpg",
+     "activity": "The Orchard at Dusk",
+     "label": "The horse-chestnut",
+     "bytes": 18351
+    },
+    {
+     "path": "Week 5/Lesson 1 - The Orchard/The Orchard at Dusk/04 - Sign - The house.pdf",
+     "thumb": "thumbs/Week 5/Lesson 1 - The Orchard/The Orchard at Dusk/04 - Sign - The house.jpg",
+     "activity": "The Orchard at Dusk",
+     "label": "The house",
+     "bytes": 17734
+    },
+    {
+     "path": "Week 5/Lesson 1 - The Orchard/The Orchard at Dusk/05 - Moment 1 - Pity.pdf",
+     "thumb": "thumbs/Week 5/Lesson 1 - The Orchard/The Orchard at Dusk/05 - Moment 1 - Pity.jpg",
+     "activity": "The Orchard at Dusk",
+     "label": "“Pity!”",
+     "bytes": 16820
+    },
+    {
+     "path": "Week 5/Lesson 1 - The Orchard/The Orchard at Dusk/06 - Moment 2 - The moth roamed.pdf",
+     "thumb": "thumbs/Week 5/Lesson 1 - The Orchard/The Orchard at Dusk/06 - Moment 2 - The moth roamed.jpg",
+     "activity": "The Orchard at Dusk",
+     "label": "The moth roamed away.",
+     "bytes": 17689
+    },
+    {
+     "path": "Week 5/Lesson 1 - The Orchard/The Orchard at Dusk/07 - Moment 3 - I tell you.pdf",
+     "thumb": "thumbs/Week 5/Lesson 1 - The Orchard/The Orchard at Dusk/07 - Moment 3 - I tell you.jpg",
+     "activity": "The Orchard at Dusk",
+     "label": "“I tell you I must go!”",
+     "bytes": 18522
+    },
+    {
+     "path": "Week 5/Lesson 1 - The Orchard/The Orchard at Dusk/08 - Moment 4 - The rain rushed.pdf",
+     "thumb": "thumbs/Week 5/Lesson 1 - The Orchard/The Orchard at Dusk/08 - Moment 4 - The rain rushed.jpg",
+     "activity": "The Orchard at Dusk",
+     "label": "The rain rushed down.",
+     "bytes": 17343
+    }
+   ]
+  },
+  {
+   "page": "w5-lesson2-the-veil-and-the-vow.html",
+   "week": 5,
+   "lesson": 2,
+   "title": "The Veil and the Vow",
+   "folder": "Week 5/Lesson 2 - The Veil and the Vow",
+   "combined": {
+    "path": "Week 5/Lesson 2 - The Veil and the Vow/Lesson 2 - all cards.pdf",
+    "bytes": 214213
+   },
+   "files": [
+    {
+     "path": "Week 5/Lesson 2 - The Veil and the Vow/Dream, Waking, or Explained/01 - Sign - A dream image.pdf",
+     "thumb": "thumbs/Week 5/Lesson 2 - The Veil and the Vow/Dream, Waking, or Explained/01 - Sign - A dream image.jpg",
+     "activity": "Dream, Waking, or Explained?",
+     "label": "A dream image",
+     "bytes": 19637
+    },
+    {
+     "path": "Week 5/Lesson 2 - The Veil and the Vow/Dream, Waking, or Explained/02 - Sign - A waking fact.pdf",
+     "thumb": "thumbs/Week 5/Lesson 2 - The Veil and the Vow/Dream, Waking, or Explained/02 - Sign - A waking fact.jpg",
+     "activity": "Dream, Waking, or Explained?",
+     "label": "A waking fact",
+     "bytes": 20092
+    },
+    {
+     "path": "Week 5/Lesson 2 - The Veil and the Vow/Dream, Waking, or Explained/03 - Sign - Rochester's explanation.pdf",
+     "thumb": "thumbs/Week 5/Lesson 2 - The Veil and the Vow/Dream, Waking, or Explained/03 - Sign - Rochester's explanation.jpg",
+     "activity": "Dream, Waking, or Explained?",
+     "label": "Rochester’s explanation",
+     "bytes": 20368
+    },
+    {
+     "path": "Week 5/Lesson 2 - The Veil and the Vow/Dream, Waking, or Explained/04 - Moment 1 - a form emerged.pdf",
+     "thumb": "thumbs/Week 5/Lesson 2 - The Veil and the Vow/Dream, Waking, or Explained/04 - Moment 1 - a form emerged.jpg",
+     "activity": "Dream, Waking, or Explained?",
+     "label": "“a form emerged from the closet; it took the light, held it aloft”",
+     "bytes": 19469
+    },
+    {
+     "path": "Week 5/Lesson 2 - The Veil and the Vow/Dream, Waking, or Explained/05 - Moment 2 - the veil torn.pdf",
+     "thumb": "thumbs/Week 5/Lesson 2 - The Veil and the Vow/Dream, Waking, or Explained/05 - Moment 2 - the veil torn.jpg",
+     "activity": "Dream, Waking, or Explained?",
+     "label": "“the veil, torn from top to bottom in two halves”",
+     "bytes": 19460
+    },
+    {
+     "path": "Week 5/Lesson 2 - The Veil and the Vow/Dream, Waking, or Explained/06 - Moment 3 - I was burdened.pdf",
+     "thumb": "thumbs/Week 5/Lesson 2 - The Veil and the Vow/Dream, Waking, or Explained/06 - Moment 3 - I was burdened.jpg",
+     "activity": "Dream, Waking, or Explained?",
+     "label": "“I was burdened with the charge of a little child”",
+     "bytes": 20310
+    },
+    {
+     "path": "Week 5/Lesson 2 - The Veil and the Vow/Dream, Waking, or Explained/07 - Moment 4 - Rochester It was.pdf",
+     "thumb": "thumbs/Week 5/Lesson 2 - The Veil and the Vow/Dream, Waking, or Explained/07 - Moment 4 - Rochester It was.jpg",
+     "activity": "Dream, Waking, or Explained?",
+     "label": "Rochester: “It was half dream, half reality.”",
+     "bytes": 20033
+    },
+    {
+     "path": "Week 5/Lesson 2 - The Veil and the Vow/Dream, Waking, or Explained/08 - Moment 5 - Rochester The.pdf",
+     "thumb": "thumbs/Week 5/Lesson 2 - The Veil and the Vow/Dream, Waking, or Explained/08 - Moment 5 - Rochester The.jpg",
+     "activity": "Dream, Waking, or Explained?",
+     "label": "Rochester: “The creature of an over-stimulated brain; that is certain.”",
+     "bytes": 20174
+    },
+    {
+     "path": "Week 5/Lesson 2 - The Veil and the Vow/Dream, Waking, or Explained/09 - Moment 6 - I saw you.pdf",
+     "thumb": "thumbs/Week 5/Lesson 2 - The Veil and the Vow/Dream, Waking, or Explained/09 - Moment 6 - I saw you.jpg",
+     "activity": "Dream, Waking, or Explained?",
+     "label": "“I saw you like a speck on a white track, lessening every moment”",
+     "bytes": 20550
+    },
+    {
+     "path": "Week 5/Lesson 2 - The Veil and the Vow/Dream, Waking, or Explained/10 - Moment 7 - Thornfield Hall was.pdf",
+     "thumb": "thumbs/Week 5/Lesson 2 - The Veil and the Vow/Dream, Waking, or Explained/10 - Moment 7 - Thornfield Hall was.jpg",
+     "activity": "Dream, Waking, or Explained?",
+     "label": "“Thornfield Hall was a dreary ruin, the retreat of bats and owls”",
+     "bytes": 19401
+    },
+    {
+     "path": "Week 5/Lesson 2 - The Veil and the Vow/Who Is Speaking/01 - Sign - Feeling.pdf",
+     "thumb": "thumbs/Week 5/Lesson 2 - The Veil and the Vow/Who Is Speaking/01 - Sign - Feeling.jpg",
+     "activity": "Who Is Speaking?",
+     "label": "Feeling",
+     "bytes": 18214
+    },
+    {
+     "path": "Week 5/Lesson 2 - The Veil and the Vow/Who Is Speaking/02 - Sign - The voice that holds.pdf",
+     "thumb": "thumbs/Week 5/Lesson 2 - The Veil and the Vow/Who Is Speaking/02 - Sign - The voice that holds.jpg",
+     "activity": "Who Is Speaking?",
+     "label": "The voice that holds",
+     "bytes": 19213
+    },
+    {
+     "path": "Week 5/Lesson 2 - The Veil and the Vow/Who Is Speaking/03 - Moment 1 - Think of his.pdf",
+     "thumb": "thumbs/Week 5/Lesson 2 - The Veil and the Vow/Who Is Speaking/03 - Moment 1 - Think of his.jpg",
+     "activity": "Who Is Speaking?",
+     "label": "“Think of his misery; think of his danger”",
+     "bytes": 18968
+    },
+    {
+     "path": "Week 5/Lesson 2 - The Veil and the Vow/Who Is Speaking/04 - Moment 2 - I care for.pdf",
+     "thumb": "thumbs/Week 5/Lesson 2 - The Veil and the Vow/Who Is Speaking/04 - Moment 2 - I care for.jpg",
+     "activity": "Who Is Speaking?",
+     "label": "“I care for myself.”",
+     "bytes": 17654
+    },
+    {
+     "path": "Week 5/Lesson 2 - The Veil and the Vow/Who Is Speaking/05 - Moment 3 - Who in the.pdf",
+     "thumb": "thumbs/Week 5/Lesson 2 - The Veil and the Vow/Who Is Speaking/05 - Moment 3 - Who in the.jpg",
+     "activity": "Who Is Speaking?",
+     "label": "“Who in the world cares for you?”",
+     "bytes": 19651
+    },
+    {
+     "path": "Week 5/Lesson 2 - The Veil and the Vow/Who Is Speaking/06 - Moment 4 - Laws and principles.pdf",
+     "thumb": "thumbs/Week 5/Lesson 2 - The Veil and the Vow/Who Is Speaking/06 - Moment 4 - Laws and principles.jpg",
+     "activity": "Who Is Speaking?",
+     "label": "“Laws and principles are not for the times when there is no temptation”",
+     "bytes": 19676
+    },
+    {
+     "path": "Week 5/Lesson 2 - The Veil and the Vow/Who Is Speaking/07 - Moment 5 - soothe him save.pdf",
+     "thumb": "thumbs/Week 5/Lesson 2 - The Veil and the Vow/Who Is Speaking/07 - Moment 5 - soothe him save.jpg",
+     "activity": "Who Is Speaking?",
+     "label": "“soothe him; save him; love him”",
+     "bytes": 18047
+    },
+    {
+     "path": "Week 5/Lesson 2 - The Veil and the Vow/Who Is Speaking/08 - Moment 6 - I will keep.pdf",
+     "thumb": "thumbs/Week 5/Lesson 2 - The Veil and the Vow/Who Is Speaking/08 - Moment 6 - I will keep.jpg",
+     "activity": "Who Is Speaking?",
+     "label": "“I will keep the law given by God; sanctioned by man.”",
+     "bytes": 21123
+    },
+    {
+     "path": "Week 5/Lesson 2 - The Veil and the Vow/Read/01 - Illustration for Jane Eyre (1897).pdf",
+     "thumb": "thumbs/Week 5/Lesson 2 - The Veil and the Vow/Read/01 - Illustration for Jane Eyre (1897).jpg",
+     "activity": "Read",
+     "label": "illustration for Jane Eyre (1897)",
+     "bytes": 192147
+    }
+   ]
+  },
+  {
+   "page": "w5-lesson3-writers-desk.html",
+   "week": 5,
+   "lesson": 3,
+   "title": "The Writer's Desk",
+   "folder": "Week 5/Lesson 3 - The Writer's Desk",
+   "combined": {
+    "path": "Week 5/Lesson 3 - The Writer's Desk/Lesson 3 - all cards.pdf",
+    "bytes": 29337
+   },
+   "files": [
+    {
+     "path": "Week 5/Lesson 3 - The Writer's Desk/Match/01 - Sign - Exhaustion from lack of food or strength.pdf",
+     "thumb": "thumbs/Week 5/Lesson 3 - The Writer's Desk/Match/01 - Sign - Exhaustion from lack of food or strength.jpg",
+     "activity": "Match",
+     "label": "Exhaustion from lack of food or strength",
+     "bytes": 19325
+    },
+    {
+     "path": "Week 5/Lesson 3 - The Writer's Desk/Match/02 - Sign - A focal point of attention and admiration.pdf",
+     "thumb": "thumbs/Week 5/Lesson 3 - The Writer's Desk/Match/02 - Sign - A focal point of attention and admiration.jpg",
+     "activity": "Match",
+     "label": "A focal point of attention and admiration",
+     "bytes": 18067
+    },
+    {
+     "path": "Week 5/Lesson 3 - The Writer's Desk/Match/03 - Sign - Greedy for wealth.pdf",
+     "thumb": "thumbs/Week 5/Lesson 3 - The Writer's Desk/Match/03 - Sign - Greedy for wealth.jpg",
+     "activity": "Match",
+     "label": "Greedy for wealth",
+     "bytes": 17827
+    },
+    {
+     "path": "Week 5/Lesson 3 - The Writer's Desk/Match/04 - Sign - Impossible to overcome.pdf",
+     "thumb": "thumbs/Week 5/Lesson 3 - The Writer's Desk/Match/04 - Sign - Impossible to overcome.jpg",
+     "activity": "Match",
+     "label": "Impossible to overcome",
+     "bytes": 18221
+    },
+    {
+     "path": "Week 5/Lesson 3 - The Writer's Desk/Match/05 - Sign - To make amends for a wrong.pdf",
+     "thumb": "thumbs/Week 5/Lesson 3 - The Writer's Desk/Match/05 - Sign - To make amends for a wrong.jpg",
+     "activity": "Match",
+     "label": "To make amends for a wrong",
+     "bytes": 17761
+    },
+    {
+     "path": "Week 5/Lesson 3 - The Writer's Desk/Match/06 - Moment 1 - expiate.pdf",
+     "thumb": "thumbs/Week 5/Lesson 3 - The Writer's Desk/Match/06 - Moment 1 - expiate.jpg",
+     "activity": "Match",
+     "label": "expiate",
+     "bytes": 17046
+    },
+    {
+     "path": "Week 5/Lesson 3 - The Writer's Desk/Match/07 - Moment 2 - insuperable.pdf",
+     "thumb": "thumbs/Week 5/Lesson 3 - The Writer's Desk/Match/07 - Moment 2 - insuperable.jpg",
+     "activity": "Match",
+     "label": "insuperable",
+     "bytes": 17341
+    },
+    {
+     "path": "Week 5/Lesson 3 - The Writer's Desk/Match/08 - Moment 3 - cynosure.pdf",
+     "thumb": "thumbs/Week 5/Lesson 3 - The Writer's Desk/Match/08 - Moment 3 - cynosure.jpg",
+     "activity": "Match",
+     "label": "cynosure",
+     "bytes": 16163
+    },
+    {
+     "path": "Week 5/Lesson 3 - The Writer's Desk/Match/09 - Moment 4 - avaricious.pdf",
+     "thumb": "thumbs/Week 5/Lesson 3 - The Writer's Desk/Match/09 - Moment 4 - avaricious.jpg",
+     "activity": "Match",
+     "label": "avaricious",
+     "bytes": 16925
+    },
+    {
+     "path": "Week 5/Lesson 3 - The Writer's Desk/Match/10 - Moment 5 - inanition.pdf",
+     "thumb": "thumbs/Week 5/Lesson 3 - The Writer's Desk/Match/10 - Moment 5 - inanition.jpg",
+     "activity": "Match",
+     "label": "inanition",
+     "bytes": 15943
+    }
+   ]
+  },
+  {
+   "page": "w5-lesson4-self-respect-or-fear.html",
+   "week": 5,
+   "lesson": 4,
+   "title": "Self-Respect or Fear?",
+   "folder": "Week 5/Lesson 4 - Self-Respect or Fear",
+   "combined": {
+    "path": "Week 5/Lesson 4 - Self-Respect or Fear/Lesson 4 - all cards.pdf",
+    "bytes": 32636
+   },
+   "files": [
+    {
+     "path": "Week 5/Lesson 4 - Self-Respect or Fear/The Evidence/01 - Sign - Self-respect.pdf",
+     "thumb": "thumbs/Week 5/Lesson 4 - Self-Respect or Fear/The Evidence/01 - Sign - Self-respect.jpg",
+     "activity": "The Evidence",
+     "label": "Self-respect",
+     "bytes": 17755
+    },
+    {
+     "path": "Week 5/Lesson 4 - Self-Respect or Fear/The Evidence/02 - Sign - Fear.pdf",
+     "thumb": "thumbs/Week 5/Lesson 4 - Self-Respect or Fear/The Evidence/02 - Sign - Fear.jpg",
+     "activity": "The Evidence",
+     "label": "Fear",
+     "bytes": 16038
+    },
+    {
+     "path": "Week 5/Lesson 4 - Self-Respect or Fear/The Evidence/03 - Sign - Love for him.pdf",
+     "thumb": "thumbs/Week 5/Lesson 4 - Self-Respect or Fear/The Evidence/03 - Sign - Love for him.jpg",
+     "activity": "The Evidence",
+     "label": "Love for him",
+     "bytes": 17452
+    },
+    {
+     "path": "Week 5/Lesson 4 - Self-Respect or Fear/The Evidence/04 - Moment 1 - Jane I should.pdf",
+     "thumb": "thumbs/Week 5/Lesson 4 - Self-Respect or Fear/The Evidence/04 - Moment 1 - Jane I should.jpg",
+     "activity": "The Evidence",
+     "label": "Jane: “I should fear even to cross his path now”",
+     "bytes": 20237
+    },
+    {
+     "path": "Week 5/Lesson 4 - Self-Respect or Fear/The Evidence/05 - Moment 2 - Jane I shuddered.pdf",
+     "thumb": "thumbs/Week 5/Lesson 4 - Self-Respect or Fear/The Evidence/05 - Moment 2 - Jane I shuddered.jpg",
+     "activity": "The Evidence",
+     "label": "Jane: “I shuddered to hear the infatuated assertion.”",
+     "bytes": 18697
+    },
+    {
+     "path": "Week 5/Lesson 4 - Self-Respect or Fear/The Evidence/06 - Moment 3 - Jane Laws and.pdf",
+     "thumb": "thumbs/Week 5/Lesson 4 - Self-Respect or Fear/The Evidence/06 - Moment 3 - Jane Laws and.jpg",
+     "activity": "The Evidence",
+     "label": "Jane: “Laws and principles are not for the times when there is no temptation”",
+     "bytes": 20057
+    },
+    {
+     "path": "Week 5/Lesson 4 - Self-Respect or Fear/The Evidence/07 - Moment 4 - Jane Not a.pdf",
+     "thumb": "thumbs/Week 5/Lesson 4 - Self-Respect or Fear/The Evidence/07 - Moment 4 - Jane Not a.jpg",
+     "activity": "The Evidence",
+     "label": "Jane: “Not a human being that ever lived could wish to be loved better than I was loved”",
+     "bytes": 20676
+    },
+    {
+     "path": "Week 5/Lesson 4 - Self-Respect or Fear/The Evidence/08 - Moment 5 - Jane I care.pdf",
+     "thumb": "thumbs/Week 5/Lesson 4 - Self-Respect or Fear/The Evidence/08 - Moment 5 - Jane I care.jpg",
+     "activity": "The Evidence",
+     "label": "Jane: “I care for myself.”",
+     "bytes": 17822
+    },
+    {
+     "path": "Week 5/Lesson 4 - Self-Respect or Fear/The Evidence/09 - Moment 6 - Jane I longed.pdf",
+     "thumb": "thumbs/Week 5/Lesson 4 - Self-Respect or Fear/The Evidence/09 - Moment 6 - Jane I longed.jpg",
+     "activity": "The Evidence",
+     "label": "Jane: “I longed to be his; I panted to return”",
+     "bytes": 19973
+    },
+    {
+     "path": "Week 5/Lesson 4 - Self-Respect or Fear/The Evidence/10 - Moment 7 - Jane I shook.pdf",
+     "thumb": "thumbs/Week 5/Lesson 4 - Self-Respect or Fear/The Evidence/10 - Moment 7 - Jane I shook.jpg",
+     "activity": "The Evidence",
+     "label": "Jane: “I shook, I feared”",
+     "bytes": 17910
+    },
+    {
+     "path": "Week 5/Lesson 4 - Self-Respect or Fear/The Evidence/11 - Moment 8 - Jane Preconceived.pdf",
+     "thumb": "thumbs/Week 5/Lesson 4 - Self-Respect or Fear/The Evidence/11 - Moment 8 - Jane Preconceived.jpg",
+     "activity": "The Evidence",
+     "label": "Jane: “Preconceived opinions, foregone determinations, are all I have at this hour to stand by”",
+     "bytes": 21283
+    }
+   ]
+  },
+  {
+   "page": "w6-lesson1-what-is-left.html",
+   "week": 6,
+   "lesson": 1,
+   "title": "What Is Left",
+   "folder": "Week 6/Lesson 1 - What Is Left",
+   "combined": {
+    "path": "Week 6/Lesson 1 - What Is Left/Lesson 1 - all cards.pdf",
+    "bytes": 461812
+   },
+   "files": [
+    {
+     "path": "Week 6/Lesson 1 - What Is Left/Falls Away, Stays/01 - Sign - Falls away.pdf",
+     "thumb": "thumbs/Week 6/Lesson 1 - What Is Left/Falls Away, Stays/01 - Sign - Falls away.jpg",
+     "activity": "Falls Away, Stays",
+     "label": "Falls away",
+     "bytes": 16196
+    },
+    {
+     "path": "Week 6/Lesson 1 - What Is Left/Falls Away, Stays/02 - Sign - Stays.pdf",
+     "thumb": "thumbs/Week 6/Lesson 1 - What Is Left/Falls Away, Stays/02 - Sign - Stays.jpg",
+     "activity": "Falls Away, Stays",
+     "label": "Stays",
+     "bytes": 15705
+    },
+    {
+     "path": "Week 6/Lesson 1 - What Is Left/Falls Away, Stays/03 - Moment 1 - I am no.pdf",
+     "thumb": "thumbs/Week 6/Lesson 1 - What Is Left/Falls Away, Stays/03 - Moment 1 - I am no.jpg",
+     "activity": "Falls Away, Stays",
+     "label": "“I am no beggar; any more than yourself or your young ladies.”",
+     "bytes": 19654
+    },
+    {
+     "path": "Week 6/Lesson 1 - What Is Left/Falls Away, Stays/04 - Moment 2 - Not a tie.pdf",
+     "thumb": "thumbs/Week 6/Lesson 1 - What Is Left/Falls Away, Stays/04 - Moment 2 - Not a tie.jpg",
+     "activity": "Falls Away, Stays",
+     "label": "“Not a tie holds me to human society at this moment”",
+     "bytes": 18640
+    },
+    {
+     "path": "Week 6/Lesson 1 - What Is Left/Falls Away, Stays/05 - Moment 3 - It trembled for.pdf",
+     "thumb": "thumbs/Week 6/Lesson 1 - What Is Left/Falls Away, Stays/05 - Moment 3 - It trembled for.jpg",
+     "activity": "Falls Away, Stays",
+     "label": "“It trembled for Mr. Rochester and his doom”",
+     "bytes": 19647
+    },
+    {
+     "path": "Week 6/Lesson 1 - What Is Left/Falls Away, Stays/06 - Moment 4 - I forgot to.pdf",
+     "thumb": "thumbs/Week 6/Lesson 1 - What Is Left/Falls Away, Stays/06 - Moment 4 - I forgot to.jpg",
+     "activity": "Falls Away, Stays",
+     "label": "“I forgot to take my parcel out of the pocket of the coach”",
+     "bytes": 19438
+    },
+    {
+     "path": "Week 6/Lesson 1 - What Is Left/Falls Away, Stays/07 - Moment 5 - I have kept.pdf",
+     "thumb": "thumbs/Week 6/Lesson 1 - What Is Left/Falls Away, Stays/07 - Moment 5 - I have kept.jpg",
+     "activity": "Falls Away, Stays",
+     "label": "“I have kept myself; and, I trust, shall keep myself again.”",
+     "bytes": 20554
+    },
+    {
+     "path": "Week 6/Lesson 1 - What Is Left/Falls Away, Stays/08 - Moment 6 - I was not.pdf",
+     "thumb": "thumbs/Week 6/Lesson 1 - What Is Left/Falls Away, Stays/08 - Moment 6 - I was not.jpg",
+     "activity": "Falls Away, Stays",
+     "label": "“I was not possessed of another shilling in the world”",
+     "bytes": 19152
+    },
+    {
+     "path": "Week 6/Lesson 1 - What Is Left/Falls Away, Stays/09 - Moment 7 - Show me how.pdf",
+     "thumb": "thumbs/Week 6/Lesson 1 - What Is Left/Falls Away, Stays/09 - Moment 7 - Show me how.jpg",
+     "activity": "Falls Away, Stays",
+     "label": "“Show me how to work, or how to seek work: that is all I now ask”",
+     "bytes": 19008
+    },
+    {
+     "path": "Week 6/Lesson 1 - What Is Left/Falls Away, Stays/10 - Moment 8 - My name is.pdf",
+     "thumb": "thumbs/Week 6/Lesson 1 - What Is Left/Falls Away, Stays/10 - Moment 8 - My name is.jpg",
+     "activity": "Falls Away, Stays",
+     "label": "“My name is Jane Elliott.”",
+     "bytes": 17427
+    },
+    {
+     "path": "Week 6/Lesson 1 - What Is Left/Falls Away, Stays/11 - Moment 9 - I did say.pdf",
+     "thumb": "thumbs/Week 6/Lesson 1 - What Is Left/Falls Away, Stays/11 - Moment 9 - I did say.jpg",
+     "activity": "Falls Away, Stays",
+     "label": "“I did say so; and it is the name by which I think it expedient to be called at present, but it is not my real name”",
+     "bytes": 20976
+    },
+    {
+     "path": "Week 6/Lesson 1 - What Is Left/Falls Away, Stays/12 - Moment 10 - the footing of.pdf",
+     "thumb": "thumbs/Week 6/Lesson 1 - What Is Left/Falls Away, Stays/12 - Moment 10 - the footing of.jpg",
+     "activity": "Falls Away, Stays",
+     "label": "“the footing of fortitude was gone”",
+     "bytes": 18677
+    },
+    {
+     "path": "Week 6/Lesson 1 - What Is Left/Two Nights on the Moor/01 - Sign - The first night.pdf",
+     "thumb": "thumbs/Week 6/Lesson 1 - What Is Left/Two Nights on the Moor/01 - Sign - The first night.jpg",
+     "activity": "Two Nights on the Moor",
+     "label": "The first night",
+     "bytes": 18114
+    },
+    {
+     "path": "Week 6/Lesson 1 - What Is Left/Two Nights on the Moor/02 - Sign - The night of the rain.pdf",
+     "thumb": "thumbs/Week 6/Lesson 1 - What Is Left/Two Nights on the Moor/02 - Sign - The night of the rain.jpg",
+     "activity": "Two Nights on the Moor",
+     "label": "The night of the rain",
+     "bytes": 18117
+    },
+    {
+     "path": "Week 6/Lesson 1 - What Is Left/Two Nights on the Moor/03 - Moment 1 - a kindly star.pdf",
+     "thumb": "thumbs/Week 6/Lesson 1 - What Is Left/Two Nights on the Moor/03 - Moment 1 - a kindly star.jpg",
+     "activity": "Two Nights on the Moor",
+     "label": "“a kindly star twinkled just above the chasm ridge”",
+     "bytes": 20406
+    },
+    {
+     "path": "Week 6/Lesson 1 - What Is Left/Two Nights on the Moor/04 - Moment 2 - Shall I be.pdf",
+     "thumb": "thumbs/Week 6/Lesson 1 - What Is Left/Two Nights on the Moor/04 - Moment 2 - Shall I be.jpg",
+     "activity": "Two Nights on the Moor",
+     "label": "“Shall I be an outcast again this night?”",
+     "bytes": 19783
+    },
+    {
+     "path": "Week 6/Lesson 1 - What Is Left/Two Nights on the Moor/05 - Moment 3 - I touched the.pdf",
+     "thumb": "thumbs/Week 6/Lesson 1 - What Is Left/Two Nights on the Moor/05 - Moment 3 - I touched the.jpg",
+     "activity": "Two Nights on the Moor",
+     "label": "“I touched the heath: it was dry, and yet warm with the heat of the summer day.”",
+     "bytes": 20171
+    },
+    {
+     "path": "Week 6/Lesson 1 - What Is Left/Two Nights on the Moor/06 - Moment 4 - the rain fell.pdf",
+     "thumb": "thumbs/Week 6/Lesson 1 - What Is Left/Two Nights on the Moor/06 - Moment 4 - the rain fell.jpg",
+     "activity": "Two Nights on the Moor",
+     "label": "“the rain fell fast, wetting me afresh to the skin”",
+     "bytes": 19225
+    },
+    {
+     "path": "Week 6/Lesson 1 - What Is Left/Two Nights on the Moor/07 - Moment 5 - Nature seemed to.pdf",
+     "thumb": "thumbs/Week 6/Lesson 1 - What Is Left/Two Nights on the Moor/07 - Moment 5 - Nature seemed to.jpg",
+     "activity": "Two Nights on the Moor",
+     "label": "“Nature seemed to me benign and good”",
+     "bytes": 19061
+    },
+    {
+     "path": "Week 6/Lesson 1 - What Is Left/Two Nights on the Moor/08 - Moment 6 - While the rain.pdf",
+     "thumb": "thumbs/Week 6/Lesson 1 - What Is Left/Two Nights on the Moor/08 - Moment 6 - While the rain.jpg",
+     "activity": "Two Nights on the Moor",
+     "label": "“While the rain descends so, must I lay my head on the cold, drenched ground?”",
+     "bytes": 19793
+    },
+    {
+     "path": "Week 6/Lesson 1 - What Is Left/Two Nights on the Moor/09 - Moment 7 - I folded my.pdf",
+     "thumb": "thumbs/Week 6/Lesson 1 - What Is Left/Two Nights on the Moor/09 - Moment 7 - I folded my.jpg",
+     "activity": "Two Nights on the Moor",
+     "label": "“I folded my shawl double, and spread it over me for a coverlet”",
+     "bytes": 20995
+    },
+    {
+     "path": "Week 6/Lesson 1 - What Is Left/Two Nights on the Moor/10 - Moment 8 - I sank down.pdf",
+     "thumb": "thumbs/Week 6/Lesson 1 - What Is Left/Two Nights on the Moor/10 - Moment 8 - I sank down.jpg",
+     "activity": "Two Nights on the Moor",
+     "label": "“I sank down where I stood, and hid my face against the ground.”",
+     "bytes": 20082
+    },
+    {
+     "path": "Week 6/Lesson 1 - What Is Left/Read/01 - I said my evening prayers.pdf",
+     "thumb": "thumbs/Week 6/Lesson 1 - What Is Left/Read/01 - I said my evening prayers.jpg",
+     "activity": "Read",
+     "label": "“I said my evening prayers.”",
+     "bytes": 163626
+    },
+    {
+     "path": "Week 6/Lesson 1 - What Is Left/Read/02 - Will you give me that I asked.pdf",
+     "thumb": "thumbs/Week 6/Lesson 1 - What Is Left/Read/02 - Will you give me that I asked.jpg",
+     "activity": "Read",
+     "label": "“Will you give me that?” I asked.",
+     "bytes": 113541
+    },
+    {
+     "path": "Week 6/Lesson 1 - What Is Left/Read/03 - Hush, Hannah! I have a word to say to the woman.pdf",
+     "thumb": "thumbs/Week 6/Lesson 1 - What Is Left/Read/03 - Hush, Hannah! I have a word to say to the woman.jpg",
+     "activity": "Read",
+     "label": "“Hush, Hannah! I have a word to say to the woman.”",
+     "bytes": 202849
+    }
+   ]
+  },
+  {
+   "page": "w6-lesson2-what-a-choice-says.html",
+   "week": 6,
+   "lesson": 2,
+   "title": "What a Choice Says",
+   "folder": "Week 6/Lesson 2 - What a Choice Says",
+   "combined": {
+    "path": "Week 6/Lesson 2 - What a Choice Says/Lesson 2 - all cards.pdf",
+    "bytes": 262468
+   },
+   "files": [
+    {
+     "path": "Week 6/Lesson 2 - What a Choice Says/What a Choice Says/01 - Sign - He refuses her for his work.pdf",
+     "thumb": "thumbs/Week 6/Lesson 2 - What a Choice Says/What a Choice Says/01 - Sign - He refuses her for his work.jpg",
+     "activity": "What a Choice Says",
+     "label": "He refuses her for his work",
+     "bytes": 18024
+    },
+    {
+     "path": "Week 6/Lesson 2 - What a Choice Says/What a Choice Says/02 - Sign - He says plainly how cold he is.pdf",
+     "thumb": "thumbs/Week 6/Lesson 2 - What a Choice Says/What a Choice Says/02 - Sign - He says plainly how cold he is.jpg",
+     "activity": "What a Choice Says",
+     "label": "He says plainly how cold he is",
+     "bytes": 18565
+    },
+    {
+     "path": "Week 6/Lesson 2 - What a Choice Says/What a Choice Says/03 - Sign - She trades money for a family.pdf",
+     "thumb": "thumbs/Week 6/Lesson 2 - What a Choice Says/What a Choice Says/03 - Sign - She trades money for a family.jpg",
+     "activity": "What a Choice Says",
+     "label": "She trades money for a family",
+     "bytes": 18392
+    },
+    {
+     "path": "Week 6/Lesson 2 - What a Choice Says/What a Choice Says/04 - Sign - She treats money as justice, not a prize.pdf",
+     "thumb": "thumbs/Week 6/Lesson 2 - What a Choice Says/What a Choice Says/04 - Sign - She treats money as justice, not a prize.jpg",
+     "activity": "What a Choice Says",
+     "label": "She treats money as justice, not a prize",
+     "bytes": 19349
+    },
+    {
+     "path": "Week 6/Lesson 2 - What a Choice Says/What a Choice Says/05 - Moment 1 - Rosamond a.pdf",
+     "thumb": "thumbs/Week 6/Lesson 2 - What a Choice Says/What a Choice Says/05 - Moment 1 - Rosamond a.jpg",
+     "activity": "What a Choice Says",
+     "label": "“Rosamond a missionary’s wife? No!”",
+     "bytes": 19190
+    },
+    {
+     "path": "Week 6/Lesson 2 - What a Choice Says/What a Choice Says/06 - Moment 2 - I like Moor.pdf",
+     "thumb": "thumbs/Week 6/Lesson 2 - What a Choice Says/What a Choice Says/06 - Moment 2 - I like Moor.jpg",
+     "activity": "What a Choice Says",
+     "label": "“I like Moor House, and I will live at Moor House”",
+     "bytes": 19022
+    },
+    {
+     "path": "Week 6/Lesson 2 - What a Choice Says/What a Choice Says/07 - Moment 3 - a cold hard.pdf",
+     "thumb": "thumbs/Week 6/Lesson 2 - What a Choice Says/What a Choice Says/07 - Moment 3 - a cold hard.jpg",
+     "activity": "What a Choice Says",
+     "label": "“a cold, hard, ambitious man”",
+     "bytes": 19537
+    },
+    {
+     "path": "Week 6/Lesson 2 - What a Choice Says/What a Choice Says/08 - Moment 4 - it is fully.pdf",
+     "thumb": "thumbs/Week 6/Lesson 2 - What a Choice Says/What a Choice Says/08 - Moment 4 - it is fully.jpg",
+     "activity": "What a Choice Says",
+     "label": "“it is fully as much a matter of feeling as of conscience”",
+     "bytes": 19263
+    },
+    {
+     "path": "Week 6/Lesson 2 - What a Choice Says/What a Choice Says/09 - Moment 5 - I want my.pdf",
+     "thumb": "thumbs/Week 6/Lesson 2 - What a Choice Says/What a Choice Says/09 - Moment 5 - I want my.jpg",
+     "activity": "What a Choice Says",
+     "label": "“I want my kindred: those with whom I have full fellow-feeling.”",
+     "bytes": 20824
+    },
+    {
+     "path": "Week 6/Lesson 2 - What a Choice Says/What a Choice Says/10 - Moment 6 - a calm unwarped.pdf",
+     "thumb": "thumbs/Week 6/Lesson 2 - What a Choice Says/What a Choice Says/10 - Moment 6 - a calm unwarped.jpg",
+     "activity": "What a Choice Says",
+     "label": "“a calm, unwarped consciousness that she would not make me a good wife”",
+     "bytes": 20482
+    },
+    {
+     "path": "Week 6/Lesson 2 - What a Choice Says/What a Choice Says/11 - Moment 7 - could never be.pdf",
+     "thumb": "thumbs/Week 6/Lesson 2 - What a Choice Says/What a Choice Says/11 - Moment 7 - could never be.jpg",
+     "activity": "What a Choice Says",
+     "label": "“could never be mine in justice, though it might in law”",
+     "bytes": 20881
+    },
+    {
+     "path": "Week 6/Lesson 2 - What a Choice Says/What a Choice Says/12 - Moment 8 - Reason and not.pdf",
+     "thumb": "thumbs/Week 6/Lesson 2 - What a Choice Says/What a Choice Says/12 - Moment 8 - Reason and not.jpg",
+     "activity": "What a Choice Says",
+     "label": "“Reason, and not feeling, is my guide”",
+     "bytes": 19331
+    },
+    {
+     "path": "Week 6/Lesson 2 - What a Choice Says/St. John's Pressure/01 - Sign - He asks for her work, not her heart.pdf",
+     "thumb": "thumbs/Week 6/Lesson 2 - What a Choice Says/St. John's Pressure/01 - Sign - He asks for her work, not her heart.jpg",
+     "activity": "St. John’s Pressure",
+     "label": "He asks for her work, not her heart",
+     "bytes": 18015
+    },
+    {
+     "path": "Week 6/Lesson 2 - What a Choice Says/St. John's Pressure/02 - Sign - He allows no way but marriage.pdf",
+     "thumb": "thumbs/Week 6/Lesson 2 - What a Choice Says/St. John's Pressure/02 - Sign - He allows no way but marriage.jpg",
+     "activity": "St. John’s Pressure",
+     "label": "He allows no way but marriage",
+     "bytes": 19415
+    },
+    {
+     "path": "Week 6/Lesson 2 - What a Choice Says/St. John's Pressure/03 - Sign - He makes her refusal a wrong against God.pdf",
+     "thumb": "thumbs/Week 6/Lesson 2 - What a Choice Says/St. John's Pressure/03 - Sign - He makes her refusal a wrong against God.jpg",
+     "activity": "St. John’s Pressure",
+     "label": "He makes her refusal a wrong against God",
+     "bytes": 20393
+    },
+    {
+     "path": "Week 6/Lesson 2 - What a Choice Says/St. John's Pressure/04 - Sign - He tells her what she was made for.pdf",
+     "thumb": "thumbs/Week 6/Lesson 2 - What a Choice Says/St. John's Pressure/04 - Sign - He tells her what she was made for.jpg",
+     "activity": "St. John’s Pressure",
+     "label": "He tells her what she was made for",
+     "bytes": 18952
+    },
+    {
+     "path": "Week 6/Lesson 2 - What a Choice Says/St. John's Pressure/05 - Moment 1 - I want a.pdf",
+     "thumb": "thumbs/Week 6/Lesson 2 - What a Choice Says/St. John's Pressure/05 - Moment 1 - I want a.jpg",
+     "activity": "St. John’s Pressure",
+     "label": "“I want a wife: the sole helpmeet I can influence efficiently in life, and retain absolutely till death.”",
+     "bytes": 20933
+    },
+    {
+     "path": "Week 6/Lesson 2 - What a Choice Says/St. John's Pressure/06 - Moment 2 - Tremble lest in.pdf",
+     "thumb": "thumbs/Week 6/Lesson 2 - What a Choice Says/St. John's Pressure/06 - Moment 2 - Tremble lest in.jpg",
+     "activity": "St. John’s Pressure",
+     "label": "“Tremble lest in that case you should be numbered with those who have denied the faith, and are worse than infidels!”",
+     "bytes": 20374
+    },
+    {
+     "path": "Week 6/Lesson 2 - What a Choice Says/St. John's Pressure/07 - Moment 3 - either our union.pdf",
+     "thumb": "thumbs/Week 6/Lesson 2 - What a Choice Says/St. John's Pressure/07 - Moment 3 - either our union.jpg",
+     "activity": "St. John’s Pressure",
+     "label": "“either our union must be consecrated and sealed by marriage, or it cannot exist”",
+     "bytes": 20573
+    },
+    {
+     "path": "Week 6/Lesson 2 - What a Choice Says/St. John's Pressure/08 - Moment 4 - Adopted fraternity.pdf",
+     "thumb": "thumbs/Week 6/Lesson 2 - What a Choice Says/St. John's Pressure/08 - Moment 4 - Adopted fraternity.jpg",
+     "activity": "St. John’s Pressure",
+     "label": "“Adopted fraternity will not do in this case.”",
+     "bytes": 19566
+    },
+    {
+     "path": "Week 6/Lesson 2 - What a Choice Says/St. John's Pressure/09 - Moment 5 - God and nature.pdf",
+     "thumb": "thumbs/Week 6/Lesson 2 - What a Choice Says/St. John's Pressure/09 - Moment 5 - God and nature.jpg",
+     "activity": "St. John’s Pressure",
+     "label": "“God and nature intended you for a missionary’s wife.”",
+     "bytes": 19607
+    },
+    {
+     "path": "Week 6/Lesson 2 - What a Choice Says/St. John's Pressure/10 - Moment 6 - you are formed.pdf",
+     "thumb": "thumbs/Week 6/Lesson 2 - What a Choice Says/St. John's Pressure/10 - Moment 6 - you are formed.jpg",
+     "activity": "St. John’s Pressure",
+     "label": "“you are formed for labour, not for love”",
+     "bytes": 18866
+    },
+    {
+     "path": "Week 6/Lesson 2 - What a Choice Says/St. John's Pressure/11 - Moment 7 - it is not.pdf",
+     "thumb": "thumbs/Week 6/Lesson 2 - What a Choice Says/St. John's Pressure/11 - Moment 7 - it is not.jpg",
+     "activity": "St. John’s Pressure",
+     "label": "“it is not me you deny, but God”",
+     "bytes": 18981
+    },
+    {
+     "path": "Week 6/Lesson 2 - What a Choice Says/St. John's Pressure/12 - Moment 8 - not for my.pdf",
+     "thumb": "thumbs/Week 6/Lesson 2 - What a Choice Says/St. John's Pressure/12 - Moment 8 - not for my.jpg",
+     "activity": "St. John’s Pressure",
+     "label": "“not for my pleasure, but for my Sovereign’s service”",
+     "bytes": 20464
+    },
+    {
+     "path": "Week 6/Lesson 2 - What a Choice Says/Read/01 - And I am a hard woman,impossible to put off.pdf",
+     "thumb": "thumbs/Week 6/Lesson 2 - What a Choice Says/Read/01 - And I am a hard woman,impossible to put off.jpg",
+     "activity": "Read",
+     "label": "“And I am a hard woman,—impossible to put off.”",
+     "bytes": 114866
+    },
+    {
+     "path": "Week 6/Lesson 2 - What a Choice Says/Read/02 - He threw himself down on a swell of heath, and there lay still.pdf",
+     "thumb": "thumbs/Week 6/Lesson 2 - What a Choice Says/Read/02 - He threw himself down on a swell of heath, and there lay still.jpg",
+     "activity": "Read",
+     "label": "He threw himself down on a swell of heath, and there lay still.",
+     "bytes": 134910
+    },
+    {
+     "path": "Week 6/Lesson 2 - What a Choice Says/Moor House and Morton/01 - Sign - The moor.pdf",
+     "thumb": "thumbs/Week 6/Lesson 2 - What a Choice Says/Moor House and Morton/01 - Sign - The moor.jpg",
+     "activity": "Moor House and Morton",
+     "label": "The moor",
+     "bytes": 17847
+    },
+    {
+     "path": "Week 6/Lesson 2 - What a Choice Says/Moor House and Morton/02 - Sign - The kitchen.pdf",
+     "thumb": "thumbs/Week 6/Lesson 2 - What a Choice Says/Moor House and Morton/02 - Sign - The kitchen.jpg",
+     "activity": "Moor House and Morton",
+     "label": "The kitchen",
+     "bytes": 18142
+    },
+    {
+     "path": "Week 6/Lesson 2 - What a Choice Says/Moor House and Morton/03 - Sign - The schoolroom.pdf",
+     "thumb": "thumbs/Week 6/Lesson 2 - What a Choice Says/Moor House and Morton/03 - Sign - The schoolroom.jpg",
+     "activity": "Moor House and Morton",
+     "label": "The schoolroom",
+     "bytes": 18344
+    },
+    {
+     "path": "Week 6/Lesson 2 - What a Choice Says/Moor House and Morton/04 - Sign - St. John's window recess.pdf",
+     "thumb": "thumbs/Week 6/Lesson 2 - What a Choice Says/Moor House and Morton/04 - Sign - St. John's window recess.jpg",
+     "activity": "Moor House and Morton",
+     "label": "St. John's window recess",
+     "bytes": 19183
+    },
+    {
+     "path": "Week 6/Lesson 2 - What a Choice Says/Moor House and Morton/05 - Moment 1 - The breeze was.pdf",
+     "thumb": "thumbs/Week 6/Lesson 2 - What a Choice Says/Moor House and Morton/05 - Moment 1 - The breeze was.jpg",
+     "activity": "Moor House and Morton",
+     "label": "The breeze was from the west: it came over the hills, sweet with scents of heath and rush; the sky was of stainless blue",
+     "bytes": 20342
+    },
+    {
+     "path": "Week 6/Lesson 2 - What a Choice Says/Moor House and Morton/06 - Moment 2 - St John arrived.pdf",
+     "thumb": "thumbs/Week 6/Lesson 2 - What a Choice Says/Moor House and Morton/06 - Moment 2 - St John arrived.jpg",
+     "activity": "Moor House and Morton",
+     "label": "St. John arrived first.",
+     "bytes": 17687
+    },
+    {
+     "path": "Week 6/Lesson 2 - What a Choice Says/Moor House and Morton/07 - Moment 3 - Rosamond Oliver kept.pdf",
+     "thumb": "thumbs/Week 6/Lesson 2 - What a Choice Says/Moor House and Morton/07 - Moment 3 - Rosamond Oliver kept.jpg",
+     "activity": "Moor House and Morton",
+     "label": "Rosamond Oliver kept her word in coming to visit me.",
+     "bytes": 20089
+    },
+    {
+     "path": "Week 6/Lesson 2 - What a Choice Says/Moor House and Morton/08 - Moment 4 - I showed him.pdf",
+     "thumb": "thumbs/Week 6/Lesson 2 - What a Choice Says/Moor House and Morton/08 - Moment 4 - I showed him.jpg",
+     "activity": "Moor House and Morton",
+     "label": "I showed him the volume on the shelf: he took it down, and withdrawing to his accustomed window recess, he began to read it.",
+     "bytes": 20437
+    }
+   ]
+  },
+  {
+   "page": "w6-lesson3-writers-desk.html",
+   "week": 6,
+   "lesson": 3,
+   "title": "The Writer's Desk",
+   "folder": "Week 6/Lesson 3 - The Writer's Desk",
+   "combined": {
+    "path": "Week 6/Lesson 3 - The Writer's Desk/Lesson 3 - all cards.pdf",
+    "bytes": 30336
+   },
+   "files": [
+    {
+     "path": "Week 6/Lesson 3 - The Writer's Desk/Match/01 - Sign - Superiority or decisive advantage; domination.pdf",
+     "thumb": "thumbs/Week 6/Lesson 3 - The Writer's Desk/Match/01 - Sign - Superiority or decisive advantage; domination.jpg",
+     "activity": "Match",
+     "label": "Superiority or decisive advantage; domination",
+     "bytes": 19351
+    },
+    {
+     "path": "Week 6/Lesson 3 - The Writer's Desk/Match/02 - Sign - A beggar.pdf",
+     "thumb": "thumbs/Week 6/Lesson 3 - The Writer's Desk/Match/02 - Sign - A beggar.jpg",
+     "activity": "Match",
+     "label": "A beggar",
+     "bytes": 16351
+    },
+    {
+     "path": "Week 6/Lesson 3 - The Writer's Desk/Match/03 - Sign - Impossible to placate or appease.pdf",
+     "thumb": "thumbs/Week 6/Lesson 3 - The Writer's Desk/Match/03 - Sign - Impossible to placate or appease.jpg",
+     "activity": "Match",
+     "label": "Impossible to placate or appease",
+     "bytes": 17875
+    },
+    {
+     "path": "Week 6/Lesson 3 - The Writer's Desk/Match/04 - Sign - Care or concern for another's well-being.pdf",
+     "thumb": "thumbs/Week 6/Lesson 3 - The Writer's Desk/Match/04 - Sign - Care or concern for another's well-being.jpg",
+     "activity": "Match",
+     "label": "Care or concern for another’s well-being",
+     "bytes": 18715
+    },
+    {
+     "path": "Week 6/Lesson 3 - The Writer's Desk/Match/05 - Sign - To reason earnestly with someone to dissuade or correct.pdf",
+     "thumb": "thumbs/Week 6/Lesson 3 - The Writer's Desk/Match/05 - Sign - To reason earnestly with someone to dissuade or correct.jpg",
+     "activity": "Match",
+     "label": "To reason earnestly with someone to dissuade or correct",
+     "bytes": 18507
+    },
+    {
+     "path": "Week 6/Lesson 3 - The Writer's Desk/Match/06 - Moment 1 - mendicant.pdf",
+     "thumb": "thumbs/Week 6/Lesson 3 - The Writer's Desk/Match/06 - Moment 1 - mendicant.jpg",
+     "activity": "Match",
+     "label": "mendicant",
+     "bytes": 17651
+    },
+    {
+     "path": "Week 6/Lesson 3 - The Writer's Desk/Match/07 - Moment 2 - expostulate.pdf",
+     "thumb": "thumbs/Week 6/Lesson 3 - The Writer's Desk/Match/07 - Moment 2 - expostulate.jpg",
+     "activity": "Match",
+     "label": "expostulate",
+     "bytes": 17769
+    },
+    {
+     "path": "Week 6/Lesson 3 - The Writer's Desk/Match/08 - Moment 3 - solicitude.pdf",
+     "thumb": "thumbs/Week 6/Lesson 3 - The Writer's Desk/Match/08 - Moment 3 - solicitude.jpg",
+     "activity": "Match",
+     "label": "solicitude",
+     "bytes": 17516
+    },
+    {
+     "path": "Week 6/Lesson 3 - The Writer's Desk/Match/09 - Moment 4 - ascendancy.pdf",
+     "thumb": "thumbs/Week 6/Lesson 3 - The Writer's Desk/Match/09 - Moment 4 - ascendancy.jpg",
+     "activity": "Match",
+     "label": "ascendancy",
+     "bytes": 16666
+    },
+    {
+     "path": "Week 6/Lesson 3 - The Writer's Desk/Match/10 - Moment 5 - implacable.pdf",
+     "thumb": "thumbs/Week 6/Lesson 3 - The Writer's Desk/Match/10 - Moment 5 - implacable.jpg",
+     "activity": "Match",
+     "label": "implacable",
+     "bytes": 17747
+    }
+   ]
+  },
+  {
+   "page": "w6-lesson4-why-reject-both.html",
+   "week": 6,
+   "lesson": 4,
+   "title": "Why Reject Both?",
+   "folder": "Week 6/Lesson 4 - Why Reject Both",
+   "combined": {
+    "path": "Week 6/Lesson 4 - Why Reject Both/Lesson 4 - all cards.pdf",
+    "bytes": 38580
+   },
+   "files": [
+    {
+     "path": "Week 6/Lesson 4 - Why Reject Both/The Two Offers/01 - Sign - Rochester offers.pdf",
+     "thumb": "thumbs/Week 6/Lesson 4 - Why Reject Both/The Two Offers/01 - Sign - Rochester offers.jpg",
+     "activity": "The Two Offers",
+     "label": "Rochester offers",
+     "bytes": 16709
+    },
+    {
+     "path": "Week 6/Lesson 4 - Why Reject Both/The Two Offers/02 - Sign - St. John offers.pdf",
+     "thumb": "thumbs/Week 6/Lesson 4 - Why Reject Both/The Two Offers/02 - Sign - St. John offers.jpg",
+     "activity": "The Two Offers",
+     "label": "St. John offers",
+     "bytes": 16444
+    },
+    {
+     "path": "Week 6/Lesson 4 - Why Reject Both/The Two Offers/03 - Sign - Rochester asks her to set aside.pdf",
+     "thumb": "thumbs/Week 6/Lesson 4 - Why Reject Both/The Two Offers/03 - Sign - Rochester asks her to set aside.jpg",
+     "activity": "The Two Offers",
+     "label": "Rochester asks her to set aside",
+     "bytes": 17078
+    },
+    {
+     "path": "Week 6/Lesson 4 - Why Reject Both/The Two Offers/04 - Sign - St. John asks her to set aside.pdf",
+     "thumb": "thumbs/Week 6/Lesson 4 - Why Reject Both/The Two Offers/04 - Sign - St. John asks her to set aside.jpg",
+     "activity": "The Two Offers",
+     "label": "St. John asks her to set aside",
+     "bytes": 16814
+    },
+    {
+     "path": "Week 6/Lesson 4 - Why Reject Both/The Two Offers/05 - Moment 1 - do you think.pdf",
+     "thumb": "thumbs/Week 6/Lesson 4 - Why Reject Both/The Two Offers/05 - Moment 1 - do you think.jpg",
+     "activity": "The Two Offers",
+     "label": "“do you think you can live with me, and see me daily”",
+     "bytes": 19735
+    },
+    {
+     "path": "Week 6/Lesson 4 - Why Reject Both/The Two Offers/06 - Moment 2 - Is it better.pdf",
+     "thumb": "thumbs/Week 6/Lesson 4 - Why Reject Both/The Two Offers/06 - Moment 2 - Is it better.jpg",
+     "activity": "The Two Offers",
+     "label": "“Is it better to drive a fellow-creature to despair than to transgress a mere human law”",
+     "bytes": 21503
+    },
+    {
+     "path": "Week 6/Lesson 4 - Why Reject Both/The Two Offers/07 - Moment 3 - I can set.pdf",
+     "thumb": "thumbs/Week 6/Lesson 4 - Why Reject Both/The Two Offers/07 - Moment 3 - I can set.jpg",
+     "activity": "The Two Offers",
+     "label": "“I can set you your task from hour to hour; stand by you always; help you from moment to moment.”",
+     "bytes": 20835
+    },
+    {
+     "path": "Week 6/Lesson 4 - Why Reject Both/The Two Offers/08 - Moment 4 - merge all.pdf",
+     "thumb": "thumbs/Week 6/Lesson 4 - Why Reject Both/The Two Offers/08 - Moment 4 - merge all.jpg",
+     "activity": "The Two Offers",
+     "label": "“merge all considerations in one purpose”",
+     "bytes": 19177
+    },
+    {
+     "path": "Week 6/Lesson 4 - Why Reject Both/The Two Offers/09 - Moment 5 - Do you think.pdf",
+     "thumb": "thumbs/Week 6/Lesson 4 - Why Reject Both/The Two Offers/09 - Moment 5 - Do you think.jpg",
+     "activity": "The Two Offers",
+     "label": "“Do you think God will be satisfied with half an oblation?”",
+     "bytes": 20409
+    },
+    {
+     "path": "Week 6/Lesson 4 - Why Reject Both/The Two Offers/10 - Moment 6 - I can trust.pdf",
+     "thumb": "thumbs/Week 6/Lesson 4 - Why Reject Both/The Two Offers/10 - Moment 6 - I can trust.jpg",
+     "activity": "The Two Offers",
+     "label": "“I can trust you unreservedly”",
+     "bytes": 18089
+    },
+    {
+     "path": "Week 6/Lesson 4 - Why Reject Both/The Two Offers/11 - Moment 7 - There you shall.pdf",
+     "thumb": "thumbs/Week 6/Lesson 4 - Why Reject Both/The Two Offers/11 - Moment 7 - There you shall.jpg",
+     "activity": "The Two Offers",
+     "label": "“There you shall live a happy, and guarded, and most innocent life.”",
+     "bytes": 20455
+    },
+    {
+     "path": "Week 6/Lesson 4 - Why Reject Both/The Two Offers/12 - Moment 8 - I offer you.pdf",
+     "thumb": "thumbs/Week 6/Lesson 4 - Why Reject Both/The Two Offers/12 - Moment 8 - I offer you.jpg",
+     "activity": "The Two Offers",
+     "label": "“I offer you my hand, my heart, and a share of all my possessions.”",
+     "bytes": 19402
+    },
+    {
+     "path": "Week 6/Lesson 4 - Why Reject Both/What She Holds Onto/01 - Sign - Her freedom and self-respect.pdf",
+     "thumb": "thumbs/Week 6/Lesson 4 - Why Reject Both/What She Holds Onto/01 - Sign - Her freedom and self-respect.jpg",
+     "activity": "What She Holds Onto",
+     "label": "Her freedom and self-respect",
+     "bytes": 18374
+    },
+    {
+     "path": "Week 6/Lesson 4 - Why Reject Both/What She Holds Onto/02 - Sign - Her right to be loved.pdf",
+     "thumb": "thumbs/Week 6/Lesson 4 - Why Reject Both/What She Holds Onto/02 - Sign - Her right to be loved.jpg",
+     "activity": "What She Holds Onto",
+     "label": "Her right to be loved",
+     "bytes": 18504
+    },
+    {
+     "path": "Week 6/Lesson 4 - Why Reject Both/What She Holds Onto/03 - Moment 1 - I cannot marry.pdf",
+     "thumb": "thumbs/Week 6/Lesson 4 - Why Reject Both/What She Holds Onto/03 - Moment 1 - I cannot marry.jpg",
+     "activity": "What She Holds Onto",
+     "label": "“I cannot marry you and become part of you.”",
+     "bytes": 18919
+    },
+    {
+     "path": "Week 6/Lesson 4 - Why Reject Both/What She Holds Onto/04 - Moment 2 - The more solitary.pdf",
+     "thumb": "thumbs/Week 6/Lesson 4 - Why Reject Both/What She Holds Onto/04 - Moment 2 - The more solitary.jpg",
+     "activity": "What She Holds Onto",
+     "label": "“The more solitary, the more friendless, the more unsustained I am, the more I will respect myself.”",
+     "bytes": 20046
+    },
+    {
+     "path": "Week 6/Lesson 4 - Why Reject Both/What She Holds Onto/05 - Moment 3 - I scorn the.pdf",
+     "thumb": "thumbs/Week 6/Lesson 4 - Why Reject Both/What She Holds Onto/05 - Moment 3 - I scorn the.jpg",
+     "activity": "What She Holds Onto",
+     "label": "“I scorn the counterfeit sentiment you offer”",
+     "bytes": 18612
+    },
+    {
+     "path": "Week 6/Lesson 4 - Why Reject Both/What She Holds Onto/06 - Moment 4 - I am no.pdf",
+     "thumb": "thumbs/Week 6/Lesson 4 - Why Reject Both/What She Holds Onto/06 - Moment 4 - I am no.jpg",
+     "activity": "What She Holds Onto",
+     "label": "“I am no bird; and no net ensnares me”",
+     "bytes": 17820
+    }
+   ]
+  },
+  {
+   "page": "studio3-look-sound-and-sources.html",
+   "week": 6,
+   "lesson": 5,
+   "title": "Look, Sound and Sources",
+   "folder": "Week 6/Lesson 5 - Look, Sound and Sources",
+   "combined": {
+    "path": "Week 6/Lesson 5 - Look, Sound and Sources/Lesson 5 - all cards.pdf",
+    "bytes": 27790
+   },
+   "files": [
+    {
+     "path": "Week 6/Lesson 5 - Look, Sound and Sources/Sound/01 - Sign - Voice.pdf",
+     "thumb": "thumbs/Week 6/Lesson 5 - Look, Sound and Sources/Sound/01 - Sign - Voice.jpg",
+     "activity": "Sound",
+     "label": "Voice",
+     "bytes": 16332
+    },
+    {
+     "path": "Week 6/Lesson 5 - Look, Sound and Sources/Sound/02 - Sign - Effects, ambience, silence.pdf",
+     "thumb": "thumbs/Week 6/Lesson 5 - Look, Sound and Sources/Sound/02 - Sign - Effects, ambience, silence.jpg",
+     "activity": "Sound",
+     "label": "Effects, ambience, silence",
+     "bytes": 17757
+    },
+    {
+     "path": "Week 6/Lesson 5 - Look, Sound and Sources/Sound/03 - Sign - Music.pdf",
+     "thumb": "thumbs/Week 6/Lesson 5 - Look, Sound and Sources/Sound/03 - Sign - Music.jpg",
+     "activity": "Sound",
+     "label": "Music",
+     "bytes": 16824
+    },
+    {
+     "path": "Week 6/Lesson 5 - Look, Sound and Sources/Sound/04 - Moment 1 - Jane's voice reading a.pdf",
+     "thumb": "thumbs/Week 6/Lesson 5 - Look, Sound and Sources/Sound/04 - Moment 1 - Jane's voice reading a.jpg",
+     "activity": "Sound",
+     "label": "Jane's voice reading a line",
+     "bytes": 17872
+    },
+    {
+     "path": "Week 6/Lesson 5 - Look, Sound and Sources/Sound/05 - Moment 2 - Rain on the window.pdf",
+     "thumb": "thumbs/Week 6/Lesson 5 - Look, Sound and Sources/Sound/05 - Moment 2 - Rain on the window.jpg",
+     "activity": "Sound",
+     "label": "Rain on the window of the red room",
+     "bytes": 18705
+    },
+    {
+     "path": "Week 6/Lesson 5 - Look, Sound and Sources/Sound/06 - Moment 3 - A slow piano piece.pdf",
+     "thumb": "thumbs/Week 6/Lesson 5 - Look, Sound and Sources/Sound/06 - Moment 3 - A slow piano piece.jpg",
+     "activity": "Sound",
+     "label": "A slow piano piece under the ending",
+     "bytes": 19783
+    },
+    {
+     "path": "Week 6/Lesson 5 - Look, Sound and Sources/Sound/07 - Moment 4 - Nothing at all for.pdf",
+     "thumb": "thumbs/Week 6/Lesson 5 - Look, Sound and Sources/Sound/07 - Moment 4 - Nothing at all for.jpg",
+     "activity": "Sound",
+     "label": "Nothing at all, for three seconds",
+     "bytes": 18184
+    }
+   ]
+  },
+  {
+   "page": "w7-lesson1-ferndean.html",
+   "week": 7,
+   "lesson": 1,
+   "title": "Ferndean",
+   "folder": "Week 7/Lesson 1 - Ferndean",
+   "combined": {
+    "path": "Week 7/Lesson 1 - Ferndean/Lesson 1 - all cards.pdf",
+    "bytes": 156504
+   },
+   "files": [
+    {
+     "path": "Week 7/Lesson 1 - Ferndean/At the Inn/01 - Sign - He knows it first-hand.pdf",
+     "thumb": "thumbs/Week 7/Lesson 1 - Ferndean/At the Inn/01 - Sign - He knows it first-hand.jpg",
+     "activity": "At the Inn",
+     "label": "He knows it first-hand",
+     "bytes": 17048
+    },
+    {
+     "path": "Week 7/Lesson 1 - Ferndean/At the Inn/02 - Sign - He was told it, or he guesses.pdf",
+     "thumb": "thumbs/Week 7/Lesson 1 - Ferndean/At the Inn/02 - Sign - He was told it, or he guesses.jpg",
+     "activity": "At the Inn",
+     "label": "He was told it, or he guesses",
+     "bytes": 17870
+    },
+    {
+     "path": "Week 7/Lesson 1 - Ferndean/At the Inn/03 - Moment 1 - It was a.pdf",
+     "thumb": "thumbs/Week 7/Lesson 1 - Ferndean/At the Inn/03 - Moment 1 - It was a.jpg",
+     "activity": "At the Inn",
+     "label": "“It was a terrible spectacle: I witnessed it myself.”",
+     "bytes": 19689
+    },
+    {
+     "path": "Week 7/Lesson 1 - Ferndean/At the Inn/04 - Moment 2 - Some say it.pdf",
+     "thumb": "thumbs/Week 7/Lesson 1 - Ferndean/At the Inn/04 - Moment 2 - Some say it.jpg",
+     "activity": "At the Inn",
+     "label": "“Some say it was a just judgment on him”",
+     "bytes": 19955
+    },
+    {
+     "path": "Week 7/Lesson 1 - Ferndean/At the Inn/05 - Moment 3 - I witnessed and.pdf",
+     "thumb": "thumbs/Week 7/Lesson 1 - Ferndean/At the Inn/05 - Moment 3 - I witnessed and.jpg",
+     "activity": "At the Inn",
+     "label": "“I witnessed, and several more witnessed, Mr. Rochester ascend through the sky-light on to the roof”",
+     "bytes": 21376
+    },
+    {
+     "path": "Week 7/Lesson 1 - Ferndean/At the Inn/06 - Moment 4 - I never saw.pdf",
+     "thumb": "thumbs/Week 7/Lesson 1 - Ferndean/At the Inn/06 - Moment 4 - I never saw.jpg",
+     "activity": "At the Inn",
+     "label": "“I never saw her myself; but I’ve heard Leah, the house-maid, tell of her.”",
+     "bytes": 20656
+    },
+    {
+     "path": "Week 7/Lesson 1 - Ferndean/At the Inn/07 - Moment 5 - I knew him.pdf",
+     "thumb": "thumbs/Week 7/Lesson 1 - Ferndean/At the Inn/07 - Moment 5 - I knew him.jpg",
+     "activity": "At the Inn",
+     "label": "“I knew him from a boy, you see”",
+     "bytes": 19398
+    },
+    {
+     "path": "Week 7/Lesson 1 - Ferndean/At the Inn/08 - Moment 6 - They guessed ma'am.pdf",
+     "thumb": "thumbs/Week 7/Lesson 1 - Ferndean/At the Inn/08 - Moment 6 - They guessed ma'am.jpg",
+     "activity": "At the Inn",
+     "label": "“They guessed, ma’am: they guessed.”",
+     "bytes": 18945
+    },
+    {
+     "path": "Week 7/Lesson 1 - Ferndean/At the Inn/09 - Moment 7 - before the engines.pdf",
+     "thumb": "thumbs/Week 7/Lesson 1 - Ferndean/At the Inn/09 - Moment 7 - before the engines.jpg",
+     "activity": "At the Inn",
+     "label": "“before the engines arrived from Millcote, the building was one mass of flame”",
+     "bytes": 20546
+    },
+    {
+     "path": "Week 7/Lesson 1 - Ferndean/At the Inn/10 - Moment 8 - many think he.pdf",
+     "thumb": "thumbs/Week 7/Lesson 1 - Ferndean/At the Inn/10 - Moment 8 - many think he.jpg",
+     "activity": "At the Inn",
+     "label": "“many think he had better be dead”",
+     "bytes": 18005
+    },
+    {
+     "path": "Week 7/Lesson 1 - Ferndean/Read/01 - Illustration for Jane Eyre (1897).pdf",
+     "thumb": "thumbs/Week 7/Lesson 1 - Ferndean/Read/01 - Illustration for Jane Eyre (1897).jpg",
+     "activity": "Read",
+     "label": "illustration for Jane Eyre (1897)",
+     "bytes": 135394
+    },
+    {
+     "path": "Week 7/Lesson 1 - Ferndean/Ferndean/01 - Sign - The wood.pdf",
+     "thumb": "thumbs/Week 7/Lesson 1 - Ferndean/Ferndean/01 - Sign - The wood.jpg",
+     "activity": "Ferndean",
+     "label": "The wood",
+     "bytes": 16572
+    },
+    {
+     "path": "Week 7/Lesson 1 - Ferndean/Ferndean/02 - Sign - The front door.pdf",
+     "thumb": "thumbs/Week 7/Lesson 1 - Ferndean/Ferndean/02 - Sign - The front door.jpg",
+     "activity": "Ferndean",
+     "label": "The front door",
+     "bytes": 16604
+    },
+    {
+     "path": "Week 7/Lesson 1 - Ferndean/Ferndean/03 - Sign - The garden.pdf",
+     "thumb": "thumbs/Week 7/Lesson 1 - Ferndean/Ferndean/03 - Sign - The garden.jpg",
+     "activity": "Ferndean",
+     "label": "The garden",
+     "bytes": 16566
+    },
+    {
+     "path": "Week 7/Lesson 1 - Ferndean/Ferndean/04 - Sign - The parlour.pdf",
+     "thumb": "thumbs/Week 7/Lesson 1 - Ferndean/Ferndean/04 - Sign - The parlour.jpg",
+     "activity": "Ferndean",
+     "label": "The parlour",
+     "bytes": 16683
+    },
+    {
+     "path": "Week 7/Lesson 1 - Ferndean/Ferndean/05 - Moment 1 - Iron gates between.pdf",
+     "thumb": "thumbs/Week 7/Lesson 1 - Ferndean/Ferndean/05 - Moment 1 - Iron gates between.jpg",
+     "activity": "Ferndean",
+     "label": "Iron gates between granite pillars showed me where to enter, and passing through them, I found myself at once in the twilight of close-ranked trees.",
+     "bytes": 20426
+    },
+    {
+     "path": "Week 7/Lesson 1 - Ferndean/Ferndean/06 - Moment 2 - The house presented.pdf",
+     "thumb": "thumbs/Week 7/Lesson 1 - Ferndean/Ferndean/06 - Moment 2 - The house presented.jpg",
+     "activity": "Ferndean",
+     "label": "The house presented two pointed gables in its front; the windows were latticed and narrow: the front door was narrow too, one step led up to it.",
+     "bytes": 20147
+    },
+    {
+     "path": "Week 7/Lesson 1 - Ferndean/Ferndean/07 - Moment 3 - Entering a portal.pdf",
+     "thumb": "thumbs/Week 7/Lesson 1 - Ferndean/Ferndean/07 - Moment 3 - Entering a portal.jpg",
+     "activity": "Ferndean",
+     "label": "Entering a portal, fastened only by a latch, I stood amidst a space of enclosed ground, from which the wood swept away in a semicircle.",
+     "bytes": 20786
+    },
+    {
+     "path": "Week 7/Lesson 1 - Ferndean/Ferndean/08 - Moment 4 - He put out.pdf",
+     "thumb": "thumbs/Week 7/Lesson 1 - Ferndean/Ferndean/08 - Moment 4 - He put out.jpg",
+     "activity": "Ferndean",
+     "label": "He put out his hand with a quick gesture, but not seeing where I stood, he did not touch me.",
+     "bytes": 20480
+    }
+   ]
+  },
+  {
+   "page": "w7-lesson2-reader-i-married-him.html",
+   "week": 7,
+   "lesson": 2,
+   "title": "Reader, I Married Him",
+   "folder": "Week 7/Lesson 2 - Reader, I Married Him",
+   "combined": {
+    "path": "Week 7/Lesson 2 - Reader, I Married Him/Lesson 2 - all cards.pdf",
+    "bytes": 164883
+   },
+   "files": [
+    {
+     "path": "Week 7/Lesson 2 - Reader, I Married Him/Two Readings/01 - Sign - A triumph of conscience.pdf",
+     "thumb": "thumbs/Week 7/Lesson 2 - Reader, I Married Him/Two Readings/01 - Sign - A triumph of conscience.jpg",
+     "activity": "Two Readings",
+     "label": "A triumph of conscience",
+     "bytes": 19177
+    },
+    {
+     "path": "Week 7/Lesson 2 - Reader, I Married Him/Two Readings/02 - Sign - A quiet compromise.pdf",
+     "thumb": "thumbs/Week 7/Lesson 2 - Reader, I Married Him/Two Readings/02 - Sign - A quiet compromise.jpg",
+     "activity": "Two Readings",
+     "label": "A quiet compromise",
+     "bytes": 18937
+    },
+    {
+     "path": "Week 7/Lesson 2 - Reader, I Married Him/Two Readings/03 - Moment 1 - I hold myself.pdf",
+     "thumb": "thumbs/Week 7/Lesson 2 - Reader, I Married Him/Two Readings/03 - Moment 1 - I hold myself.jpg",
+     "activity": "Two Readings",
+     "label": "“I hold myself supremely blest”",
+     "bytes": 19376
+    },
+    {
+     "path": "Week 7/Lesson 2 - Reader, I Married Him/Two Readings/04 - Moment 2 - I meant to.pdf",
+     "thumb": "thumbs/Week 7/Lesson 2 - Reader, I Married Him/Two Readings/04 - Moment 2 - I meant to.jpg",
+     "activity": "Two Readings",
+     "label": "“I meant to become her governess once more, but I soon found this impracticable”",
+     "bytes": 20643
+    },
+    {
+     "path": "Week 7/Lesson 2 - Reader, I Married Him/Two Readings/05 - Moment 3 - we are precisely.pdf",
+     "thumb": "thumbs/Week 7/Lesson 2 - Reader, I Married Him/Two Readings/05 - Moment 3 - we are precisely.jpg",
+     "activity": "Two Readings",
+     "label": "“we are precisely suited in character”",
+     "bytes": 19275
+    },
+    {
+     "path": "Week 7/Lesson 2 - Reader, I Married Him/Two Readings/06 - Moment 4 - I was then.pdf",
+     "thumb": "thumbs/Week 7/Lesson 2 - Reader, I Married Him/Two Readings/06 - Moment 4 - I was then.jpg",
+     "activity": "Two Readings",
+     "label": "“I was then his vision, as I am still his right hand”",
+     "bytes": 19677
+    },
+    {
+     "path": "Week 7/Lesson 2 - Reader, I Married Him/Two Readings/07 - Moment 5 - I am my.pdf",
+     "thumb": "thumbs/Week 7/Lesson 2 - Reader, I Married Him/Two Readings/07 - Moment 5 - I am my.jpg",
+     "activity": "Two Readings",
+     "label": "“I am my husband’s life as fully as he is mine”",
+     "bytes": 19308
+    },
+    {
+     "path": "Week 7/Lesson 2 - Reader, I Married Him/Two Readings/08 - Moment 6 - he cannot read.pdf",
+     "thumb": "thumbs/Week 7/Lesson 2 - Reader, I Married Him/Two Readings/08 - Moment 6 - he cannot read.jpg",
+     "activity": "Two Readings",
+     "label": "“he cannot read or write much”",
+     "bytes": 18749
+    },
+    {
+     "path": "Week 7/Lesson 2 - Reader, I Married Him/Read/01 - Illustration for Jane Eyre (1897).pdf",
+     "thumb": "thumbs/Week 7/Lesson 2 - Reader, I Married Him/Read/01 - Illustration for Jane Eyre (1897).jpg",
+     "activity": "Read",
+     "label": "illustration for Jane Eyre (1897)",
+     "bytes": 152228
+    }
+   ]
+  },
+  {
+   "page": "w7-lesson3-writers-desk.html",
+   "week": 7,
+   "lesson": 3,
+   "title": "The Writer's Desk",
+   "folder": "Week 7/Lesson 3 - The Writer's Desk",
+   "combined": {
+    "path": "Week 7/Lesson 3 - The Writer's Desk/Lesson 3 - all cards.pdf",
+    "bytes": 29628
+   },
+   "files": [
+    {
+     "path": "Week 7/Lesson 3 - The Writer's Desk/Match/01 - Sign - The act of making one thing subordinate to another.pdf",
+     "thumb": "thumbs/Week 7/Lesson 3 - The Writer's Desk/Match/01 - Sign - The act of making one thing subordinate to another.jpg",
+     "activity": "Match",
+     "label": "The act of making one thing subordinate to another",
+     "bytes": 18857
+    },
+    {
+     "path": "Week 7/Lesson 3 - The Writer's Desk/Match/02 - Sign - A large destructive fire.pdf",
+     "thumb": "thumbs/Week 7/Lesson 3 - The Writer's Desk/Match/02 - Sign - A large destructive fire.jpg",
+     "activity": "Match",
+     "label": "A large destructive fire",
+     "bytes": 18186
+    },
+    {
+     "path": "Week 7/Lesson 3 - The Writer's Desk/Match/03 - Sign - Went along without protest.pdf",
+     "thumb": "thumbs/Week 7/Lesson 3 - The Writer's Desk/Match/03 - Sign - Went along without protest.jpg",
+     "activity": "Match",
+     "label": "Went along without protest",
+     "bytes": 18137
+    },
+    {
+     "path": "Week 7/Lesson 3 - The Writer's Desk/Match/04 - Sign - Strong and imposing.pdf",
+     "thumb": "thumbs/Week 7/Lesson 3 - The Writer's Desk/Match/04 - Sign - Strong and imposing.jpg",
+     "activity": "Match",
+     "label": "Strong and imposing",
+     "bytes": 18081
+    },
+    {
+     "path": "Week 7/Lesson 3 - The Writer's Desk/Match/05 - Sign - A frank admission.pdf",
+     "thumb": "thumbs/Week 7/Lesson 3 - The Writer's Desk/Match/05 - Sign - A frank admission.jpg",
+     "activity": "Match",
+     "label": "A frank admission",
+     "bytes": 16803
+    },
+    {
+     "path": "Week 7/Lesson 3 - The Writer's Desk/Match/06 - Moment 1 - conflagration.pdf",
+     "thumb": "thumbs/Week 7/Lesson 3 - The Writer's Desk/Match/06 - Moment 1 - conflagration.jpg",
+     "activity": "Match",
+     "label": "conflagration",
+     "bytes": 17682
+    },
+    {
+     "path": "Week 7/Lesson 3 - The Writer's Desk/Match/07 - Moment 2 - avowal.pdf",
+     "thumb": "thumbs/Week 7/Lesson 3 - The Writer's Desk/Match/07 - Moment 2 - avowal.jpg",
+     "activity": "Match",
+     "label": "avowal",
+     "bytes": 16950
+    },
+    {
+     "path": "Week 7/Lesson 3 - The Writer's Desk/Match/08 - Moment 3 - stalwart.pdf",
+     "thumb": "thumbs/Week 7/Lesson 3 - The Writer's Desk/Match/08 - Moment 3 - stalwart.jpg",
+     "activity": "Match",
+     "label": "stalwart",
+     "bytes": 16631
+    },
+    {
+     "path": "Week 7/Lesson 3 - The Writer's Desk/Match/09 - Moment 4 - acquiesced.pdf",
+     "thumb": "thumbs/Week 7/Lesson 3 - The Writer's Desk/Match/09 - Moment 4 - acquiesced.jpg",
+     "activity": "Match",
+     "label": "acquiesced",
+     "bytes": 17654
+    },
+    {
+     "path": "Week 7/Lesson 3 - The Writer's Desk/Match/10 - Moment 5 - subjugation.pdf",
+     "thumb": "thumbs/Week 7/Lesson 3 - The Writer's Desk/Match/10 - Moment 5 - subjugation.jpg",
+     "activity": "Match",
+     "label": "subjugation",
+     "bytes": 17708
+    }
+   ]
+  },
+  {
+   "page": "w7-lesson4-triumph-or-compromise.html",
+   "week": 7,
+   "lesson": 4,
+   "title": "Triumph or Compromise?",
+   "folder": "Week 7/Lesson 4 - Triumph or Compromise",
+   "combined": {
+    "path": "Week 7/Lesson 4 - Triumph or Compromise/Lesson 4 - all cards.pdf",
+    "bytes": 35810
+   },
+   "files": [
+    {
+     "path": "Week 7/Lesson 4 - Triumph or Compromise/The Case/01 - Sign - triumph of conscience.pdf",
+     "thumb": "thumbs/Week 7/Lesson 4 - Triumph or Compromise/The Case/01 - Sign - triumph of conscience.jpg",
+     "activity": "The Case",
+     "label": "triumph of conscience",
+     "bytes": 17894
+    },
+    {
+     "path": "Week 7/Lesson 4 - Triumph or Compromise/The Case/02 - Sign - quiet compromise.pdf",
+     "thumb": "thumbs/Week 7/Lesson 4 - Triumph or Compromise/The Case/02 - Sign - quiet compromise.jpg",
+     "activity": "The Case",
+     "label": "quiet compromise",
+     "bytes": 17648
+    },
+    {
+     "path": "Week 7/Lesson 4 - Triumph or Compromise/The Case/03 - Moment 1 - I hold myself.pdf",
+     "thumb": "thumbs/Week 7/Lesson 4 - Triumph or Compromise/The Case/03 - Moment 1 - I hold myself.jpg",
+     "activity": "The Case",
+     "label": "I hold myself supremely blest",
+     "bytes": 18572
+    },
+    {
+     "path": "Week 7/Lesson 4 - Triumph or Compromise/The Case/04 - Moment 2 - I was then.pdf",
+     "thumb": "thumbs/Week 7/Lesson 4 - Triumph or Compromise/The Case/04 - Moment 2 - I was then.jpg",
+     "activity": "The Case",
+     "label": "I was then his vision, as I am still his right hand",
+     "bytes": 18899
+    },
+    {
+     "path": "Week 7/Lesson 4 - Triumph or Compromise/The Case/05 - Moment 3 - he never will.pdf",
+     "thumb": "thumbs/Week 7/Lesson 4 - Triumph or Compromise/The Case/05 - Moment 3 - he never will.jpg",
+     "activity": "The Case",
+     "label": "he never will marry now",
+     "bytes": 17556
+    },
+    {
+     "path": "Week 7/Lesson 4 - Triumph or Compromise/The Case/06 - Moment 4 - Amen even so.pdf",
+     "thumb": "thumbs/Week 7/Lesson 4 - Triumph or Compromise/The Case/06 - Moment 4 - Amen even so.jpg",
+     "activity": "The Case",
+     "label": "Amen; even so come, Lord Jesus!",
+     "bytes": 17749
+    },
+    {
+     "path": "Week 7/Lesson 4 - Triumph or Compromise/A Life in Five Places/01 - Sign - Gateshead.pdf",
+     "thumb": "thumbs/Week 7/Lesson 4 - Triumph or Compromise/A Life in Five Places/01 - Sign - Gateshead.jpg",
+     "activity": "A Life in Five Places",
+     "label": "Gateshead",
+     "bytes": 17313
+    },
+    {
+     "path": "Week 7/Lesson 4 - Triumph or Compromise/A Life in Five Places/02 - Sign - Lowood.pdf",
+     "thumb": "thumbs/Week 7/Lesson 4 - Triumph or Compromise/A Life in Five Places/02 - Sign - Lowood.jpg",
+     "activity": "A Life in Five Places",
+     "label": "Lowood",
+     "bytes": 16937
+    },
+    {
+     "path": "Week 7/Lesson 4 - Triumph or Compromise/A Life in Five Places/03 - Sign - Thornfield.pdf",
+     "thumb": "thumbs/Week 7/Lesson 4 - Triumph or Compromise/A Life in Five Places/03 - Sign - Thornfield.jpg",
+     "activity": "A Life in Five Places",
+     "label": "Thornfield",
+     "bytes": 17755
+    },
+    {
+     "path": "Week 7/Lesson 4 - Triumph or Compromise/A Life in Five Places/04 - Sign - Moor House.pdf",
+     "thumb": "thumbs/Week 7/Lesson 4 - Triumph or Compromise/A Life in Five Places/04 - Sign - Moor House.jpg",
+     "activity": "A Life in Five Places",
+     "label": "Moor House",
+     "bytes": 17136
+    },
+    {
+     "path": "Week 7/Lesson 4 - Triumph or Compromise/A Life in Five Places/05 - Sign - Ferndean.pdf",
+     "thumb": "thumbs/Week 7/Lesson 4 - Triumph or Compromise/A Life in Five Places/05 - Sign - Ferndean.jpg",
+     "activity": "A Life in Five Places",
+     "label": "Ferndean",
+     "bytes": 16420
+    },
+    {
+     "path": "Week 7/Lesson 4 - Triumph or Compromise/A Life in Five Places/06 - Moment 1 - I am not.pdf",
+     "thumb": "thumbs/Week 7/Lesson 4 - Triumph or Compromise/A Life in Five Places/06 - Moment 1 - I am not.jpg",
+     "activity": "A Life in Five Places",
+     "label": "I am not deceitful: if I were, I should say I loved you",
+     "bytes": 19818
+    },
+    {
+     "path": "Week 7/Lesson 4 - Triumph or Compromise/A Life in Five Places/07 - Moment 2 - grant me at.pdf",
+     "thumb": "thumbs/Week 7/Lesson 4 - Triumph or Compromise/A Life in Five Places/07 - Moment 2 - grant me at.jpg",
+     "activity": "A Life in Five Places",
+     "label": "grant me at least a new servitude!",
+     "bytes": 19116
+    },
+    {
+     "path": "Week 7/Lesson 4 - Triumph or Compromise/A Life in Five Places/08 - Moment 3 - I am no.pdf",
+     "thumb": "thumbs/Week 7/Lesson 4 - Triumph or Compromise/A Life in Five Places/08 - Moment 3 - I am no.jpg",
+     "activity": "A Life in Five Places",
+     "label": "I am no bird; and no net ensnares me; I am a free human being with an independent will",
+     "bytes": 20690
+    },
+    {
+     "path": "Week 7/Lesson 4 - Triumph or Compromise/A Life in Five Places/09 - Moment 4 - I scorn your.pdf",
+     "thumb": "thumbs/Week 7/Lesson 4 - Triumph or Compromise/A Life in Five Places/09 - Moment 4 - I scorn your.jpg",
+     "activity": "A Life in Five Places",
+     "label": "I scorn your idea of love",
+     "bytes": 17850
+    },
+    {
+     "path": "Week 7/Lesson 4 - Triumph or Compromise/A Life in Five Places/10 - Moment 5 - I am my.pdf",
+     "thumb": "thumbs/Week 7/Lesson 4 - Triumph or Compromise/A Life in Five Places/10 - Moment 5 - I am my.jpg",
+     "activity": "A Life in Five Places",
+     "label": "I am my own mistress",
+     "bytes": 17221
+    }
+   ]
+  },
+  {
+   "page": "w8-lesson1-the-workshop.html",
+   "week": 8,
+   "lesson": 1,
+   "title": "The Workshop",
+   "folder": "Week 8/Lesson 1 - The Workshop",
+   "combined": {
+    "path": "Week 8/Lesson 1 - The Workshop/Lesson 1 - all cards.pdf",
+    "bytes": 44497
+   },
+   "files": [
+    {
+     "path": "Week 8/Lesson 1 - The Workshop/Sort the Parts/01 - Sign - Headline.pdf",
+     "thumb": "thumbs/Week 8/Lesson 1 - The Workshop/Sort the Parts/01 - Sign - Headline.jpg",
+     "activity": "Sort the Parts",
+     "label": "Headline",
+     "bytes": 16764
+    },
+    {
+     "path": "Week 8/Lesson 1 - The Workshop/Sort the Parts/02 - Sign - Standfirst.pdf",
+     "thumb": "thumbs/Week 8/Lesson 1 - The Workshop/Sort the Parts/02 - Sign - Standfirst.jpg",
+     "activity": "Sort the Parts",
+     "label": "Standfirst",
+     "bytes": 17101
+    },
+    {
+     "path": "Week 8/Lesson 1 - The Workshop/Sort the Parts/03 - Sign - Lead.pdf",
+     "thumb": "thumbs/Week 8/Lesson 1 - The Workshop/Sort the Parts/03 - Sign - Lead.jpg",
+     "activity": "Sort the Parts",
+     "label": "Lead",
+     "bytes": 16294
+    },
+    {
+     "path": "Week 8/Lesson 1 - The Workshop/Sort the Parts/04 - Sign - Section heading.pdf",
+     "thumb": "thumbs/Week 8/Lesson 1 - The Workshop/Sort the Parts/04 - Sign - Section heading.jpg",
+     "activity": "Sort the Parts",
+     "label": "Section heading",
+     "bytes": 17904
+    },
+    {
+     "path": "Week 8/Lesson 1 - The Workshop/Sort the Parts/05 - Sign - Pull-quote.pdf",
+     "thumb": "thumbs/Week 8/Lesson 1 - The Workshop/Sort the Parts/05 - Sign - Pull-quote.jpg",
+     "activity": "Sort the Parts",
+     "label": "Pull-quote",
+     "bytes": 17239
+    },
+    {
+     "path": "Week 8/Lesson 1 - The Workshop/Sort the Parts/06 - Sign - Sidebar.pdf",
+     "thumb": "thumbs/Week 8/Lesson 1 - The Workshop/Sort the Parts/06 - Sign - Sidebar.jpg",
+     "activity": "Sort the Parts",
+     "label": "Sidebar",
+     "bytes": 16937
+    },
+    {
+     "path": "Week 8/Lesson 1 - The Workshop/Sort the Parts/07 - Sign - Source list.pdf",
+     "thumb": "thumbs/Week 8/Lesson 1 - The Workshop/Sort the Parts/07 - Sign - Source list.jpg",
+     "activity": "Sort the Parts",
+     "label": "Source list",
+     "bytes": 17295
+    },
+    {
+     "path": "Week 8/Lesson 1 - The Workshop/Sort the Parts/08 - Moment 1 - Why the Town.pdf",
+     "thumb": "thumbs/Week 8/Lesson 1 - The Workshop/Sort the Parts/08 - Moment 1 - Why the Town.jpg",
+     "activity": "Sort the Parts",
+     "label": "Why the Town Keeps Painting It",
+     "bytes": 18561
+    },
+    {
+     "path": "Week 8/Lesson 1 - The Workshop/Sort the Parts/09 - Moment 2 - How a payphone.pdf",
+     "thumb": "thumbs/Week 8/Lesson 1 - The Workshop/Sort the Parts/09 - Moment 2 - How a payphone.jpg",
+     "activity": "Sort the Parts",
+     "label": "How a payphone worked: a caller lifted the receiver, put in coins, and dialed.",
+     "bytes": 19899
+    },
+    {
+     "path": "Week 8/Lesson 1 - The Workshop/Sort the Parts/10 - Moment 3 - It is the.pdf",
+     "thumb": "thumbs/Week 8/Lesson 1 - The Workshop/Sort the Parts/10 - Moment 3 - It is the.jpg",
+     "activity": "Sort the Parts",
+     "label": "“It is the one thing here that never changed.” Dele Okafor, shopkeeper",
+     "bytes": 20286
+    },
+    {
+     "path": "Week 8/Lesson 1 - The Workshop/Sort the Parts/11 - Moment 4 - The Last Red.pdf",
+     "thumb": "thumbs/Week 8/Lesson 1 - The Workshop/Sort the Parts/11 - Moment 4 - The Last Red.jpg",
+     "activity": "Sort the Parts",
+     "label": "The Last Red Telephone Box in Marlow Green",
+     "bytes": 19638
+    },
+    {
+     "path": "Week 8/Lesson 1 - The Workshop/Sort the Parts/12 - Moment 5 - Okafor Dele.pdf",
+     "thumb": "thumbs/Week 8/Lesson 1 - The Workshop/Sort the Parts/12 - Moment 5 - Okafor Dele.jpg",
+     "activity": "Sort the Parts",
+     "label": "Okafor, Dele. Interview with the author. 9 Nov. 2024.",
+     "bytes": 20115
+    },
+    {
+     "path": "Week 8/Lesson 1 - The Workshop/Sort the Parts/13 - Moment 6 - It has not.pdf",
+     "thumb": "thumbs/Week 8/Lesson 1 - The Workshop/Sort the Parts/13 - Moment 6 - It has not.jpg",
+     "activity": "Sort the Parts",
+     "label": "It has not carried a call in years, and the town will not let it go.",
+     "bytes": 18896
+    },
+    {
+     "path": "Week 8/Lesson 1 - The Workshop/Sort the Parts/14 - Moment 7 - Every winter someone.pdf",
+     "thumb": "thumbs/Week 8/Lesson 1 - The Workshop/Sort the Parts/14 - Moment 7 - Every winter someone.jpg",
+     "activity": "Sort the Parts",
+     "label": "Every winter, someone in Marlow Green climbs a ladder with a pot of red paint, though nobody has made a call from the box in years.",
+     "bytes": 21398
+    },
+    {
+     "path": "Week 8/Lesson 1 - The Workshop/Four Rooms at Thornfield/01 - Sign - Jane's room.pdf",
+     "thumb": "thumbs/Week 8/Lesson 1 - The Workshop/Four Rooms at Thornfield/01 - Sign - Jane's room.jpg",
+     "activity": "Four Rooms at Thornfield",
+     "label": "Jane’s room",
+     "bytes": 18265
+    },
+    {
+     "path": "Week 8/Lesson 1 - The Workshop/Four Rooms at Thornfield/02 - Sign - The room on the third storey.pdf",
+     "thumb": "thumbs/Week 8/Lesson 1 - The Workshop/Four Rooms at Thornfield/02 - Sign - The room on the third storey.jpg",
+     "activity": "Four Rooms at Thornfield",
+     "label": "The room on the third storey",
+     "bytes": 19270
+    },
+    {
+     "path": "Week 8/Lesson 1 - The Workshop/Four Rooms at Thornfield/03 - Sign - The drawing-room fire.pdf",
+     "thumb": "thumbs/Week 8/Lesson 1 - The Workshop/Four Rooms at Thornfield/03 - Sign - The drawing-room fire.jpg",
+     "activity": "Four Rooms at Thornfield",
+     "label": "The drawing-room fire",
+     "bytes": 20461
+    },
+    {
+     "path": "Week 8/Lesson 1 - The Workshop/Four Rooms at Thornfield/04 - Sign - The library fire.pdf",
+     "thumb": "thumbs/Week 8/Lesson 1 - The Workshop/Four Rooms at Thornfield/04 - Sign - The library fire.jpg",
+     "activity": "Four Rooms at Thornfield",
+     "label": "The library fire",
+     "bytes": 18993
+    },
+    {
+     "path": "Week 8/Lesson 1 - The Workshop/Four Rooms at Thornfield/05 - Moment 1 - I thought that.pdf",
+     "thumb": "thumbs/Week 8/Lesson 1 - The Workshop/Four Rooms at Thornfield/05 - Moment 1 - I thought that.jpg",
+     "activity": "Four Rooms at Thornfield",
+     "label": "I thought that a fairer era of life was beginning for me, one that was to have its flowers and pleasures, as well as its thorns and toils.",
+     "bytes": 20517
+    },
+    {
+     "path": "Week 8/Lesson 1 - The Workshop/Four Rooms at Thornfield/06 - Moment 2 - Here then I.pdf",
+     "thumb": "thumbs/Week 8/Lesson 1 - The Workshop/Four Rooms at Thornfield/06 - Moment 2 - Here then I.jpg",
+     "activity": "Four Rooms at Thornfield",
+     "label": "Here then I was in the third storey, fastened into one of its mystic cells; night around me",
+     "bytes": 20475
+    },
+    {
+     "path": "Week 8/Lesson 1 - The Workshop/Four Rooms at Thornfield/07 - Moment 3 - I noticed her.pdf",
+     "thumb": "thumbs/Week 8/Lesson 1 - The Workshop/Four Rooms at Thornfield/07 - Moment 3 - I noticed her.jpg",
+     "activity": "Four Rooms at Thornfield",
+     "label": "I noticed her; I am a judge of physiognomy, and in hers I see all the faults of her class.",
+     "bytes": 20505
+    },
+    {
+     "path": "Week 8/Lesson 1 - The Workshop/Four Rooms at Thornfield/08 - Moment 4 - he learned from.pdf",
+     "thumb": "thumbs/Week 8/Lesson 1 - The Workshop/Four Rooms at Thornfield/08 - Moment 4 - he learned from.jpg",
+     "activity": "Four Rooms at Thornfield",
+     "label": "he learned from him that he could and would give the latter a fortune of thirty thousand pounds: that sufficed.",
+     "bytes": 20155
+    }
+   ]
+  },
+  {
+   "page": "w8-lesson2-the-draft.html",
+   "week": 8,
+   "lesson": 2,
+   "title": "The Draft",
+   "folder": "Week 8/Lesson 2 - The Draft",
+   "combined": {
+    "path": "Week 8/Lesson 2 - The Draft/Lesson 2 - all cards.pdf",
+    "bytes": 28771
+   },
+   "files": [
+    {
+     "path": "Week 8/Lesson 2 - The Draft/Fix the Sentence/01 - Sign - Define the term where it first appears.pdf",
+     "thumb": "thumbs/Week 8/Lesson 2 - The Draft/Fix the Sentence/01 - Sign - Define the term where it first appears.jpg",
+     "activity": "Fix the Sentence",
+     "label": "Define the term where it first appears",
+     "bytes": 19290
+    },
+    {
+     "path": "Week 8/Lesson 2 - The Draft/Fix the Sentence/02 - Sign - Cut the frame and state the claim.pdf",
+     "thumb": "thumbs/Week 8/Lesson 2 - The Draft/Fix the Sentence/02 - Sign - Cut the frame and state the claim.jpg",
+     "activity": "Fix the Sentence",
+     "label": "Cut the frame and state the claim",
+     "bytes": 19271
+    },
+    {
+     "path": "Week 8/Lesson 2 - The Draft/Fix the Sentence/03 - Sign - Say what happened before you use it.pdf",
+     "thumb": "thumbs/Week 8/Lesson 2 - The Draft/Fix the Sentence/03 - Sign - Say what happened before you use it.jpg",
+     "activity": "Fix the Sentence",
+     "label": "Say what happened before you use it",
+     "bytes": 19572
+    },
+    {
+     "path": "Week 8/Lesson 2 - The Draft/Fix the Sentence/04 - Moment 1 - As we saw.pdf",
+     "thumb": "thumbs/Week 8/Lesson 2 - The Draft/Fix the Sentence/04 - Moment 1 - As we saw.jpg",
+     "activity": "Fix the Sentence",
+     "label": "As we saw with Blanche Ingram’s comments, governesses had it rough.",
+     "bytes": 21138
+    },
+    {
+     "path": "Week 8/Lesson 2 - The Draft/Fix the Sentence/05 - Moment 2 - Bront employs the.pdf",
+     "thumb": "thumbs/Week 8/Lesson 2 - The Draft/Fix the Sentence/05 - Moment 2 - Bront employs the.jpg",
+     "activity": "Fix the Sentence",
+     "label": "Brontë employs the Bildungsroman structure throughout the novel.",
+     "bytes": 20206
+    },
+    {
+     "path": "Week 8/Lesson 2 - The Draft/Fix the Sentence/06 - Moment 3 - This essay will.pdf",
+     "thumb": "thumbs/Week 8/Lesson 2 - The Draft/Fix the Sentence/06 - Moment 3 - This essay will.jpg",
+     "activity": "Fix the Sentence",
+     "label": "This essay will demonstrate that Jane Eyre subverts Victorian expectations of the governess.",
+     "bytes": 21353
+    }
+   ]
+  },
+  {
+   "page": "w9-lesson1-going-to-press.html",
+   "week": 9,
+   "lesson": 1,
+   "title": "Going to Press",
+   "folder": "Week 9/Lesson 1 - Going to Press",
+   "combined": {
+    "path": "Week 9/Lesson 1 - Going to Press/Lesson 1 - all cards.pdf",
+    "bytes": 43453
+   },
+   "files": [
+    {
+     "path": "Week 9/Lesson 1 - Going to Press/The Passes in Order/01 - Sign - First.pdf",
+     "thumb": "thumbs/Week 9/Lesson 1 - Going to Press/The Passes in Order/01 - Sign - First.jpg",
+     "activity": "The Passes in Order",
+     "label": "First",
+     "bytes": 17464
+    },
+    {
+     "path": "Week 9/Lesson 1 - Going to Press/The Passes in Order/02 - Sign - Second.pdf",
+     "thumb": "thumbs/Week 9/Lesson 1 - Going to Press/The Passes in Order/02 - Sign - Second.jpg",
+     "activity": "The Passes in Order",
+     "label": "Second",
+     "bytes": 17376
+    },
+    {
+     "path": "Week 9/Lesson 1 - Going to Press/The Passes in Order/03 - Sign - Third.pdf",
+     "thumb": "thumbs/Week 9/Lesson 1 - Going to Press/The Passes in Order/03 - Sign - Third.jpg",
+     "activity": "The Passes in Order",
+     "label": "Third",
+     "bytes": 17625
+    },
+    {
+     "path": "Week 9/Lesson 1 - Going to Press/The Passes in Order/04 - Sign - Last.pdf",
+     "thumb": "thumbs/Week 9/Lesson 1 - Going to Press/The Passes in Order/04 - Sign - Last.jpg",
+     "activity": "The Passes in Order",
+     "label": "Last",
+     "bytes": 16911
+    },
+    {
+     "path": "Week 9/Lesson 1 - Going to Press/The Passes in Order/05 - Moment 1 - Sharpen the lead.pdf",
+     "thumb": "thumbs/Week 9/Lesson 1 - Going to Press/The Passes in Order/05 - Moment 1 - Sharpen the lead.jpg",
+     "activity": "The Passes in Order",
+     "label": "Sharpen the lead and one section",
+     "bytes": 17902
+    },
+    {
+     "path": "Week 9/Lesson 1 - Going to Press/The Passes in Order/06 - Moment 2 - Cut every sentence.pdf",
+     "thumb": "thumbs/Week 9/Lesson 1 - Going to Press/The Passes in Order/06 - Moment 2 - Cut every sentence.jpg",
+     "activity": "The Passes in Order",
+     "label": "Cut every sentence that fails the stranger test or strays from its section",
+     "bytes": 19226
+    },
+    {
+     "path": "Week 9/Lesson 1 - Going to Press/The Passes in Order/07 - Moment 3 - Proofread and check.pdf",
+     "thumb": "thumbs/Week 9/Lesson 1 - Going to Press/The Passes in Order/07 - Moment 3 - Proofread and check.jpg",
+     "activity": "The Passes in Order",
+     "label": "Proofread and check every quotation and citation",
+     "bytes": 18908
+    },
+    {
+     "path": "Week 9/Lesson 1 - Going to Press/The Passes in Order/08 - Moment 4 - Reorder the sections.pdf",
+     "thumb": "thumbs/Week 9/Lesson 1 - Going to Press/The Passes in Order/08 - Moment 4 - Reorder the sections.jpg",
+     "activity": "The Passes in Order",
+     "label": "Reorder the sections so each idea comes before the reader needs it",
+     "bytes": 18404
+    },
+    {
+     "path": "Week 9/Lesson 1 - Going to Press/Can You Use It/01 - Sign - Use it and caption it.pdf",
+     "thumb": "thumbs/Week 9/Lesson 1 - Going to Press/Can You Use It/01 - Sign - Use it and caption it.jpg",
+     "activity": "Can You Use It?",
+     "label": "Use it and caption it",
+     "bytes": 18420
+    },
+    {
+     "path": "Week 9/Lesson 1 - Going to Press/Can You Use It/02 - Sign - Read the license first.pdf",
+     "thumb": "thumbs/Week 9/Lesson 1 - Going to Press/Can You Use It/02 - Sign - Read the license first.jpg",
+     "activity": "Can You Use It?",
+     "label": "Read the license first",
+     "bytes": 19121
+    },
+    {
+     "path": "Week 9/Lesson 1 - Going to Press/Can You Use It/03 - Sign - Do not use it.pdf",
+     "thumb": "thumbs/Week 9/Lesson 1 - Going to Press/Can You Use It/03 - Sign - Do not use it.jpg",
+     "activity": "Can You Use It?",
+     "label": "Do not use it",
+     "bytes": 18039
+    },
+    {
+     "path": "Week 9/Lesson 1 - Going to Press/Can You Use It/04 - Moment 1 - A file page.pdf",
+     "thumb": "thumbs/Week 9/Lesson 1 - Going to Press/Can You Use It/04 - Moment 1 - A file page.jpg",
+     "activity": "Can You Use It?",
+     "label": "A file page states Public domain and names an artist and a date before 1900.",
+     "bytes": 20013
+    },
+    {
+     "path": "Week 9/Lesson 1 - Going to Press/Can You Use It/05 - Moment 2 - A picture turns.pdf",
+     "thumb": "thumbs/Week 9/Lesson 1 - Going to Press/Can You Use It/05 - Moment 2 - A picture turns.jpg",
+     "activity": "Can You Use It?",
+     "label": "A picture turns up in a search result with no page that says where it came from.",
+     "bytes": 19925
+    },
+    {
+     "path": "Week 9/Lesson 1 - Going to Press/Can You Use It/06 - Moment 3 - A stock site.pdf",
+     "thumb": "thumbs/Week 9/Lesson 1 - Going to Press/Can You Use It/06 - Moment 3 - A stock site.jpg",
+     "activity": "Can You Use It?",
+     "label": "A stock site asks you to sign up and agree to a license you have not read.",
+     "bytes": 19463
+    },
+    {
+     "path": "Week 9/Lesson 1 - Going to Press/Can You Use It/07 - Moment 4 - A modern illustrated.pdf",
+     "thumb": "thumbs/Week 9/Lesson 1 - Going to Press/Can You Use It/07 - Moment 4 - A modern illustrated.jpg",
+     "activity": "Can You Use It?",
+     "label": "A modern illustrated cover of the novel looks perfect for your page.",
+     "bytes": 19767
+    },
+    {
+     "path": "Week 9/Lesson 1 - Going to Press/Jane's Pictures/01 - Sign - Mr. Rochester's sofa.pdf",
+     "thumb": "thumbs/Week 9/Lesson 1 - Going to Press/Jane's Pictures/01 - Sign - Mr. Rochester's sofa.jpg",
+     "activity": "Jane’s Pictures",
+     "label": "Mr. Rochester’s sofa",
+     "bytes": 18240
+    },
+    {
+     "path": "Week 9/Lesson 1 - Going to Press/Jane's Pictures/02 - Sign - The second picture.pdf",
+     "thumb": "thumbs/Week 9/Lesson 1 - Going to Press/Jane's Pictures/02 - Sign - The second picture.jpg",
+     "activity": "Jane’s Pictures",
+     "label": "The second picture",
+     "bytes": 18936
+    },
+    {
+     "path": "Week 9/Lesson 1 - Going to Press/Jane's Pictures/03 - Sign - The looking-glass.pdf",
+     "thumb": "thumbs/Week 9/Lesson 1 - Going to Press/Jane's Pictures/03 - Sign - The looking-glass.jpg",
+     "activity": "Jane’s Pictures",
+     "label": "The looking-glass",
+     "bytes": 18066
+    },
+    {
+     "path": "Week 9/Lesson 1 - Going to Press/Jane's Pictures/04 - Sign - Jane's drawing-table.pdf",
+     "thumb": "thumbs/Week 9/Lesson 1 - Going to Press/Jane's Pictures/04 - Sign - Jane's drawing-table.jpg",
+     "activity": "Jane’s Pictures",
+     "label": "Jane’s drawing-table",
+     "bytes": 19232
+    },
+    {
+     "path": "Week 9/Lesson 1 - Going to Press/Jane's Pictures/05 - Moment 1 - I perceive those.pdf",
+     "thumb": "thumbs/Week 9/Lesson 1 - Going to Press/Jane's Pictures/05 - Moment 1 - I perceive those.jpg",
+     "activity": "Jane’s Pictures",
+     "label": "I perceive those pictures were done by one hand: was that hand yours?",
+     "bytes": 19463
+    },
+    {
+     "path": "Week 9/Lesson 1 - Going to Press/Jane's Pictures/06 - Moment 2 - rising into the.pdf",
+     "thumb": "thumbs/Week 9/Lesson 1 - Going to Press/Jane's Pictures/06 - Moment 2 - rising into the.jpg",
+     "activity": "Jane’s Pictures",
+     "label": "rising into the sky was a woman’s shape to the bust, portrayed in tints as dusk and soft as I could combine.",
+     "bytes": 20872
+    },
+    {
+     "path": "Week 9/Lesson 1 - Going to Press/Jane's Pictures/07 - Moment 3 - write under it.pdf",
+     "thumb": "thumbs/Week 9/Lesson 1 - Going to Press/Jane's Pictures/07 - Moment 3 - write under it.jpg",
+     "activity": "Jane’s Pictures",
+     "label": "write under it, ‘Portrait of a Governess, disconnected, poor, and plain.’",
+     "bytes": 20229
+    },
+    {
+     "path": "Week 9/Lesson 1 - Going to Press/Jane's Pictures/08 - Moment 4 - call it 'Blanche.pdf",
+     "thumb": "thumbs/Week 9/Lesson 1 - Going to Press/Jane's Pictures/08 - Moment 4 - call it 'Blanche.jpg",
+     "activity": "Jane’s Pictures",
+     "label": "call it ‘Blanche, an accomplished lady of rank.’",
+     "bytes": 19185
+    }
+   ]
+  }
+ ]
+}
