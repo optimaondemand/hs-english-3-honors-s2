@@ -1,0 +1,2957 @@
+{
+ "module": "Fahrenheit 451",
+ "look": {
+  "accent": "#B8430E",
+  "paper": "#FBFAF7",
+  "ink": "#24211F",
+  "muted": "#4F4A45"
+ },
+ "lessons": [
+  {
+   "page": "w1-lesson1-the-fireman-and-the-president.html",
+   "title": "The Fireman and the President",
+   "ftitle": "The Fireman and",
+   "week": 1,
+   "lesson": 1,
+   "activities": [
+    {
+     "name": "Pictures",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "Eisenhower, 1956",
+       "credit": "Eisenhower, 1956. National Park Service, Eisenhower Presidential Library.",
+       "alt": "A black-and-white photograph of President Dwight D. Eisenhower seated at his desk, with a mantel clock behind him",
+       "short": "Eisenhower"
+      }
+     ],
+     "verify": [],
+     "folder": "Pictures"
+    },
+    {
+     "name": "How the President Argues",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "“We have not had the courage to uproot these things, although we know they are wrong.”",
+       "short": "We have not",
+       "cite": "(Eisenhower, Remarks at Dartmouth)"
+      },
+      {
+       "type": "moment",
+       "text": "“We love to do them, and our hearts swell with pride”",
+       "short": "We love to",
+       "cite": "(Eisenhower, Remarks at Dartmouth)"
+      },
+      {
+       "type": "moment",
+       "text": "“Don’t think you are going to conceal faults by concealing evidence that they ever existed.”",
+       "short": "Don’t think",
+       "cite": "(Eisenhower, Remarks at Dartmouth)"
+      },
+      {
+       "type": "moment",
+       "text": "“But it is not yet done. You must add to it.”",
+       "short": "But it is",
+       "cite": "(Eisenhower, Remarks at Dartmouth)"
+      },
+      {
+       "type": "moment",
+       "text": "“We have the disgrace of racial discrimination”",
+       "short": "We have the",
+       "cite": "(Eisenhower, Remarks at Dartmouth)"
+      },
+      {
+       "type": "moment",
+       "text": "“How will we defeat communism unless we know what it is”",
+       "short": "How will we",
+       "cite": "(Eisenhower, Remarks at Dartmouth)"
+      },
+      {
+       "type": "moment",
+       "text": "“And we with our standards, the standards given us at places like Dartmouth, we know they are wrong.”",
+       "short": "And we with",
+       "cite": "(Eisenhower, Remarks at Dartmouth)"
+      },
+      {
+       "type": "moment",
+       "text": "“those who went before you worked to give to us today, standing here, this pride”",
+       "short": "those who",
+       "cite": "(Eisenhower, Remarks at Dartmouth)"
+      }
+     ],
+     "folder": "How the President Argues"
+    }
+   ]
+  },
+  {
+   "page": "w1-lesson2-play-the-man.html",
+   "title": "Play the Man",
+   "ftitle": "Play the Man",
+   "week": 1,
+   "lesson": 2,
+   "activities": [
+    {
+     "name": "Pictures",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "Martyrs’ Memorial, Oxford, 1907",
+       "credit": "Martyrs’ Memorial, Oxford, 1907. Underwood & Underwood. Library of Congress.",
+       "alt": "A tall stone memorial spire on a street in Oxford, photographed in 1907",
+       "short": "Martyrs’"
+      }
+     ],
+     "verify": [],
+     "folder": "Pictures"
+    },
+    {
+     "name": "Two Kinds of Fire",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "Lit so that people can see",
+       "short": "Lit so that"
+      },
+      {
+       "type": "moment",
+       "text": "Lit to be rid of something",
+       "short": "Lit to be"
+      },
+      {
+       "type": "moment",
+       "text": "Passed from one wick to another",
+       "short": "Passed from"
+      },
+      {
+       "type": "moment",
+       "text": "Leaves ash where a thing stood",
+       "short": "Leaves ash"
+      },
+      {
+       "type": "moment",
+       "text": "Kept burning on purpose, hour after hour",
+       "short": "Kept burning"
+      },
+      {
+       "type": "moment",
+       "text": "Grows as long as it is fed",
+       "short": "Grows as"
+      }
+     ],
+     "folder": "Two Kinds of Fire"
+    },
+    {
+     "name": "Who Stands Where",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "“Dr. Smith then preached a short sermon against the martyrs”",
+       "short": "Dr Smith",
+       "cite": "(Foxe, Book of Martyrs)"
+      },
+      {
+       "type": "moment",
+       "text": "“stood venerable and erect, fearless of death”",
+       "short": "stood",
+       "cite": "(Foxe, Book of Martyrs)"
+      },
+      {
+       "type": "moment",
+       "text": "“the populace were anxious to get even a fragment of his garments”",
+       "short": "the populace",
+       "cite": "(Foxe, Book of Martyrs)"
+      },
+      {
+       "type": "moment",
+       "text": "“were prevented by Dr. Marshal, the vice-chancellor”",
+       "short": "were",
+       "cite": "(Foxe, Book of Martyrs)"
+      },
+      {
+       "type": "moment",
+       "text": "“called his supper a marriage feast”",
+       "short": "called his",
+       "cite": "(Foxe, Book of Martyrs)"
+      },
+      {
+       "type": "moment",
+       "text": "“Every eye shed tears”",
+       "short": "Every eye",
+       "cite": "(Foxe, Book of Martyrs)"
+      },
+      {
+       "type": "moment",
+       "text": "“gave them to his brother-in-law, Mr. Shipside”",
+       "short": "gave them to",
+       "cite": "(Foxe, Book of Martyrs)"
+      }
+     ],
+     "folder": "Who Stands Where"
+    },
+    {
+     "name": "One Candle, Three Parts",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "“as, I trust,”",
+       "short": "as I trust",
+       "cite": "(Foxe, Book of Martyrs)"
+      },
+      {
+       "type": "moment",
+       "text": "“light up such a candle in England”",
+       "short": "light up",
+       "cite": "(Foxe, Book of Martyrs)"
+      },
+      {
+       "type": "moment",
+       "text": "“Be of good cheer, Ridley”",
+       "short": "Be of good",
+       "cite": "(Foxe, Book of Martyrs)"
+      },
+      {
+       "type": "moment",
+       "text": "“will never be put out”",
+       "short": "will never",
+       "cite": "(Foxe, Book of Martyrs)"
+      },
+      {
+       "type": "moment",
+       "text": "“by God’s grace”",
+       "short": "by God’s",
+       "cite": "(Foxe, Book of Martyrs)"
+      },
+      {
+       "type": "moment",
+       "text": "“and play the man”",
+       "short": "and play the",
+       "cite": "(Foxe, Book of Martyrs)"
+      }
+     ],
+     "folder": "One Candle Three Parts"
+    }
+   ]
+  },
+  {
+   "page": "w1-lesson3-writers-desk.html",
+   "title": "The Writer's Desk",
+   "ftitle": "The Writer's Desk",
+   "week": 1,
+   "lesson": 3,
+   "activities": [
+    {
+     "name": "Pictures",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "Eisenhower’s desk, 1956",
+       "credit": "Eisenhower’s desk, 1956. National Park Service, Eisenhower Presidential Library.",
+       "alt": "A black-and-white photograph of a desk with papers, a pair of glasses and a pen",
+       "short": "Eisenhower’s"
+      }
+     ],
+     "verify": [],
+     "folder": "Pictures"
+    },
+    {
+     "name": "Word Study",
+     "cards": [
+      {
+       "type": "word",
+       "label": "censorship",
+       "pos": "noun",
+       "text": "The act, process, or practice of censoring.",
+       "short": "censorship"
+      },
+      {
+       "type": "word",
+       "label": "albeit",
+       "pos": "conjunction",
+       "text": "Even though; although; notwithstanding.",
+       "short": "albeit"
+      },
+      {
+       "type": "word",
+       "label": "allegiance",
+       "pos": "noun",
+       "text": "Loyalty or the obligation of loyalty, as to a nation, sovereign, or cause.",
+       "short": "allegiance"
+      },
+      {
+       "type": "word",
+       "label": "nether",
+       "pos": "adjective",
+       "text": "Located beneath or below; lower or under.",
+       "short": "nether"
+      },
+      {
+       "type": "word",
+       "label": "facetious",
+       "pos": "adjective",
+       "text": "Playfully jocular; humorous.",
+       "short": "facetious"
+      },
+      {
+       "type": "word",
+       "label": "disputation",
+       "pos": "noun",
+       "text": "The act of disputing; debate. An academic exercise consisting of a formal debate.",
+       "short": "disputation"
+      },
+      {
+       "type": "word",
+       "label": "populace",
+       "pos": "noun",
+       "text": "The general public; the masses.",
+       "short": "populace"
+      },
+      {
+       "type": "word",
+       "label": "fervently",
+       "pos": "adverb",
+       "text": "With great emotion or zeal; ardently.",
+       "short": "fervently"
+      },
+      {
+       "type": "word",
+       "label": "advocate",
+       "pos": "verb",
+       "text": "To speak, plead, or argue in favor of.",
+       "short": "advocate"
+      },
+      {
+       "type": "word",
+       "label": "piety",
+       "pos": "noun",
+       "text": "The state or quality of being pious, especially religious devotion and reverence.",
+       "short": "piety"
+      },
+      {
+       "type": "word",
+       "label": "alma mater",
+       "pos": "noun",
+       "text": "The school, college, or university that one has attended.",
+       "short": "alma mater"
+      }
+     ],
+     "folder": "Words"
+    },
+    {
+     "name": "Whole or Piece",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Keep as written"
+      },
+      {
+       "type": "sign",
+       "label": "Send back"
+      },
+      {
+       "type": "moment",
+       "text": "The siren stopped. Silence. Then every dog on the street began.",
+       "short": "The siren"
+      },
+      {
+       "type": "moment",
+       "text": "I was late to practice. Because the bus.",
+       "short": "I was late"
+      },
+      {
+       "type": "moment",
+       "text": "She checked the lock twice. Then a third time.",
+       "short": "She checked"
+      },
+      {
+       "type": "moment",
+       "text": "The report gives three causes. Such as weather, cost and.",
+       "short": "The report"
+      },
+      {
+       "type": "moment",
+       "text": "He promised to call. Not a word all week.",
+       "short": "He promised"
+      },
+      {
+       "type": "moment",
+       "text": "When the committee finally met in March. They voted.",
+       "short": "When the"
+      }
+     ],
+     "folder": "Whole or Piece"
+    }
+   ]
+  },
+  {
+   "page": "w1-lesson4-a-library-by-candlelight.html",
+   "title": "A Library by Candlelight",
+   "ftitle": "A Library by",
+   "week": 1,
+   "lesson": 4,
+   "activities": [
+    {
+     "name": "A Library by Candlelight",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The shelves"
+      },
+      {
+       "type": "sign",
+       "label": "The reading-stand"
+      },
+      {
+       "type": "sign",
+       "label": "The hearth"
+      },
+      {
+       "type": "sign",
+       "label": "The candle"
+      },
+      {
+       "type": "passage",
+       "place": "The shelves",
+       "paras": [
+        "Don't be afraid to go in your library and read every book, as long as that document does not offend our own ideas of decency. That should be the only censorship."
+       ],
+       "cite": "Remarks at the Dartmouth College Commencement Exercises",
+       "short": "Shelves"
+      },
+      {
+       "type": "passage",
+       "place": "The reading-stand",
+       "paras": [
+        "Dr. Smith then preached a short sermon against the martyrs, who would have answered him, but were prevented by Dr. Marshal, the vice-chancellor."
+       ],
+       "cite": "Bishop Ridley and Bishop Latimer",
+       "short": "Stand"
+      },
+      {
+       "type": "passage",
+       "place": "The hearth",
+       "paras": [
+        "Don't join the book burners. Don't think you are going to conceal faults by concealing evidence that they ever existed."
+       ],
+       "cite": "Remarks at the Dartmouth College Commencement Exercises",
+       "short": "Hearth"
+      },
+      {
+       "type": "passage",
+       "place": "The candle",
+       "paras": [
+        "Be of good cheer, Ridley; and play the man. We shall this day, by God's grace, light up such a candle in England, as, I trust, will never be put out."
+       ],
+       "cite": "Bishop Ridley and Bishop Latimer",
+       "short": "Candle"
+      }
+     ],
+     "folder": "Walk"
+    }
+   ]
+  },
+  {
+   "page": "w2-lesson1-the-rule-book-and-the-founder.html",
+   "title": "The Rule Book and the Founder",
+   "ftitle": "The Rule Book and",
+   "week": 2,
+   "lesson": 1,
+   "activities": [
+    {
+     "name": "Pictures",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "The Library Company of Philadelphia, Locust Street, between 1880 and 1890",
+       "credit": "The Library Company of Philadelphia, Locust Street, between 1880 and 1890. Library of Congress, Prints and Photographs Division.",
+       "alt": "A black-and-white photograph of the Library Company of Philadelphia building on Locust Street, a brick building with a statue in a niche above the door",
+       "short": "The Library"
+      }
+     ],
+     "verify": [],
+     "folder": "Pictures"
+    },
+    {
+     "name": "What the Page Says",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "On Franklin’s page"
+      },
+      {
+       "type": "sign",
+       "label": "Not on his page"
+      },
+      {
+       "type": "moment",
+       "text": "He wrote a paper about the accidents by which houses catch fire.",
+       "short": "He wrote a"
+      },
+      {
+       "type": "moment",
+       "text": "Members agreed to keep leather buckets, bags and baskets ready.",
+       "short": "Members"
+      },
+      {
+       "type": "moment",
+       "text": "He ordered that dangerous books be burned.",
+       "short": "He ordered"
+      },
+      {
+       "type": "moment",
+       "text": "About fifty people paid forty shillings each to start a library.",
+       "short": "About fifty"
+      },
+      {
+       "type": "moment",
+       "text": "The fire company’s job was to take books out of people’s houses.",
+       "short": "The fire"
+      },
+      {
+       "type": "moment",
+       "text": "Small fines for missing meetings bought fire-engines and ladders.",
+       "short": "Small fines"
+      },
+      {
+       "type": "moment",
+       "text": "The library was open only to members of the fire company.",
+       "short": "The library"
+      },
+      {
+       "type": "moment",
+       "text": "Subscribers who did not return a book had promised to pay double its value.",
+       "short": "Subscribers"
+      }
+     ],
+     "folder": "What the Page Says"
+    }
+   ]
+  },
+  {
+   "page": "w2-lesson2-the-hidden-books.html",
+   "title": "The Hidden Books",
+   "ftitle": "The Hidden Books",
+   "week": 2,
+   "lesson": 2,
+   "activities": [
+    {
+     "name": "The Staircase",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "3 · A price"
+      },
+      {
+       "type": "sign",
+       "label": "2 · A law"
+      },
+      {
+       "type": "sign",
+       "label": "1 · A trifle"
+      },
+      {
+       "type": "moment",
+       "text": "from the high and low heels of their shoes",
+       "short": "from the",
+       "cite": "(Swift, Gulliver's Travels 1.4)"
+      },
+      {
+       "type": "moment",
+       "text": "the primitive way of breaking eggs, before we eat them, was upon the larger end",
+       "short": "the",
+       "cite": "(Swift, Gulliver's Travels 1.4)"
+      },
+      {
+       "type": "moment",
+       "text": "published an edict, commanding all his subjects, upon great penalties, to break the smaller end of their eggs",
+       "short": "published an",
+       "cite": "(Swift, Gulliver's Travels 1.4)"
+      },
+      {
+       "type": "moment",
+       "text": "his majesty has determined to make use only of low heels in the administration of the government",
+       "short": "his majesty",
+       "cite": "(Swift, Gulliver's Travels 1.4)"
+      },
+      {
+       "type": "moment",
+       "text": "there have been six rebellions raised on that account",
+       "short": "there have",
+       "cite": "(Swift, Gulliver's Travels 1.4)"
+      },
+      {
+       "type": "moment",
+       "text": "the books of the Big-endians have been long forbidden",
+       "short": "the books of",
+       "cite": "(Swift, Gulliver's Travels 1.4)"
+      },
+      {
+       "type": "moment",
+       "text": "we have lost forty capital ships",
+       "short": "we have lost",
+       "cite": "(Swift, Gulliver's Travels 1.4)"
+      }
+     ],
+     "folder": "The Staircase"
+    }
+   ]
+  },
+  {
+   "page": "w2-lesson3-writers-desk.html",
+   "title": "The Writer's Desk",
+   "ftitle": "The Writer's Desk",
+   "week": 2,
+   "lesson": 3,
+   "activities": [
+    {
+     "name": "Word Study",
+     "cards": [
+      {
+       "type": "word",
+       "label": "edict",
+       "pos": "noun",
+       "text": "A decree or proclamation issued by an authority and having the force of law. A formal pronouncement or command.",
+       "short": "edict"
+      },
+      {
+       "type": "word",
+       "label": "schism",
+       "pos": "noun",
+       "text": "A separation or division into factions. A formal breach of union within a religious body, especially a Christian church.",
+       "short": "schism"
+      },
+      {
+       "type": "word",
+       "label": "foment",
+       "pos": "verb",
+       "text": "To arouse or incite (trouble, for example).",
+       "short": "foment"
+      },
+      {
+       "type": "word",
+       "label": "animosity",
+       "pos": "noun",
+       "text": "Bitter hostility or open enmity; active hatred.",
+       "short": "animosity"
+      },
+      {
+       "type": "word",
+       "label": "obstinate",
+       "pos": "adjective",
+       "text": "Stubbornly adhering to an attitude, opinion, or course of action; obdurate.",
+       "short": "obstinate"
+      },
+      {
+       "type": "word",
+       "label": "quell",
+       "pos": "verb",
+       "text": "To put down forcibly; suppress.",
+       "short": "quell"
+      },
+      {
+       "type": "word",
+       "label": "conflagration",
+       "pos": "noun",
+       "text": "A large destructive fire.",
+       "short": "conflagration"
+      },
+      {
+       "type": "word",
+       "label": "utility",
+       "pos": "noun",
+       "text": "The quality or condition of being useful; usefulness.",
+       "short": "utility"
+      },
+      {
+       "type": "word",
+       "label": "augment",
+       "pos": "verb",
+       "text": "To make (something already developed or well under way) greater, as in size, extent, or quantity.",
+       "short": "augment"
+      },
+      {
+       "type": "word",
+       "label": "junto",
+       "pos": "noun",
+       "text": "A small, usually secret group united for a common interest.",
+       "short": "junto"
+      }
+     ],
+     "folder": "Words"
+    },
+    {
+     "name": "Questions That Argue",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "A real question"
+      },
+      {
+       "type": "sign",
+       "label": "A rhetorical question"
+      },
+      {
+       "type": "moment",
+       "text": "What would change for you if the library stayed open an hour later?",
+       "short": "What would"
+      },
+      {
+       "type": "moment",
+       "text": "Who in his right mind would rather read alone than laugh with the whole block?",
+       "short": "Who in his"
+      },
+      {
+       "type": "moment",
+       "text": "Where did you find that figure, and how was it counted?",
+       "short": "Where did"
+      },
+      {
+       "type": "moment",
+       "text": "Does anyone really want a book that argues back?",
+       "short": "Does anyone"
+      },
+      {
+       "type": "moment",
+       "text": "Who needs a long novel when the summary fits on one card?",
+       "short": "Who needs a"
+      },
+      {
+       "type": "moment",
+       "text": "Which of the two reasons do you think is stronger, and why?",
+       "short": "Which of the"
+      }
+     ],
+     "folder": "Questions That Argue"
+    },
+    {
+     "name": "Faulty Reasoning",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "After this, therefore because of this"
+      },
+      {
+       "type": "sign",
+       "label": "Circular reasoning"
+      },
+      {
+       "type": "sign",
+       "label": "A red herring"
+      },
+      {
+       "type": "sign",
+       "label": "An unstated assumption"
+      },
+      {
+       "type": "moment",
+       "text": "The town clock stopped the day the book club began. The book club broke the clock.",
+       "short": "The town"
+      },
+      {
+       "type": "moment",
+       "text": "That poem must be removed, because it is a poem that has to be removed.",
+       "short": "That poem"
+      },
+      {
+       "type": "moment",
+       "text": "You ask whether the story is harmful? Ask yourself why the library bought new chairs this year.",
+       "short": "You ask"
+      },
+      {
+       "type": "moment",
+       "text": "Quiet streets mean a happy town, so any book that stirs people up has to go.",
+       "short": "Quiet"
+      }
+     ],
+     "folder": "Faulty Reasoning"
+    }
+   ]
+  },
+  {
+   "page": "w2-lesson4-the-people-not-the-government.html",
+   "title": "The People, Not the Government",
+   "ftitle": "The People, Not",
+   "week": 2,
+   "lesson": 4,
+   "activities": [
+    {
+     "name": "Philadelphia, 1731–1736",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The library room"
+      },
+      {
+       "type": "sign",
+       "label": "The leather buckets"
+      },
+      {
+       "type": "sign",
+       "label": "The street"
+      },
+      {
+       "type": "sign",
+       "label": "The company’s table"
+      },
+      {
+       "type": "passage",
+       "place": "The library room",
+       "paras": [
+        "I propos'd that we should all of us bring our books to that room, where they would not only be ready to consult in our conferences, but become a common benefit, each of us being at liberty to borrow such as he wish'd to read at home."
+       ],
+       "cite": "The Subscription Library",
+       "short": "Library"
+      },
+      {
+       "type": "passage",
+       "place": "The leather buckets",
+       "paras": [
+        "Our articles of agreement oblig'd every member to keep always in good order, and fit for use, a certain number of leather buckets, with strong bags and baskets (for packing and transporting of goods), which were to be brought to every fire;"
+       ],
+       "cite": "The Union Fire Company",
+       "short": "Buckets"
+      },
+      {
+       "type": "passage",
+       "place": "The street",
+       "paras": [
+        "The utility of this institution soon appeared, and many more desiring to be admitted than we thought convenient for one company, they were advised to form another, which was accordingly done;"
+       ],
+       "cite": "The Union Fire Company",
+       "short": "Street"
+      },
+      {
+       "type": "passage",
+       "place": "The company’s table",
+       "paras": [
+        "and we agreed to meet once a month and spend a social evening together, in discoursing and communicating such ideas as occurred to us upon the subjects of fires, as might be useful in our conduct on such occasions."
+       ],
+       "cite": "The Union Fire Company",
+       "short": "Meeting"
+      }
+     ],
+     "folder": "Walk"
+    }
+   ]
+  },
+  {
+   "page": "studio5-back-in-the-edit.html",
+   "title": "Back in the Edit",
+   "ftitle": "Studio 5",
+   "week": 2,
+   "lesson": 5,
+   "activities": [
+    {
+     "name": "The Edit Log",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Change"
+      },
+      {
+       "type": "sign",
+       "label": "Why"
+      },
+      {
+       "type": "sign",
+       "label": "Cost"
+      },
+      {
+       "type": "moment",
+       "text": "Moved the map to the start, before the narrator speaks.",
+       "short": "Moved the map to"
+      },
+      {
+       "type": "moment",
+       "text": "Two viewers could not tell where the story takes place.",
+       "short": "Two viewers could not"
+      },
+      {
+       "type": "moment",
+       "text": "The ending loses some surprise, so I kept the map to four seconds.",
+       "short": "The ending loses some"
+      },
+      {
+       "type": "moment",
+       "text": "Trimmed the title card from six seconds to three.",
+       "short": "Trimmed the title card"
+      }
+     ],
+     "verify": [],
+     "folder": "The Edit Log"
+    }
+   ]
+  },
+  {
+   "page": "w3-lesson1-the-sieve-and-the-sand.html",
+   "title": "The Sieve and the Sand",
+   "ftitle": "The Sieve and the",
+   "week": 3,
+   "lesson": 1,
+   "activities": [
+    {
+     "name": "Sand, Sieve, Loss",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "The sentences of a book, read once",
+       "short": "The"
+      },
+      {
+       "type": "moment",
+       "text": "A mind with no practice at holding on",
+       "short": "A mind with"
+      },
+      {
+       "type": "moment",
+       "text": "A line forgotten a minute after reading it",
+       "short": "A line"
+      },
+      {
+       "type": "moment",
+       "text": "The list of facts a person hears in an hour",
+       "short": "The list of"
+      },
+      {
+       "type": "moment",
+       "text": "A tired, hurried reader",
+       "short": "A tired"
+      },
+      {
+       "type": "moment",
+       "text": "A name forgotten while a person reaches for it",
+       "short": "A name"
+      }
+     ],
+     "folder": "Sand Sieve Loss"
+    },
+    {
+     "name": "Warning, Picture, Choice",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "“Lay not up for yourselves treasures upon earth”",
+       "short": "Lay not up",
+       "cite": "(Matt. 6)"
+      },
+      {
+       "type": "moment",
+       "text": "“Behold the fowls of the air: for they sow not, neither do they reap, nor gather into barns”",
+       "short": "Behold the",
+       "cite": "(Matt. 6)"
+      },
+      {
+       "type": "moment",
+       "text": "“No man can serve two masters”",
+       "short": "No man can",
+       "cite": "(Matt. 6)"
+      },
+      {
+       "type": "moment",
+       "text": "“Take no thought for your life, what ye shall eat, or what ye shall drink”",
+       "short": "Take no",
+       "cite": "(Matt. 6)"
+      },
+      {
+       "type": "moment",
+       "text": "“Consider the lilies of the field, how they grow; they toil not, neither do they spin”",
+       "short": "Consider the",
+       "cite": "(Matt. 6)"
+      },
+      {
+       "type": "moment",
+       "text": "“either he will hate the one, and love the other”",
+       "short": "either he",
+       "cite": "(Matt. 6)"
+      },
+      {
+       "type": "moment",
+       "text": "“even Solomon in all his glory was not arrayed like one of these”",
+       "short": "even Solomon",
+       "cite": "(Matt. 6)"
+      },
+      {
+       "type": "moment",
+       "text": "“Ye cannot serve God and mammon”",
+       "short": "Ye cannot",
+       "cite": "(Matt. 6)"
+      }
+     ],
+     "folder": "Warning Picture Choice"
+    }
+   ]
+  },
+  {
+   "page": "w3-lesson2-fabers-three-things.html",
+   "title": "Faber's Three Things",
+   "ftitle": "Faber's Three",
+   "week": 3,
+   "lesson": 2,
+   "activities": [
+    {
+     "name": "A Reader’s Table",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "A phone book, opened to find one number",
+       "short": "A phone book"
+      },
+      {
+       "type": "moment",
+       "text": "A magazine story about a trip, on a long bus ride",
+       "short": "A magazine"
+      },
+      {
+       "type": "moment",
+       "text": "A contract, the night before signing it",
+       "short": "A contract"
+      },
+      {
+       "type": "moment",
+       "text": "A cookbook, opened for one oven setting",
+       "short": "A cookbook"
+      },
+      {
+       "type": "moment",
+       "text": "A friend’s note about plans for the weekend",
+       "short": "A friend’s"
+      },
+      {
+       "type": "moment",
+       "text": "The chapter your next essay depends on",
+       "short": "The chapter"
+      }
+     ],
+     "folder": "A Readers Table"
+    },
+    {
+     "name": "A Study, 1625",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The shelves"
+      },
+      {
+       "type": "sign",
+       "label": "The window"
+      },
+      {
+       "type": "sign",
+       "label": "The hearth"
+      },
+      {
+       "type": "sign",
+       "label": "The writing table"
+      },
+      {
+       "type": "passage",
+       "place": "The shelves",
+       "paras": [
+        "Some books are to be tasted, others to be swallowed, and some few to be chewed and digested; that is, some books are to be read only in parts; others to be read, but not curiously; and some few to be read wholly, and with diligence and attention."
+       ],
+       "cite": "Of Studies",
+       "short": "Shelves"
+      },
+      {
+       "type": "passage",
+       "place": "The window",
+       "paras": [
+        "Crafty men contemn studies, simple men admire them, and wise men use them; for they teach not their own use; but that is a wisdom without them, and above them, won by observation."
+       ],
+       "cite": "Of Studies",
+       "short": "Window"
+      },
+      {
+       "type": "passage",
+       "place": "The hearth",
+       "paras": [
+        "STUDIES serve for delight, for ornament, and for ability. Their chief use for delight, is in privateness and retiring; for ornament, is in discourse; and for ability, is in the judgment, and disposition of business."
+       ],
+       "cite": "Of Studies",
+       "short": "Hearth"
+      },
+      {
+       "type": "passage",
+       "place": "The writing table",
+       "paras": [
+        "Reading maketh a full man; conference a ready man; and writing an exact man. And therefore, if a man write little, he had need have a great memory; if he confer little, he had need have a present wit: and if he read little, he had need have much cunning, to seem to know, that he doth not."
+       ],
+       "cite": "Of Studies",
+       "short": "Table"
+      }
+     ],
+     "folder": "Walk"
+    }
+   ]
+  },
+  {
+   "page": "w3-lesson3-writers-desk.html",
+   "title": "The Writer's Desk",
+   "ftitle": "The Writer's Desk",
+   "week": 3,
+   "lesson": 3,
+   "activities": [
+    {
+     "name": "Word Study",
+     "cards": [
+      {
+       "type": "word",
+       "label": "mammon",
+       "pos": "noun",
+       "text": "Riches, avarice, and worldly gain personified as a false god in the New Testament. Often mammon: material wealth regarded as having an evil influence.",
+       "short": "mammon"
+      },
+      {
+       "type": "word",
+       "label": "raiment",
+       "pos": "noun",
+       "text": "Clothing; garments.",
+       "short": "raiment"
+      },
+      {
+       "type": "word",
+       "label": "stature",
+       "pos": "noun",
+       "text": "The natural height of a human or animal in an upright position.",
+       "short": "stature"
+      },
+      {
+       "type": "word",
+       "label": "righteousness",
+       "pos": "noun",
+       "text": "The quality of being righteous: morally upright; without guilt or sin.",
+       "short": "righteousness"
+      },
+      {
+       "type": "word",
+       "label": "contemn",
+       "pos": "verb",
+       "text": "To view with contempt; despise.",
+       "short": "contemn"
+      },
+      {
+       "type": "word",
+       "label": "affectation",
+       "pos": "noun",
+       "text": "A mannerism or habit that is assumed rather than natural, especially to impress others.",
+       "short": "affectation"
+      },
+      {
+       "type": "word",
+       "label": "sloth",
+       "pos": "noun",
+       "text": "Aversion to work or exertion; laziness; indolence.",
+       "short": "sloth"
+      },
+      {
+       "type": "word",
+       "label": "confute",
+       "pos": "verb",
+       "text": "To prove to be wrong or in error; refute decisively.",
+       "short": "confute"
+      },
+      {
+       "type": "word",
+       "label": "digest",
+       "pos": "verb",
+       "text": "To think over so as to understand; absorb or assimilate.",
+       "short": "digest"
+      },
+      {
+       "type": "word",
+       "label": "impediment",
+       "pos": "noun",
+       "text": "Something that impedes; a hindrance or obstruction.",
+       "short": "impediment"
+      },
+      {
+       "type": "word",
+       "label": "abeunt studia in mores",
+       "pos": "Latin phrase",
+       "text": "Studies pass on into character.",
+       "short": "abeunt studia in mores"
+      }
+     ],
+     "folder": "Words"
+    },
+    {
+     "name": "The Built Definition",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Delight"
+      },
+      {
+       "type": "sign",
+       "label": "Ornament"
+      },
+      {
+       "type": "sign",
+       "label": "Ability"
+      },
+      {
+       "type": "moment",
+       "text": "“in privateness and retiring”",
+       "short": "in",
+       "cite": "(Bacon, \"Of Studies\")"
+      },
+      {
+       "type": "moment",
+       "text": "“in discourse”",
+       "short": "in discourse",
+       "cite": "(Bacon, \"Of Studies\")"
+      },
+      {
+       "type": "moment",
+       "text": "“in the judgment, and disposition of business”",
+       "short": "in the",
+       "cite": "(Bacon, \"Of Studies\")"
+      },
+      {
+       "type": "moment",
+       "text": "“To spend too much time in studies is sloth”",
+       "short": "To spend too",
+       "cite": "(Bacon, \"Of Studies\")"
+      },
+      {
+       "type": "moment",
+       "text": "“to use them too much for ornament, is affectation”",
+       "short": "to use them",
+       "cite": "(Bacon, \"Of Studies\")"
+      },
+      {
+       "type": "moment",
+       "text": "“to make judgment wholly by their rules, is the humor of a scholar”",
+       "short": "to make",
+       "cite": "(Bacon, \"Of Studies\")"
+      }
+     ],
+     "folder": "The Built Definition"
+    },
+    {
+     "name": "One Figure, Carried",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Keeps the house"
+      },
+      {
+       "type": "sign",
+       "label": "Leaves the house"
+      },
+      {
+       "type": "moment",
+       "text": "Reading opens its windows.",
+       "short": "Reading"
+      },
+      {
+       "type": "moment",
+       "text": "Memory is a muscle that tires.",
+       "short": "Memory is a"
+      },
+      {
+       "type": "moment",
+       "text": "Each habit is a room we furnish.",
+       "short": "Each habit"
+      },
+      {
+       "type": "moment",
+       "text": "Study is a long race with no finish line.",
+       "short": "Study is a"
+      },
+      {
+       "type": "moment",
+       "text": "Forgetting is a leak in the roof.",
+       "short": "Forgetting"
+      },
+      {
+       "type": "moment",
+       "text": "A good book is a trail through a forest.",
+       "short": "A good book"
+      }
+     ],
+     "folder": "One Figure Carried"
+    }
+   ]
+  },
+  {
+   "page": "w4-lesson1-dover-beach-in-the-parlor.html",
+   "title": "Dover Beach in the Parlor",
+   "ftitle": "Dover Beach in the",
+   "week": 4,
+   "lesson": 1,
+   "activities": [
+    {
+     "name": "Who Is Speaking",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "“The sea is calm to-night.”",
+       "short": "The sea is",
+       "cite": "(Arnold, \"Dover Beach\")"
+      },
+      {
+       "type": "moment",
+       "text": "“the cliffs of England stand, / Glimmering and vast, out in the tranquil bay.”",
+       "short": "the cliffs",
+       "cite": "(Arnold, \"Dover Beach\")"
+      },
+      {
+       "type": "moment",
+       "text": "“Listen! you hear the grating roar / Of pebbles which the waves draw back, and fling,”",
+       "short": "Listen you",
+       "cite": "(Arnold, \"Dover Beach\")"
+      },
+      {
+       "type": "moment",
+       "text": "“With tremulous cadence slow, and bring / The eternal note of sadness in.”",
+       "short": "With",
+       "cite": "(Arnold, \"Dover Beach\")"
+      },
+      {
+       "type": "moment",
+       "text": "“Hath really neither joy, nor love, nor light, / Nor certitude, nor peace, nor help for pain;”",
+       "short": "Hath really",
+       "cite": "(Arnold, \"Dover Beach\")"
+      },
+      {
+       "type": "moment",
+       "text": "“Of human misery; we / Find also in the sound a thought, / Hearing it by this distant northern sea.”",
+       "short": "Of human",
+       "cite": "(Arnold, \"Dover Beach\")"
+      },
+      {
+       "type": "moment",
+       "text": "“Come to the window, sweet is the night-air!”",
+       "short": "Come to the",
+       "cite": "(Arnold, \"Dover Beach\")"
+      },
+      {
+       "type": "moment",
+       "text": "“Ah, love, let us be true / To one another!”",
+       "short": "Ah love let",
+       "cite": "(Arnold, \"Dover Beach\")"
+      }
+     ],
+     "folder": "Who Is Speaking"
+    },
+    {
+     "name": "Where the Poem Turns",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "“The Sea of Faith / Was once, too, at the full, and round earth's shore”",
+       "short": "The Sea of",
+       "cite": "(Arnold, \"Dover Beach\")"
+      },
+      {
+       "type": "moment",
+       "text": "“and round earth's shore Lay like the folds of a bright girdle furl'd.”",
+       "short": "and round",
+       "cite": "(Arnold, \"Dover Beach\")"
+      },
+      {
+       "type": "moment",
+       "text": "“But now I only hear / Its melancholy, long, withdrawing roar,”",
+       "short": "But now I",
+       "cite": "(Arnold, \"Dover Beach\")"
+      },
+      {
+       "type": "moment",
+       "text": "“Retreating, to the breath / Of the night-wind, down the vast edges drear”",
+       "short": "Retreating",
+       "cite": "(Arnold, \"Dover Beach\")"
+      },
+      {
+       "type": "moment",
+       "text": "“Ah, love, let us be true / To one another!”",
+       "short": "Ah love let",
+       "cite": "(Arnold, \"Dover Beach\")"
+      },
+      {
+       "type": "moment",
+       "text": "“Sophocles long ago / Heard it on the AEgaean, and it brought”",
+       "short": "Sophocles",
+       "cite": "(Arnold, \"Dover Beach\")"
+      }
+     ],
+     "folder": "Where the Poem Turns"
+    },
+    {
+     "name": "Dover Beach",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The window"
+      },
+      {
+       "type": "sign",
+       "label": "The edge of the sea"
+      },
+      {
+       "type": "sign",
+       "label": "The cliffs"
+      },
+      {
+       "type": "sign",
+       "label": "The far light"
+      },
+      {
+       "type": "passage",
+       "place": "The window",
+       "paras": [
+        "The sea is calm to-night.\nThe tide is full, the moon lies fair\nUpon the straits;--on the French coast the light\nGleams and is gone; the cliffs of England stand,\nGlimmering and vast, out in the tranquil bay.\nCome to the window, sweet is the night-air!\nOnly, from the long line of spray\nWhere the sea meets the moon-blanch'd land,\nListen! you hear the grating roar\nOf pebbles which the waves draw back, and fling,\nAt their return, up the high strand,\nBegin, and cease, and then again begin,\nWith tremulous cadence slow, and bring\nThe eternal note of sadness in."
+       ],
+       "cite": "Dover Beach",
+       "short": "Window"
+      },
+      {
+       "type": "passage",
+       "place": "The edge of the sea",
+       "paras": [
+        "Sophocles long ago\nHeard it on the AEgaean, and it brought\nInto his mind the turbid ebb and flow\nOf human misery; we\nFind also in the sound a thought,\nHearing it by this distant northern sea."
+       ],
+       "cite": "Dover Beach",
+       "short": "Shingle"
+      },
+      {
+       "type": "passage",
+       "place": "The cliffs",
+       "paras": [
+        "The Sea of Faith\nWas once, too, at the full, and round earth's shore\nLay like the folds of a bright girdle furl'd.\nBut now I only hear\nIts melancholy, long, withdrawing roar,\nRetreating, to the breath\nOf the night-wind, down the vast edges drear\nAnd naked shingles of the world."
+       ],
+       "cite": "Dover Beach",
+       "short": "Cliffs"
+      },
+      {
+       "type": "passage",
+       "place": "The far light",
+       "paras": [
+        "Ah, love, let us be true\nTo one another! for the world, which seems\nTo lie before us like a land of dreams,\nSo various, so beautiful, so new,\nHath really neither joy, nor love, nor light,\nNor certitude, nor peace, nor help for pain;\nAnd we are here as on a darkling plain\nSwept with confused alarms of struggle and flight,\nWhere ignorant armies clash by night."
+       ],
+       "cite": "Dover Beach",
+       "short": "Light"
+      }
+     ],
+     "folder": "Walk"
+    }
+   ]
+  },
+  {
+   "page": "w4-lesson2-the-man-who-makes-others-think.html",
+   "title": "The Man Who Makes Others Think",
+   "ftitle": "The Man Who Makes",
+   "week": 4,
+   "lesson": 2,
+   "activities": [
+    {
+     "name": "Who Is in the Room",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The court"
+      },
+      {
+       "type": "sign",
+       "label": "The accusers"
+      },
+      {
+       "type": "sign",
+       "label": "The god"
+      },
+      {
+       "type": "sign",
+       "label": "His friends"
+      },
+      {
+       "type": "moment",
+       "text": "“O men of Athens”",
+       "short": "O men of",
+       "cite": "(Plato, Apology)"
+      },
+      {
+       "type": "moment",
+       "text": "“the generals whom you chose to command me”",
+       "short": "the generals",
+       "cite": "(Plato, Apology)"
+      },
+      {
+       "type": "moment",
+       "text": "“the impudence of my accusers”",
+       "short": "the",
+       "cite": "(Plato, Apology)"
+      },
+      {
+       "type": "moment",
+       "text": "“do as Anytus bids or not as Anytus bids”",
+       "short": "do as Anytus",
+       "cite": "(Plato, Apology)"
+      },
+      {
+       "type": "moment",
+       "text": "“I shall obey God rather than you”",
+       "short": "I shall obey",
+       "cite": "(Plato, Apology)"
+      },
+      {
+       "type": "moment",
+       "text": "“God orders me to fulfil the philosopher’s mission of searching into myself and other men”",
+       "short": "God orders",
+       "cite": "(Plato, Apology)"
+      },
+      {
+       "type": "moment",
+       "text": "“my friends here”",
+       "short": "my friends",
+       "cite": "(Plato, Apology)"
+      },
+      {
+       "type": "moment",
+       "text": "“they will be the sureties”",
+       "short": "they will be",
+       "cite": "(Plato, Apology)"
+      }
+     ],
+     "folder": "Who Is in the Room"
+    },
+    {
+     "name": "Idea, Purpose, Choice",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Central idea"
+      },
+      {
+       "type": "sign",
+       "label": "Purpose"
+      },
+      {
+       "type": "sign",
+       "label": "A choice"
+      },
+      {
+       "type": "moment",
+       "text": "“I would advise you to spare me”",
+       "short": "I would",
+       "cite": "(Plato, Apology)"
+      },
+      {
+       "type": "moment",
+       "text": "“that you may not sin against the God by condemning me”",
+       "short": "that you may",
+       "cite": "(Plato, Apology)"
+      },
+      {
+       "type": "moment",
+       "text": "“the unexamined life is not worth living”",
+       "short": "the",
+       "cite": "(Plato, Apology)"
+      },
+      {
+       "type": "moment",
+       "text": "“injustice and disobedience to a better, whether God or man, is evil and dishonourable”",
+       "short": "injustice",
+       "cite": "(Plato, Apology)"
+      },
+      {
+       "type": "moment",
+       "text": "“I am that gadfly which God has attached to the state”",
+       "short": "I am that",
+       "cite": "(Plato, Apology)"
+      },
+      {
+       "type": "moment",
+       "text": "“the state is a great and noble steed who is tardy in his motions owing to his very size, and requires to be stirred into life”",
+       "short": "the state is",
+       "cite": "(Plato, Apology)"
+      },
+      {
+       "type": "moment",
+       "text": "“not even the impudence of my accusers dares to say that I have ever exacted or sought pay of any one”",
+       "short": "not even the",
+       "cite": "(Plato, Apology)"
+      },
+      {
+       "type": "moment",
+       "text": "“ordered by the generals whom you chose to command me”",
+       "short": "ordered by",
+       "cite": "(Plato, Apology)"
+      }
+     ],
+     "folder": "Idea Purpose Choice"
+    }
+   ]
+  },
+  {
+   "page": "w4-lesson3-writers-desk.html",
+   "title": "The Writer's Desk",
+   "ftitle": "The Writer's Desk",
+   "week": 4,
+   "lesson": 3,
+   "activities": [
+    {
+     "name": "Word Study",
+     "cards": [
+      {
+       "type": "word",
+       "label": "cadence",
+       "pos": "noun",
+       "text": "Balanced, rhythmic flow, as of poetry or oratory.",
+       "short": "cadence"
+      },
+      {
+       "type": "word",
+       "label": "tremulous",
+       "pos": "adjective",
+       "text": "Marked by trembling, quivering, or shaking.",
+       "short": "tremulous"
+      },
+      {
+       "type": "word",
+       "label": "turbid",
+       "pos": "adjective",
+       "text": "Having sediment or foreign particles stirred up or suspended; muddy. In a state of turmoil; muddled.",
+       "short": "turbid"
+      },
+      {
+       "type": "word",
+       "label": "certitude",
+       "pos": "noun",
+       "text": "The state of being certain or convinced of something; complete assurance; confidence.",
+       "short": "certitude"
+      },
+      {
+       "type": "word",
+       "label": "arraign",
+       "pos": "verb",
+       "text": "To hold someone to account; to accuse. To bring an accused person before a criminal court to hear and answer the charge.",
+       "short": "arraign"
+      },
+      {
+       "type": "word",
+       "label": "conceit",
+       "pos": "noun",
+       "text": "Unduly favorable estimation of one's own abilities or worth; overly positive self-regard.",
+       "short": "conceit"
+      },
+      {
+       "type": "word",
+       "label": "exhort",
+       "pos": "verb",
+       "text": "To urge by strong, often stirring argument, admonition, advice, or appeal.",
+       "short": "exhort"
+      },
+      {
+       "type": "word",
+       "label": "gadfly",
+       "pos": "noun",
+       "text": "A persistent irritating critic; a nuisance. One that acts as a provocative stimulus; a goad.",
+       "short": "gadfly"
+      },
+      {
+       "type": "word",
+       "label": "reproach",
+       "pos": "verb",
+       "text": "To express disapproval of, criticism of, or disappointment in (someone).",
+       "short": "reproach"
+      },
+      {
+       "type": "word",
+       "label": "quid pro quo",
+       "pos": "noun",
+       "text": "Something that is given in return for something else or accepted as a reciprocal part of an exchange.",
+       "short": "quid pro quo"
+      }
+     ],
+     "folder": "Words"
+    },
+    {
+     "name": "A Voice Inside a Voice",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Marks are right"
+      },
+      {
+       "type": "sign",
+       "label": "Send back"
+      },
+      {
+       "type": "moment",
+       "text": "Ana wrote, “Socrates says ‘the unexamined life is not worth living’ and will not be silent.”",
+       "short": "Ana wrote"
+      },
+      {
+       "type": "moment",
+       "text": "Ben wrote, “Socrates calls himself “a sort of gadfly” and the city a steed.”",
+       "short": "Ben wrote"
+      },
+      {
+       "type": "moment",
+       "text": "Cy wrote, “Socrates tells them ‘I shall obey God rather than you’ and means it.”",
+       "short": "Cy wrote"
+      },
+      {
+       "type": "moment",
+       "text": "Di wrote, ‘Socrates calls his poverty “a sufficient witness” to the court.’",
+       "short": "Di wrote"
+      },
+      {
+       "type": "moment",
+       "text": "Ed wrote, “Socrates says ‘the unexamined life is not worth living and will not be silent.”",
+       "short": "Ed wrote"
+      },
+      {
+       "type": "moment",
+       "text": "Flo wrote, “He asks them to ‘spare me’ rather than condemn him.”",
+       "short": "Flo wrote He"
+      }
+     ],
+     "folder": "A Voice Inside a Voice"
+    },
+    {
+     "name": "Long Quotations and Fair Cuts",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Fair"
+      },
+      {
+       "type": "sign",
+       "label": "Changes the meaning"
+      },
+      {
+       "type": "moment",
+       "text": "“injustice and disobedience to a better … is evil and dishonourable”",
+       "short": "injustice",
+       "cite": "(Plato, Apology)"
+      },
+      {
+       "type": "moment",
+       "text": "“I do not suppose that I know”",
+       "short": "I do not",
+       "cite": "(Plato, Apology)"
+      },
+      {
+       "type": "moment",
+       "text": "“I shall obey … you”",
+       "short": "I shall obey",
+       "cite": "(Plato, Apology)"
+      },
+      {
+       "type": "moment",
+       "text": "“I would advise you to spare me”",
+       "short": "I would",
+       "cite": "(Plato, Apology)"
+      },
+      {
+       "type": "moment",
+       "text": "“I am that gadfly which God has attached to the state”",
+       "short": "I am that",
+       "cite": "(Plato, Apology)"
+      }
+     ],
+     "folder": "Long Quotations and Fair"
+    }
+   ]
+  },
+  {
+   "page": "studio6-accuracy-check-and-captions.html",
+   "title": "Accuracy Check and Captions",
+   "ftitle": "Studio 6",
+   "week": 4,
+   "lesson": 5,
+   "activities": [
+    {
+     "name": "Three Verdicts",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Verified"
+      },
+      {
+       "type": "sign",
+       "label": "Corrected"
+      },
+      {
+       "type": "sign",
+       "label": "Disclosed"
+      },
+      {
+       "type": "moment",
+       "text": "The line in my film matches the book, word for word.",
+       "short": "The line in my"
+      },
+      {
+       "type": "moment",
+       "text": "My narrator gave the wrong year. I recorded the line again.",
+       "short": "My narrator gave the"
+      },
+      {
+       "type": "moment",
+       "text": "I set two scenes in one room to save time, and I logged it as a change made on purpose.",
+       "short": "I set two scenes"
+      },
+      {
+       "type": "moment",
+       "text": "My set had an electric lamp in 1840. I swapped it for a candle.",
+       "short": "My set had an"
+      }
+     ],
+     "verify": [],
+     "folder": "Three Verdicts"
+    }
+   ]
+  },
+  {
+   "page": "w5-lesson1-no-terror-in-your-threats.html",
+   "title": "There Is No Terror, Cassius",
+   "ftitle": "There Is No",
+   "week": 5,
+   "lesson": 1,
+   "activities": [
+    {
+     "name": "The Quarrel, Move by Move",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Dares and boasts"
+      },
+      {
+       "type": "sign",
+       "label": "Warns"
+      },
+      {
+       "type": "sign",
+       "label": "Refuses to be hurt"
+      },
+      {
+       "type": "sign",
+       "label": "Charges"
+      },
+      {
+       "type": "moment",
+       "text": "“When Caesar liv’d, he durst not thus have mov’d me.”",
+       "short": "When Caesar",
+       "cite": "(Shakespeare, Julius Caesar 4.3)"
+      },
+      {
+       "type": "moment",
+       "text": "“For your life you durst not.”",
+       "short": "For your",
+       "cite": "(Shakespeare, Julius Caesar 4.3)"
+      },
+      {
+       "type": "moment",
+       "text": "“Do not presume too much upon my love.”",
+       "short": "Do not",
+       "cite": "(Shakespeare, Julius Caesar 4.3)"
+      },
+      {
+       "type": "moment",
+       "text": "“I may do that I shall be sorry for.”",
+       "short": "I may do",
+       "cite": "(Shakespeare, Julius Caesar 4.3)"
+      },
+      {
+       "type": "moment",
+       "text": "“There is no terror, Cassius, in your threats”",
+       "short": "There is no",
+       "cite": "(Shakespeare, Julius Caesar 4.3)"
+      },
+      {
+       "type": "moment",
+       "text": "“If you did, I care not.”",
+       "short": "If you did",
+       "cite": "(Shakespeare, Julius Caesar 4.3)"
+      },
+      {
+       "type": "moment",
+       "text": "“for gold to pay my legions”",
+       "short": "for gold to",
+       "cite": "(Shakespeare, Julius Caesar 4.3)"
+      },
+      {
+       "type": "moment",
+       "text": "“was that done like Cassius?”",
+       "short": "was that",
+       "cite": "(Shakespeare, Julius Caesar 4.3)"
+      }
+     ],
+     "folder": "The Quarrel Move by Move"
+    }
+   ]
+  },
+  {
+   "page": "w5-lesson2-burning-bright.html",
+   "title": "Burning Bright",
+   "ftitle": "Burning Bright",
+   "week": 5,
+   "lesson": 2,
+   "activities": [
+    {
+     "name": "Which Fire?",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Fire that makes"
+      },
+      {
+       "type": "sign",
+       "label": "Fire that destroys"
+      },
+      {
+       "type": "moment",
+       "text": "A potter fires a bowl in a kiln.",
+       "short": "A potter"
+      },
+      {
+       "type": "moment",
+       "text": "Sparks from a campfire reach a dry hillside.",
+       "short": "Sparks from"
+      },
+      {
+       "type": "moment",
+       "text": "A blacksmith heats a horseshoe until it glows.",
+       "short": "A blacksmith"
+      },
+      {
+       "type": "moment",
+       "text": "A burning barn lights the whole valley.",
+       "short": "A burning"
+      },
+      {
+       "type": "moment",
+       "text": "A lamp is lit in a window at dusk.",
+       "short": "A lamp is"
+      },
+      {
+       "type": "moment",
+       "text": "A candle tips over onto a pile of curtains.",
+       "short": "A candle"
+      }
+     ],
+     "folder": "Which Fire"
+    },
+    {
+     "name": "Where the Poem Turns",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "How it was made"
+      },
+      {
+       "type": "sign",
+       "label": "The maker himself"
+      },
+      {
+       "type": "moment",
+       "text": "“What the hammer? what the chain?”",
+       "short": "What the",
+       "cite": "(Blake, \"The Tyger\")"
+      },
+      {
+       "type": "moment",
+       "text": "“In what furnace was thy brain?”",
+       "short": "In what",
+       "cite": "(Blake, \"The Tyger\")"
+      },
+      {
+       "type": "moment",
+       "text": "“And what shoulder and what art”",
+       "short": "And what",
+       "cite": "(Blake, \"The Tyger\")"
+      },
+      {
+       "type": "moment",
+       "text": "“On what wings dare he aspire?”",
+       "short": "On what",
+       "cite": "(Blake, \"The Tyger\")"
+      },
+      {
+       "type": "moment",
+       "text": "“Did he smile his work to see?”",
+       "short": "Did he smile",
+       "cite": "(Blake, \"The Tyger\")"
+      },
+      {
+       "type": "moment",
+       "text": "“Did he who made the lamb make thee?”",
+       "short": "Did he who",
+       "cite": "(Blake, \"The Tyger\")"
+      }
+     ],
+     "folder": "Where the Poem Turns"
+    },
+    {
+     "name": "The Forests of the Night",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The forest"
+      },
+      {
+       "type": "sign",
+       "label": "The furnace"
+      },
+      {
+       "type": "sign",
+       "label": "The anvil"
+      },
+      {
+       "type": "sign",
+       "label": "The clearing"
+      },
+      {
+       "type": "passage",
+       "place": "The forest",
+       "paras": [
+        "Tyger, tyger, burning bright\nIn the forests of the night,\nWhat immortal hand or eye\nCould frame thy fearful symmetry?"
+       ],
+       "cite": "The Tyger",
+       "short": "Forest"
+      },
+      {
+       "type": "passage",
+       "place": "The furnace",
+       "paras": [
+        "What the hammer? what the chain?\nIn what furnace was thy brain?"
+       ],
+       "cite": "The Tyger",
+       "short": "Furnace"
+      },
+      {
+       "type": "passage",
+       "place": "The anvil",
+       "paras": [
+        "What the anvil? what dread grasp\nDare its deadly terrors clasp?"
+       ],
+       "cite": "The Tyger",
+       "short": "Anvil"
+      },
+      {
+       "type": "passage",
+       "place": "The clearing",
+       "paras": [
+        "When the stars threw down their spears,\nAnd watered heaven with their tears,\nDid he smile his work to see?\nDid he who made the lamb make thee?"
+       ],
+       "cite": "The Tyger",
+       "short": "Clearing"
+      }
+     ],
+     "folder": "Walk"
+    }
+   ]
+  },
+  {
+   "page": "w5-lesson3-writers-desk.html",
+   "title": "The Writer's Desk",
+   "ftitle": "The Writer's Desk",
+   "week": 5,
+   "lesson": 3,
+   "activities": [
+    {
+     "name": "Word Study",
+     "cards": [
+      {
+       "type": "word",
+       "label": "presume",
+       "pos": "verb",
+       "text": "To act presumptuously or take unfair advantage of something.",
+       "short": "presume"
+      },
+      {
+       "type": "word",
+       "label": "tempt",
+       "pos": "verb",
+       "text": "To provoke or to risk provoking.",
+       "short": "tempt"
+      },
+      {
+       "type": "word",
+       "label": "legion",
+       "pos": "noun",
+       "text": "The major unit of the Roman army, of 3,000 to 6,000 foot soldiers and some cavalry.",
+       "short": "legion"
+      },
+      {
+       "type": "word",
+       "label": "drachma",
+       "pos": "noun",
+       "text": "An ancient Greek silver coin.",
+       "short": "drachma"
+      },
+      {
+       "type": "word",
+       "label": "wring",
+       "pos": "verb",
+       "text": "To obtain something through force or pressure.",
+       "short": "wring"
+      },
+      {
+       "type": "word",
+       "label": "immortal",
+       "pos": "adjective",
+       "text": "Not subject to death.",
+       "short": "immortal"
+      },
+      {
+       "type": "word",
+       "label": "symmetry",
+       "pos": "noun",
+       "text": "Beauty as a result of pleasing proportions or harmonious arrangement.",
+       "short": "symmetry"
+      },
+      {
+       "type": "word",
+       "label": "aspire",
+       "pos": "verb",
+       "text": "To have a great ambition or goal; to desire strongly. Archaic: to rise high.",
+       "short": "aspire"
+      },
+      {
+       "type": "word",
+       "label": "sinew",
+       "pos": "noun",
+       "text": "A tendon.",
+       "short": "sinew"
+      },
+      {
+       "type": "word",
+       "label": "dread",
+       "pos": "adjective",
+       "text": "Causing terror or fear.",
+       "short": "dread"
+      },
+      {
+       "type": "word",
+       "label": "clasp",
+       "pos": "verb",
+       "text": "To grip firmly in or with the hand; to grasp.",
+       "short": "clasp"
+      }
+     ],
+     "folder": "Words"
+    },
+    {
+     "name": "Verbs That Show",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Weak verb"
+      },
+      {
+       "type": "sign",
+       "label": "Active verb"
+      },
+      {
+       "type": "moment",
+       "text": "She went across the yard.",
+       "short": "She went"
+      },
+      {
+       "type": "moment",
+       "text": "She sprinted across the yard.",
+       "short": "She sprinted"
+      },
+      {
+       "type": "moment",
+       "text": "The wind came through the window.",
+       "short": "The wind"
+      },
+      {
+       "type": "moment",
+       "text": "The wind clawed through the window.",
+       "short": "The wind"
+      },
+      {
+       "type": "moment",
+       "text": "The door was opened by the guard.",
+       "short": "The door was"
+      },
+      {
+       "type": "moment",
+       "text": "The guard kicked the door open.",
+       "short": "The guard"
+      }
+     ],
+     "folder": "Verbs That Show"
+    }
+   ]
+  },
+  {
+   "page": "w6-lesson1-the-book-people.html",
+   "title": "The Book People",
+   "ftitle": "The Book People",
+   "week": 6,
+   "lesson": 1,
+   "activities": [
+    {
+     "name": "Pictures",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "Detail of the title page of Walden, 1854",
+       "credit": "Detail of the title page of Walden, 1854. Wood engraving. Library of Congress.",
+       "alt": "A wood engraving of a small house among tall pines and leafy trees, from the title page of an 1854 book",
+       "short": "Detail of"
+      }
+     ],
+     "verify": [],
+     "folder": "Pictures"
+    },
+    {
+     "name": "Walden Pond, 1845–1847",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The house"
+      },
+      {
+       "type": "sign",
+       "label": "The desk"
+      },
+      {
+       "type": "sign",
+       "label": "The pond"
+      },
+      {
+       "type": "sign",
+       "label": "The wood path"
+      },
+      {
+       "type": "passage",
+       "place": "The house",
+       "paras": [
+        "I have thus a tight shingled and plastered house, ten feet wide by fifteen long, and eight-feet posts, with a garret and a closet, a large window on each side, two trap doors, one door at the end, and a brick fireplace opposite. The exact cost of my house, paying the usual price for such materials as I used, but not counting the work, all of which was done by myself, was as follows; and I give the details because very few are able to tell exactly what their houses cost, and fewer still, if any, the separate cost of the various materials which compose them:"
+       ],
+       "cite": "Living Deliberately",
+       "short": "House"
+      },
+      {
+       "type": "passage",
+       "place": "The desk",
+       "paras": [
+        "No wonder that Alexander carried the Iliad with him on his expeditions in a precious casket. A written word is the choicest of relics. It is something at once more intimate with us and more universal than any other work of art. It is the work of art nearest to life itself. It may be translated into every language, and not only be read but actually breathed from all human lips;—not be represented on canvas or in marble only, but be carved out of the breath of life itself."
+       ],
+       "cite": "Reading",
+       "short": "Desk"
+      },
+      {
+       "type": "passage",
+       "place": "The pond",
+       "paras": [
+        "I went to the woods because I wished to live deliberately, to front only the essential facts of life, and see if I could not learn what it had to teach, and not, when I came to die, discover that I had not lived."
+       ],
+       "cite": "Living Deliberately",
+       "short": "Pond"
+      },
+      {
+       "type": "passage",
+       "place": "The wood path",
+       "paras": [
+        "To read well, that is, to read true books in a true spirit, is a noble exercise, and one that will task the reader more than any exercise which the customs of the day esteem. It requires a training such as the athletes underwent, the steady intention almost of the whole life to this object. Books must be read as deliberately and reservedly as they were written."
+       ],
+       "cite": "Reading",
+       "short": "Path"
+      }
+     ],
+     "folder": "Walk"
+    }
+   ]
+  },
+  {
+   "page": "w6-lesson2-a-time-to-every-purpose.html",
+   "title": "A Time to Every Purpose",
+   "ftitle": "A Time to Every",
+   "week": 6,
+   "lesson": 2,
+   "activities": [
+    {
+     "name": "Three Kinds of Line",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "“All go unto one place; all are of the dust, and all turn to dust again.”",
+       "short": "All go unto",
+       "cite": "(Eccles. 3)"
+      },
+      {
+       "type": "moment",
+       "text": "“the leaves of the tree were for the healing of the nations”",
+       "short": "the leaves",
+       "cite": "(Rev. 22)"
+      },
+      {
+       "type": "moment",
+       "text": "“a time to break down, and a time to build up”",
+       "short": "a time to",
+       "cite": "(Eccles. 3)"
+      },
+      {
+       "type": "moment",
+       "text": "“I have seen the travail, which God hath given to the sons of men to be exercised in it.”",
+       "short": "I have seen",
+       "cite": "(Eccles. 3)"
+      },
+      {
+       "type": "moment",
+       "text": "“To every thing there is a season, and a time to every purpose under the heaven”",
+       "short": "To every",
+       "cite": "(Eccles. 3)"
+      },
+      {
+       "type": "moment",
+       "text": "“And there shall be no night there; and they need no candle”",
+       "short": "And there",
+       "cite": "(Rev. 22)"
+      },
+      {
+       "type": "moment",
+       "text": "“which bare twelve manner of fruits, and yielded her fruit every month”",
+       "short": "which bare",
+       "cite": "(Rev. 22)"
+      }
+     ],
+     "folder": "Three Kinds of Line"
+    }
+   ]
+  },
+  {
+   "page": "w6-lesson3-writers-desk.html",
+   "title": "The Writer's Desk",
+   "ftitle": "The Writer's Desk",
+   "week": 6,
+   "lesson": 3,
+   "activities": [
+    {
+     "name": "Pictures",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "Walden Pond--A reduced plan, 1846 (detail)",
+       "credit": "Walden Pond--A reduced plan, 1846 (detail). Lithograph. Library of Congress.",
+       "alt": "A lithograph plan of Walden Pond: an outline of the pond crossed by lines of depth figures, with a title in script and a printed list of measurements",
+       "short": "Walden"
+      }
+     ],
+     "verify": [],
+     "folder": "Pictures"
+    },
+    {
+     "name": "Word Study",
+     "cards": [
+      {
+       "type": "word",
+       "label": "deliberation",
+       "pos": "noun",
+       "text": "The act or process of deliberating. Thoughtfulness in decision or action.",
+       "short": "deliberation"
+      },
+      {
+       "type": "word",
+       "label": "posterity",
+       "pos": "noun",
+       "text": "Future generations. All of a person's descendants.",
+       "short": "posterity"
+      },
+      {
+       "type": "word",
+       "label": "emulate",
+       "pos": "verb",
+       "text": "To strive to equal or excel, especially through imitation.",
+       "short": "emulate"
+      },
+      {
+       "type": "word",
+       "label": "consecrate",
+       "pos": "verb",
+       "text": "To declare or set apart as sacred. To dedicate solemnly to a service or goal.",
+       "short": "consecrate"
+      },
+      {
+       "type": "word",
+       "label": "relic",
+       "pos": "noun",
+       "text": "Something that has survived the passage of time. Something cherished for its age or historic interest.",
+       "short": "relic"
+      },
+      {
+       "type": "word",
+       "label": "vanity",
+       "pos": "noun",
+       "text": "Excessive pride in one's appearance or accomplishments; conceit. Worthlessness, pointlessness, or futility.",
+       "short": "vanity"
+      },
+      {
+       "type": "word",
+       "label": "travail",
+       "pos": "noun",
+       "text": "Work, especially when arduous or involving painful effort; toil.",
+       "short": "travail"
+      },
+      {
+       "type": "word",
+       "label": "preeminence",
+       "pos": "noun",
+       "text": "The state of being preeminent: superior to or notable above all others.",
+       "short": "preeminence"
+      },
+      {
+       "type": "word",
+       "label": "iniquity",
+       "pos": "noun",
+       "text": "Gross immorality or injustice; wickedness. A grossly immoral act; a sin.",
+       "short": "iniquity"
+      },
+      {
+       "type": "word",
+       "label": "sublime",
+       "pos": "adjective",
+       "text": "Characterized by nobility; majestic. Of high spiritual, moral, or intellectual worth.",
+       "short": "sublime"
+      },
+      {
+       "type": "word",
+       "label": "ex libris",
+       "pos": "noun",
+       "text": "A bookplate: a label bearing the owner's name or other identification that is pasted usually on the inside cover of a book.",
+       "short": "ex libris"
+      }
+     ],
+     "folder": "Words"
+    },
+    {
+     "name": "Cut the Hedge, Cut the Double",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Cut the hedge"
+      },
+      {
+       "type": "sign",
+       "label": "Cut the double"
+      },
+      {
+       "type": "sign",
+       "label": "Keep the fact"
+      },
+      {
+       "type": "moment",
+       "text": "basic fundamentals",
+       "short": "basic"
+      },
+      {
+       "type": "moment",
+       "text": "at 9 a.m.",
+       "short": "at a m"
+      },
+      {
+       "type": "moment",
+       "text": "pretty much",
+       "short": "pretty much"
+      },
+      {
+       "type": "moment",
+       "text": "in my personal opinion",
+       "short": "in my"
+      },
+      {
+       "type": "moment",
+       "text": "the east door",
+       "short": "the east"
+      },
+      {
+       "type": "moment",
+       "text": "end result",
+       "short": "end result"
+      },
+      {
+       "type": "moment",
+       "text": "future plans",
+       "short": "future plans"
+      },
+      {
+       "type": "moment",
+       "text": "March 3",
+       "short": "March"
+      }
+     ],
+     "folder": "Cut the Hedge Cut the Do"
+    }
+   ]
+  },
+  {
+   "page": "w7-lesson1-the-workshop.html",
+   "title": "The Workshop",
+   "ftitle": "The Workshop",
+   "week": 7,
+   "lesson": 1,
+   "activities": [
+    {
+     "name": "Which Segment Is It?",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "1 · Cold open"
+      },
+      {
+       "type": "sign",
+       "label": "2 · The passage"
+      },
+      {
+       "type": "sign",
+       "label": "3 · The case"
+      },
+      {
+       "type": "sign",
+       "label": "4 · The close"
+      },
+      {
+       "type": "moment",
+       "text": "[pause] “Read not to contradict and confute; nor to believe and take for granted; nor to find talk and discourse; but to weigh and consider.” [pause]",
+       "short": "pause Read"
+      },
+      {
+       "type": "moment",
+       "text": "This essay must survive because it tells a reader what to do with a book once it is open.",
+       "short": "This essay"
+      },
+      {
+       "type": "moment",
+       "text": "Some will say an essay this old is out of date. Its spelling is. Its advice is not.",
+       "short": "Some will"
+      },
+      {
+       "type": "moment",
+       "text": "You heard part of “Of Studies,” by Francis Bacon. I also drew on two articles, and here they are.",
+       "short": "You heard"
+      }
+     ],
+     "folder": "Which Segment Is It"
+    },
+    {
+     "name": "The Shelf",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Bacon’s essay"
+      },
+      {
+       "type": "sign",
+       "label": "Thoreau’s chapter"
+      },
+      {
+       "type": "sign",
+       "label": "Socrates’s speech"
+      },
+      {
+       "type": "sign",
+       "label": "Arnold’s poem"
+      },
+      {
+       "type": "passage",
+       "place": "Bacon’s essay",
+       "paras": [
+        "Read not to contradict and confute; nor to believe and take for granted; nor to find talk and discourse; but to weigh and consider. Some books are to be tasted, others to be swallowed, and some few to be chewed and digested; that is, some books are to be read only in parts; others to be read, but not curiously; and some few to be read wholly, and with diligence and attention."
+       ],
+       "cite": "Of Studies",
+       "short": "Bacon"
+      },
+      {
+       "type": "passage",
+       "place": "Thoreau’s chapter",
+       "paras": [
+        "No wonder that Alexander carried the Iliad with him on his expeditions in a precious casket. A written word is the choicest of relics. It is something at once more intimate with us and more universal than any other work of art. It is the work of art nearest to life itself. It may be translated into every language, and not only be read but actually breathed from all human lips;—not be represented on canvas or in marble only, but be carved out of the breath of life itself. The symbol of an ancient man’s thought becomes a modern man’s speech."
+       ],
+       "cite": "Reading",
+       "short": "Thoreau"
+      },
+      {
+       "type": "passage",
+       "place": "Socrates’s speech",
+       "paras": [
+        "Some one will say: Yes, Socrates, but cannot you hold your tongue, and then you may go into a foreign city, and no one will interfere with you? Now I have great difficulty in making you understand my answer to this. For if I tell you that to do as you say would be a disobedience to the God, and therefore that I cannot hold my tongue, you will not believe that I am serious; and if I say again that daily to discourse about virtue, and of those other things about which you hear me examining myself and others, is the greatest good of man, and that the unexamined life is not worth living, you are still less likely to believe me."
+       ],
+       "cite": "The Apology: The Unexamined Life",
+       "short": "Plato"
+      },
+      {
+       "type": "passage",
+       "place": "Arnold’s poem",
+       "paras": [
+        "Ah, love, let us be true\nTo one another! for the world, which seems\nTo lie before us like a land of dreams,\nSo various, so beautiful, so new,\nHath really neither joy, nor love, nor light,\nNor certitude, nor peace, nor help for pain;\nAnd we are here as on a darkling plain\nSwept with confused alarms of struggle and flight,\nWhere ignorant armies clash by night."
+       ],
+       "cite": "Dover Beach",
+       "short": "Arnold"
+      }
+     ],
+     "folder": "Walk"
+    }
+   ]
+  },
+  {
+   "page": "w7-lesson2-the-draft.html",
+   "title": "The Draft",
+   "ftitle": "The Draft",
+   "week": 7,
+   "lesson": 2,
+   "activities": [
+    {
+     "name": "The Order of Work",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "First"
+      },
+      {
+       "type": "sign",
+       "label": "Second"
+      },
+      {
+       "type": "sign",
+       "label": "Third"
+      },
+      {
+       "type": "sign",
+       "label": "Fourth"
+      },
+      {
+       "type": "sign",
+       "label": "Fifth"
+      },
+      {
+       "type": "moment",
+       "text": "Rehearse aloud once and change any mark that sounds wrong.",
+       "short": "Rehearse"
+      },
+      {
+       "type": "moment",
+       "text": "Record, following the marks.",
+       "short": "Record"
+      },
+      {
+       "type": "moment",
+       "text": "Write the full script, segment by segment, with a transition between each.",
+       "short": "Write the"
+      },
+      {
+       "type": "moment",
+       "text": "Choose or make your sound and note its credit.",
+       "short": "Choose or"
+      },
+      {
+       "type": "moment",
+       "text": "Mark the script for weight, breath, pace and pause.",
+       "short": "Mark the"
+      }
+     ],
+     "folder": "The Order of Work"
+    },
+    {
+     "name": "One Idea, One Breath",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Split it: more than one idea"
+      },
+      {
+       "type": "sign",
+       "label": "Shorten it: more than one breath"
+      },
+      {
+       "type": "sign",
+       "label": "Swap the stiff words"
+      },
+      {
+       "type": "moment",
+       "text": "Subsequently, the reading commenced.",
+       "short": "Subsequently"
+      },
+      {
+       "type": "moment",
+       "text": "The bakery opens at four, it has stood on the same street since the mayor was a boy, and it closes when the bread runs out.",
+       "short": "The bakery"
+      },
+      {
+       "type": "moment",
+       "text": "He read it in the kitchen and the hall and the yard and the car and the waiting room and the checkout line and anywhere else he had a minute.",
+       "short": "He read it"
+      }
+     ],
+     "folder": "One Idea One Breath"
+    }
+   ]
+  },
+  {
+   "page": "w7-lesson3-the-year-in-one-question.html",
+   "title": "The Year in One Question",
+   "ftitle": "The Year in One",
+   "week": 7,
+   "lesson": 3,
+   "activities": [
+    {
+     "name": "What Pressed on Each",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Hamlet"
+      },
+      {
+       "type": "sign",
+       "label": "Publius"
+      },
+      {
+       "type": "sign",
+       "label": "Emerson"
+      },
+      {
+       "type": "sign",
+       "label": "Douglass"
+      },
+      {
+       "type": "sign",
+       "label": "Jane"
+      },
+      {
+       "type": "moment",
+       "text": "Love offered on terms that would cost integrity.",
+       "short": "Love offered"
+      },
+      {
+       "type": "moment",
+       "text": "A government to design for people who are not angels.",
+       "short": "A government"
+      },
+      {
+       "type": "moment",
+       "text": "A demand for revenge before he can be sure it is just.",
+       "short": "A demand for"
+      },
+      {
+       "type": "moment",
+       "text": "A system of law built to deny that he had a self.",
+       "short": "A system of"
+      },
+      {
+       "type": "moment",
+       "text": "The steady pull of other people’s opinions.",
+       "short": "The steady"
+      }
+     ],
+     "folder": "What Pressed on Each"
+    },
+    {
+     "name": "The Form of a First-Person Essay",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "First-person essay"
+      },
+      {
+       "type": "sign",
+       "label": "Literary analysis"
+      },
+      {
+       "type": "moment",
+       "text": "I was fifteen when I first deleted the app, and I had it back by dinner.",
+       "short": "I was"
+      },
+      {
+       "type": "moment",
+       "text": "Brontë tells the story in the first person, which binds the reader to Jane’s judgment.",
+       "short": "Bront tells"
+      },
+      {
+       "type": "moment",
+       "text": "I used to think being free meant no one telling me what to do.",
+       "short": "I used to"
+      },
+      {
+       "type": "moment",
+       "text": "The speech delays its own conclusion, clause after clause.",
+       "short": "The speech"
+      },
+      {
+       "type": "moment",
+       "text": "Douglass showed me that a self can be claimed as well as given.",
+       "short": "Douglass"
+      },
+      {
+       "type": "moment",
+       "text": "Fire means one thing at the start of the novel and another by its end.",
+       "short": "Fire means"
+      }
+     ],
+     "folder": "The Form of a FirstPerso"
+    }
+   ]
+  },
+  {
+   "page": "w8-lesson1-on-air.html",
+   "title": "On Air",
+   "ftitle": "On Air",
+   "week": 8,
+   "lesson": 1,
+   "activities": [
+    {
+     "name": "The Order of the Work",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "First"
+      },
+      {
+       "type": "sign",
+       "label": "Second"
+      },
+      {
+       "type": "sign",
+       "label": "Third"
+      },
+      {
+       "type": "sign",
+       "label": "Last"
+      },
+      {
+       "type": "moment",
+       "text": "Move your strongest line earlier and mend the lines around it",
+       "short": "Move your"
+      },
+      {
+       "type": "moment",
+       "text": "Record the whole script once, without stopping",
+       "short": "Record the"
+      },
+      {
+       "type": "moment",
+       "text": "Record again and listen for a real pause before and after the passage",
+       "short": "Record again"
+      },
+      {
+       "type": "moment",
+       "text": "Cut or split every sentence you stumbled on twice",
+       "short": "Cut or split"
+      }
+     ],
+     "folder": "The Order of the Work"
+    },
+    {
+     "name": "What Each Part Is For",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Summary"
+      },
+      {
+       "type": "sign",
+       "label": "Segments, with times"
+      },
+      {
+       "type": "sign",
+       "label": "Credits for sound"
+      },
+      {
+       "type": "sign",
+       "label": "Sources"
+      },
+      {
+       "type": "sign",
+       "label": "AI use"
+      },
+      {
+       "type": "moment",
+       "text": "A listener wants to hear the recitation again without replaying the whole episode.",
+       "short": "A listener"
+      },
+      {
+       "type": "moment",
+       "text": "A reader doubts one fact in the case and wants to look it up.",
+       "short": "A reader"
+      },
+      {
+       "type": "moment",
+       "text": "Someone deciding whether to press play wants to know what the episode argues.",
+       "short": "Someone"
+      },
+      {
+       "type": "moment",
+       "text": "A musician wants to know whose recording plays under the opening.",
+       "short": "A musician"
+      },
+      {
+       "type": "moment",
+       "text": "A reader wants to know whether an AI program helped make the episode.",
+       "short": "A reader"
+      }
+     ],
+     "folder": "What Each Part Is For"
+    },
+    {
+     "name": "A Shore for Listening",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The first post"
+      },
+      {
+       "type": "sign",
+       "label": "The second post"
+      },
+      {
+       "type": "sign",
+       "label": "The third post"
+      },
+      {
+       "type": "sign",
+       "label": "The fourth post"
+      },
+      {
+       "type": "passage",
+       "place": "The first post",
+       "paras": [
+        "Listen! you hear the grating roar\nOf pebbles which the waves draw back, and fling,\nAt their return, up the high strand,\nBegin, and cease, and then again begin,\nWith tremulous cadence slow, and bring\nThe eternal note of sadness in."
+       ],
+       "cite": "Dover Beach",
+       "short": "First"
+      },
+      {
+       "type": "passage",
+       "place": "The second post",
+       "paras": [
+        "3:1 To every thing there is a season, and a time to every purpose under the heaven: 3:2 A time to be born, and a time to die; a time to plant, and a time to pluck up that which is planted; 3:3 A time to kill, and a time to heal; a time to break down, and a time to build up; 3:4 A time to weep, and a time to laugh; a time to mourn, and a time to dance;"
+       ],
+       "cite": "Ecclesiastes 3",
+       "short": "Second"
+      },
+      {
+       "type": "passage",
+       "place": "The third post",
+       "paras": [
+        "Look at your country. Here is a country of which we are proud, as you are proud of Dartmouth and all about you, and the families to which you belong. But this country is a long way from perfection--a long way. We have the disgrace of racial discrimination, or we have prejudice against people because of their religion. We have crime on the docks."
+       ],
+       "cite": "Remarks at the Dartmouth College Commencement Exercises",
+       "short": "Third"
+      },
+      {
+       "type": "passage",
+       "place": "The fourth post",
+       "paras": [
+        "What the hammer? what the chain?\nIn what furnace was thy brain?\nWhat the anvil? what dread grasp\nDare its deadly terrors clasp?"
+       ],
+       "cite": "The Tyger",
+       "short": "Fourth"
+      }
+     ],
+     "folder": "Walk"
+    }
+   ]
+  }
+ ]
+}
